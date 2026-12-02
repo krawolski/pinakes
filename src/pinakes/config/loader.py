@@ -49,6 +49,10 @@ def apply_overrides(spec: ProviderSpec) -> ProviderSpec:
     if enabled and not spec.verified:
         log.warning("provider %s is not verified; keeping it disabled", spec.name)
         enabled = False
+    if enabled and spec.upstream and not spec.upstream.is_allowlisted():
+        log.warning("upstream %s lacks an approved, pinned allowlist entry; keeping it disabled",
+                    spec.name)
+        enabled = False
     return spec.model_copy(update={"enabled": enabled})
 
 
