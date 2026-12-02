@@ -4,7 +4,7 @@
 
 Pinakes is an MCP server that gives Claude (or any MCP client) one stable set of tools for finding **real** literature across free scholarly databases. When one database fails or runs out of quota, it switches to another one by itself and tells you it did. Every record says where it came from.
 
-Status: early (Phase 3 of 7 done), private, shared with colleagues for feedback. Pages: https://pawelkrawczyk.ch/pinakes/
+Status: early (Phase 4 of 7 done), private, shared with colleagues for feedback. Pages: https://pawelkrawczyk.ch/pinakes/
 
 ## What it does today
 
@@ -14,6 +14,17 @@ Status: early (Phase 3 of 7 done), private, shared with colleagues for feedback.
 | `lit_get_paper` | One work by DOI, DOI URL, `openalex:W...`, `pmid:...`, `arxiv:...` or `inspire:...` |
 | `lit_verify_citation` | Does this reference exist? `FOUND`, `PARTIAL` (a real record is close, but year, author or title disagree) or `NOT_FOUND`, with confidence and field-by-field evidence |
 | `lit_status` | Which databases are on, missing keys, circuit-breaker state, budget left today |
+| `lit_trending` | Works on a topic ranked by citation velocity: citations in the last 2 complete years / age |
+| `lit_citations` | References of a work or works citing it, depth 1 or 2, with the citing sentence where known |
+| `lit_related` | Similar works (OpenAlex related works, Semantic Scholar recommendations) |
+| `lit_expand_terms` | Keywords, topics and recurring title phrases of the nearest works, to widen a search |
+| `lit_debate_map` | What a topic builds on: shared references, co-cited pairs, clusters; says "too thin" when it is |
+| `lit_duplication_check` | Nearest works to your idea with word coverage per facet (population, method, geography, outcome); you judge |
+| `lit_gap_saturation` | Works per year and subtopic, 5-year growth, share of recent years |
+| `lit_journal_profile` | Facts from OpenAlex and DOAJ side by side: open access, DOAJ listing, APC, licence; no ratings |
+| `lit_find_fulltext` | Legal open copies labelled by version; copies by a different first author are rejected |
+| `lit_check_retraction` | Retraction and correction notices (Crossref incl. Retraction Watch, OpenAlex) |
+| `lit_export` | BibTeX, RIS or CSV, plus a PRISMA-S style log of the searches run on this server |
 
 Sources on now: **OpenAlex**, **Crossref**, **Semantic Scholar**, **INSPIRE-HEP**, **arXiv** and **DOAJ**. Europe PMC, PubMed, CORE and Unpaywall stay off until their limits and terms are verified. Every limit and term is documented with its official source in [`docs/providers.md`](docs/providers.md). Data from Semantic Scholar is credited to Semantic Scholar and licensed for non-commercial use.
 
