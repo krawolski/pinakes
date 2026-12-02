@@ -85,3 +85,9 @@ Starting assumption was "key required since 2026-02-13". Official pages read tod
 - Verified live on 2026-12-02 (behaviour, beyond the docs read in Phase 0): OpenAlex `filter=cites:W...` (3,769 works citing Rost 2015), batch `filter=openalex:W1|W2` (40 of 40), `group_by` on a search, `/sources/issn:`; Crossref `updated-by` with both publisher and Retraction Watch notices; DOAJ journal search by ISSN.
 - Clustering: on a real set of 25 high-entropy-oxide papers, coupling chained all into one component; cosine thresholds and weighted label propagation gave the same single community. Read as a property of that literature (one shared body of references), not a defect, so the simple, checkable method stays.
 - Honest limits seen live: yearly counts and reference lists come only from OpenAlex, so records that only Crossref or DOAJ returned have no velocity and do not enter the debate map (8 of 15 and 15 of 25 in the live run); retraction status is "RETRACTED" or "NO_NOTICE_FOUND", never "not retracted"; full text is links only, nothing is downloaded, and copies whose first author differs from the work's are flagged and not counted.
+
+## 2026-12-02: hosted on Render, free plan
+- The owner wants hosting at no cost. Railway offered only a trial; Cloud Run required billing activation with a charge, and its project was deleted. Render's free web service runs the same Dockerfile from `render.yaml` and asked for no card.
+- Render generates the path secret, which can hold base64 `/`, `+`, `=`; `path_token()` drops those, so the URL stays valid without a hand-made secret.
+- Accepted cost of free: the service sleeps when idle and the first request after that can take 50 seconds or more; the `/tmp` cache does not survive it.
+- Verified 2026-12-02 on the live service: Inspector `tools/list` returns 15 tools on the secret path, `/mcp` without it answers 404, a real `lit_search` was answered by OpenAlex, Crossref, DOAJ and INSPIRE.
