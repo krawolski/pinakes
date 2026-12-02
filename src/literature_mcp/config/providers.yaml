@@ -1,0 +1,42 @@
+# Provider limits and terms. Every number here is backed by docs/providers.md
+# (official URL + date read). A provider with verified: false never runs.
+# Providers without an adapter yet are documented in docs/providers.md only.
+
+providers:
+  - name: openalex
+    adapter: literature_mcp.providers.rest.openalex.OpenAlexProvider
+    enabled: true
+    verified: true
+    verified_on: "2026-12-02"
+    base_url: https://api.openalex.org
+    capabilities: [search_text, get_work, verify_reference]
+    disciplines: [general]
+    priority: 10
+    auth: key_optional        # keyless works with a $0.10/day budget; free key gives $1/day
+    key_env: OPENALEX_API_KEY
+    requests_per_second: 10   # keyless per IP; 30 with a free key
+    requests_per_day: null    # budget is in credits and read from X-RateLimit-* headers
+    safety_margin_fraction: 0.05
+    cache_ttl_hours: 24
+    license: CC0 (help pages); ToS 2026-10-02 restricts republication of the Database, see providers.md
+    terms_url: https://openalex.org/OpenAlex_termsofservice.pdf
+    docs_url: https://help.openalex.org/how-to-use-the-api/rate-limits-and-authentication
+
+  - name: crossref
+    adapter: literature_mcp.providers.rest.crossref.CrossrefProvider
+    enabled: true
+    verified: true
+    verified_on: "2026-12-02"
+    base_url: https://api.crossref.org
+    capabilities: [search_text, get_work, verify_reference]
+    disciplines: [general]
+    priority: 20
+    auth: email_optional      # mailto joins the polite pool (3 req/s queries instead of 1)
+    email_env: LIT_MCP_CONTACT_EMAIL
+    requests_per_second: 1    # public pool, queries; DOI lookups allow 5
+    requests_per_day: null
+    safety_margin_fraction: 0.05
+    cache_ttl_hours: 24
+    license: 'Metadata: "almost none ... is subject to copyright"; some abstracts may be'
+    terms_url: https://www.crossref.org/documentation/retrieve-metadata/rest-api/access-and-authentication/
+    docs_url: https://www.crossref.org/documentation/retrieve-metadata/rest-api/

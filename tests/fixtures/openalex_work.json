@@ -1,0 +1,862 @@
+{
+ "id": "https://openalex.org/W2261135145",
+ "doi": "https://doi.org/10.1038/ncomms9485",
+ "title": "Entropy-stabilized oxides",
+ "authorships": [
+  {
+   "author_position": "first",
+   "author": {
+    "id": "https://openalex.org/A5014759418",
+    "display_name": "Christina M. Rost",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-6153-6066",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-6153-6066"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I137902535",
+     "display_name": "North Carolina State University",
+     "ror": "https://ror.org/04tj63d06",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I137902535"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Christina M. Rost",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, North Carolina State University, Raleigh, North Carolina 27695, USA",
+    "Department of Materials Science and Engineering, North Carolina State University, Raleigh, 27695, North Carolina, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, North Carolina State University, Raleigh, North Carolina 27695, USA",
+     "institution_ids": [
+      "https://openalex.org/I137902535"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, North Carolina State University, Raleigh, 27695, North Carolina, USA",
+     "institution_ids": [
+      "https://openalex.org/I137902535"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5009110706",
+    "display_name": "Edward Sachet",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-3447-2199",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-3447-2199"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I137902535",
+     "display_name": "North Carolina State University",
+     "ror": "https://ror.org/04tj63d06",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I137902535"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Edward Sachet",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, North Carolina State University, Raleigh, North Carolina 27695, USA",
+    "Department of Materials Science and Engineering, North Carolina State University, Raleigh, 27695, North Carolina, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, North Carolina State University, Raleigh, North Carolina 27695, USA",
+     "institution_ids": [
+      "https://openalex.org/I137902535"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, North Carolina State University, Raleigh, 27695, North Carolina, USA",
+     "institution_ids": [
+      "https://openalex.org/I137902535"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5026283985",
+    "display_name": "Trent M. Borman",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-4916-9678",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-4916-9678"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I137902535",
+     "display_name": "North Carolina State University",
+     "ror": "https://ror.org/04tj63d06",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I137902535"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Trent Borman",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, North Carolina State University, Raleigh, North Carolina 27695, USA",
+    "Department of Materials Science and Engineering, North Carolina State University, Raleigh, 27695, North Carolina, USA"
+   ],
+   "raw_orcid": "https://orcid.org/0000-0003-4916-9678",
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, North Carolina State University, Raleigh, North Carolina 27695, USA",
+     "institution_ids": [
+      "https://openalex.org/I137902535"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, North Carolina State University, Raleigh, 27695, North Carolina, USA",
+     "institution_ids": [
+      "https://openalex.org/I137902535"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5023358002",
+    "display_name": "Ali Moballegh",
+    "type": null,
+    "orcid": null,
+    "observed_orcids": []
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I137902535",
+     "display_name": "North Carolina State University",
+     "ror": "https://ror.org/04tj63d06",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I137902535"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Ali Moballegh",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, North Carolina State University, Raleigh, North Carolina 27695, USA",
+    "Department of Materials Science and Engineering, North Carolina State University, Raleigh, 27695, North Carolina, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, North Carolina State University, Raleigh, North Carolina 27695, USA",
+     "institution_ids": [
+      "https://openalex.org/I137902535"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, North Carolina State University, Raleigh, 27695, North Carolina, USA",
+     "institution_ids": [
+      "https://openalex.org/I137902535"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5018132118",
+    "display_name": "Elizabeth C. Dickey",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-4005-7872",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-4005-7872"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I137902535",
+     "display_name": "North Carolina State University",
+     "ror": "https://ror.org/04tj63d06",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I137902535"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Elizabeth C. Dickey",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, North Carolina State University, Raleigh, North Carolina 27695, USA",
+    "Department of Materials Science and Engineering, North Carolina State University, Raleigh, 27695, North Carolina, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, North Carolina State University, Raleigh, North Carolina 27695, USA",
+     "institution_ids": [
+      "https://openalex.org/I137902535"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, North Carolina State University, Raleigh, 27695, North Carolina, USA",
+     "institution_ids": [
+      "https://openalex.org/I137902535"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5026983787",
+    "display_name": "Dong Hou",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-0942-688X",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-0942-688X"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I137902535",
+     "display_name": "North Carolina State University",
+     "ror": "https://ror.org/04tj63d06",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I137902535"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Dong Hou",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, North Carolina State University, Raleigh, North Carolina 27695, USA",
+    "Department of Materials Science and Engineering, North Carolina State University, Raleigh, 27695, North Carolina, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, North Carolina State University, Raleigh, North Carolina 27695, USA",
+     "institution_ids": [
+      "https://openalex.org/I137902535"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, North Carolina State University, Raleigh, 27695, North Carolina, USA",
+     "institution_ids": [
+      "https://openalex.org/I137902535"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5003785721",
+    "display_name": "Jacob L. Jones",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0002-9182-0957",
+    "observed_orcids": [
+     "https://orcid.org/0000-0002-9182-0957"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I137902535",
+     "display_name": "North Carolina State University",
+     "ror": "https://ror.org/04tj63d06",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I137902535"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": false,
+   "contributor_roles": [],
+   "raw_author_name": "Jacob L. Jones",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, North Carolina State University, Raleigh, North Carolina 27695, USA",
+    "Department of Materials Science and Engineering, North Carolina State University, Raleigh, 27695, North Carolina, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, North Carolina State University, Raleigh, North Carolina 27695, USA",
+     "institution_ids": [
+      "https://openalex.org/I137902535"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, North Carolina State University, Raleigh, 27695, North Carolina, USA",
+     "institution_ids": [
+      "https://openalex.org/I137902535"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "middle",
+   "author": {
+    "id": "https://openalex.org/A5006314784",
+    "display_name": "Stefano Curtarolo",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-0570-8238",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-0570-8238"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I170897317",
+     "display_name": "Duke University",
+     "ror": "https://ror.org/00py81415",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I170897317"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Stefano Curtarolo",
+   "raw_affiliation_strings": [
+    "Department of Mechanical Engineering and Materials Science, Center for Materials Genomics, Duke University, Durham, North Carolina 27708, USA",
+    "Department of Mechanical Engineering and Materials Science, Center for Materials Genomics, Duke University, Durham, 27708, North Carolina, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Mechanical Engineering and Materials Science, Center for Materials Genomics, Duke University, Durham, North Carolina 27708, USA",
+     "institution_ids": [
+      "https://openalex.org/I170897317"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Department of Mechanical Engineering and Materials Science, Center for Materials Genomics, Duke University, Durham, 27708, North Carolina, USA",
+     "institution_ids": [
+      "https://openalex.org/I170897317"
+     ]
+    }
+   ]
+  },
+  {
+   "author_position": "last",
+   "author": {
+    "id": "https://openalex.org/A5005850270",
+    "display_name": "Jon\u2010Paul Maria",
+    "type": null,
+    "orcid": "https://orcid.org/0000-0003-3604-4761",
+    "observed_orcids": [
+     "https://orcid.org/0000-0003-3604-4761"
+    ]
+   },
+   "acted_on_behalf_of": [],
+   "institutions": [
+    {
+     "id": "https://openalex.org/I137902535",
+     "display_name": "North Carolina State University",
+     "ror": "https://ror.org/04tj63d06",
+     "country_code": "US",
+     "type": "education",
+     "lineage": [
+      "https://openalex.org/I137902535"
+     ]
+    }
+   ],
+   "countries": [
+    "US"
+   ],
+   "is_corresponding": true,
+   "contributor_roles": [],
+   "raw_author_name": "Jon-Paul Maria",
+   "raw_affiliation_strings": [
+    "Department of Materials Science and Engineering, North Carolina State University, Raleigh, North Carolina 27695, USA",
+    "Department of Materials Science and Engineering, North Carolina State University, Raleigh, 27695, North Carolina, USA"
+   ],
+   "raw_orcid": null,
+   "affiliations": [
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, North Carolina State University, Raleigh, North Carolina 27695, USA",
+     "institution_ids": [
+      "https://openalex.org/I137902535"
+     ]
+    },
+    {
+     "raw_affiliation_string": "Department of Materials Science and Engineering, North Carolina State University, Raleigh, 27695, North Carolina, USA",
+     "institution_ids": [
+      "https://openalex.org/I137902535"
+     ]
+    }
+   ]
+  }
+ ],
+ "publication_year": 2015,
+ "publication_date": "2015-09-29",
+ "primary_location": {
+  "id": "doi:10.1038/ncomms9485",
+  "doi": "https://doi.org/10.1038/ncomms9485",
+  "is_oa": true,
+  "landing_page_url": "https://doi.org/10.1038/ncomms9485",
+  "pdf_url": "https://www.nature.com/articles/ncomms9485.pdf",
+  "source": {
+   "id": "https://openalex.org/S64187185",
+   "display_name": "Nature Communications",
+   "issn_l": "2041-1723",
+   "issn": [
+    "2041-1723"
+   ],
+   "is_oa": true,
+   "is_in_doaj": true,
+   "is_core": true,
+   "listed_in": [
+    "anvur-class-a",
+    "anvur-scientific",
+    "cwts-core",
+    "doaj",
+    "dongbi-a",
+    "doyens",
+    "jufo-3",
+    "ki-jl-3",
+    "medline",
+    "norway-2",
+    "oarl",
+    "poland-200",
+    "russia-white-list-1",
+    "vabb-shw"
+   ],
+   "host_organization": "https://openalex.org/P4310319908",
+   "host_organization_name": "Nature Portfolio",
+   "host_organization_lineage": [
+    "https://openalex.org/P4310319908",
+    "https://openalex.org/P4310319965"
+   ],
+   "host_organization_lineage_names": [
+    "Nature Portfolio",
+    "Springer Nature"
+   ],
+   "type": "journal"
+  },
+  "license": "cc-by",
+  "license_id": "https://openalex.org/licenses/cc-by",
+  "version": "publishedVersion",
+  "is_accepted": true,
+  "is_published": true,
+  "raw_source_name": "Nature Communications",
+  "raw_type": "journal-article"
+ },
+ "type": "article",
+ "abstract_inverted_index": {
+  "Configurational": [
+   0
+  ],
+  "disorder": [
+   1,
+   92
+  ],
+  "can": [
+   2
+  ],
+  "be": [
+   3,
+   80
+  ],
+  "compositionally": [
+   4
+  ],
+  "engineered": [
+   5
+  ],
+  "into": [
+   6
+  ],
+  "mixed": [
+   7
+  ],
+  "oxide": [
+   8,
+   47
+  ],
+  "by": [
+   9
+  ],
+  "populating": [
+   10
+  ],
+  "a": [
+   11,
+   40,
+   45,
+   62,
+   67
+  ],
+  "single": [
+   12
+  ],
+  "sublattice": [
+   13
+  ],
+  "with": [
+   14
+  ],
+  "many": [
+   15
+  ],
+  "distinct": [
+   16
+  ],
+  "cations.": [
+   17
+  ],
+  "The": [
+   18,
+   84
+  ],
+  "formulations": [
+   19
+  ],
+  "promote": [
+   20
+  ],
+  "novel": [
+   21
+  ],
+  "and": [
+   22,
+   44,
+   60,
+   69,
+   82,
+   99,
+   106
+  ],
+  "entropy-stabilized": [
+   23
+  ],
+  "forms": [
+   24
+  ],
+  "of": [
+   25,
+   103
+  ],
+  "crystalline": [
+   26,
+   104
+  ],
+  "matter": [
+   27,
+   105
+  ],
+  "where": [
+   28
+  ],
+  "metal": [
+   29
+  ],
+  "cations": [
+   30
+  ],
+  "are": [
+   31,
+   77
+  ],
+  "incorporated": [
+   32
+  ],
+  "in": [
+   33
+  ],
+  "new": [
+   34,
+   101
+  ],
+  "ways.": [
+   35
+  ],
+  "Here,": [
+   36
+  ],
+  "through": [
+   37
+  ],
+  "rigorous": [
+   38
+  ],
+  "experiments,": [
+   39
+  ],
+  "simple": [
+   41
+  ],
+  "thermodynamic": [
+   42,
+   58
+  ],
+  "model,": [
+   43
+  ],
+  "five-component": [
+   46
+  ],
+  "formulation,": [
+   48
+  ],
+  "we": [
+   49
+  ],
+  "demonstrate": [
+   50
+  ],
+  "beyond": [
+   51
+  ],
+  "reasonable": [
+   52
+  ],
+  "doubt": [
+   53
+  ],
+  "that": [
+   54,
+   89
+  ],
+  "entropy": [
+   55
+  ],
+  "predominates": [
+   56
+  ],
+  "the": [
+   57,
+   73,
+   87
+  ],
+  "landscape,": [
+   59
+  ],
+  "drives": [
+   61
+  ],
+  "reversible": [
+   63
+  ],
+  "solid-state": [
+   64
+  ],
+  "transformation": [
+   65
+  ],
+  "between": [
+   66
+  ],
+  "multiphase": [
+   68
+  ],
+  "single-phase": [
+   70
+  ],
+  "state.": [
+   71
+  ],
+  "In": [
+   72
+  ],
+  "latter,": [
+   74
+  ],
+  "cation": [
+   75
+  ],
+  "distributions": [
+   76
+  ],
+  "proven": [
+   78
+  ],
+  "to": [
+   79,
+   97
+  ],
+  "random": [
+   81
+  ],
+  "homogeneous.": [
+   83
+  ],
+  "findings": [
+   85
+  ],
+  "validate": [
+   86
+  ],
+  "hypothesis": [
+   88
+  ],
+  "deliberate": [
+   90
+  ],
+  "configurational": [
+   91
+  ],
+  "provides": [
+   93
+  ],
+  "an": [
+   94
+  ],
+  "orthogonal": [
+   95
+  ],
+  "strategy": [
+   96
+  ],
+  "imagine": [
+   98
+  ],
+  "discover": [
+   100
+  ],
+  "phases": [
+   102
+  ],
+  "untapped": [
+   107
+  ],
+  "opportunities": [
+   108
+  ],
+  "for": [
+   109
+  ],
+  "property": [
+   110
+  ],
+  "engineering.": [
+   111
+  ]
+ },
+ "cited_by_count": 3807,
+ "referenced_works_count": 40,
+ "open_access": {
+  "is_oa": true,
+  "oa_status": "gold",
+  "oa_url": "https://www.nature.com/articles/ncomms9485.pdf",
+  "any_repository_has_fulltext": true
+ },
+ "is_retracted": false,
+ "ids": {
+  "openalex": "https://openalex.org/W2261135145",
+  "doi": "https://doi.org/10.1038/ncomms9485",
+  "mag": "2261135145",
+  "pmid": "https://pubmed.ncbi.nlm.nih.gov/26415623",
+  "pmcid": "https://www.ncbi.nlm.nih.gov/pmc/articles/4598836"
+ },
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "cited_by_count": 863
+  },
+  {
+   "year": 2025,
+   "cited_by_count": 673
+  },
+  {
+   "year": 2024,
+   "cited_by_count": 673
+  },
+  {
+   "year": 2023,
+   "cited_by_count": 480
+  },
+  {
+   "year": 2022,
+   "cited_by_count": 386
+  },
+  {
+   "year": 2021,
+   "cited_by_count": 286
+  },
+  {
+   "year": 2020,
+   "cited_by_count": 207
+  },
+  {
+   "year": 2019,
+   "cited_by_count": 145
+  },
+  {
+   "year": 2018,
+   "cited_by_count": 54
+  },
+  {
+   "year": 2017,
+   "cited_by_count": 26
+  },
+  {
+   "year": 2016,
+   "cited_by_count": 13
+  }
+ ]
+}

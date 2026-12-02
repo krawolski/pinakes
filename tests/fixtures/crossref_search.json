@@ -1,0 +1,1065 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 5530447,
+  "items": [
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       23
+      ]
+     ],
+     "date-time": "2025-10-23T16:50:55Z",
+     "timestamp": 1761238255103
+    },
+    "reference-count": 3,
+    "publisher": "Oxford University Press (OUP)",
+    "issue": "S3",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Microsc Microanal"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2015,
+       8
+      ]
+     ]
+    },
+    "DOI": "10.1017/s1431927615007539",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2015,
+       12,
+       2
+      ]
+     ],
+     "date-time": "2015-12-02T07:18:24Z",
+     "timestamp": 1449040704000
+    },
+    "page": "1349-1350",
+    "source": "Crossref",
+    "is-referenced-by-count": 3,
+    "title": [
+     "Chemical Homogeneity in Entropy-Stabilized Complex Metal Oxides"
+    ],
+    "prefix": "10.1093",
+    "volume": "21",
+    "author": [
+     {
+      "given": "Ali",
+      "family": "Moballegh",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Christina M.",
+      "family": "Rost",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Jon-Paul",
+      "family": "Maria",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Elizabeth C.",
+      "family": "Dickey",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "286",
+    "published-online": {
+     "date-parts": [
+      [
+       2015,
+       9,
+       23
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "S1431927615007539_ref3",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/S0304-3991(03)00092-5"
+     },
+     {
+      "key": "S1431927615007539_ref1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1126/science.1254581"
+     },
+     {
+      "key": "S1431927615007539_ref2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/j.intermet.2013.03.018"
+     }
+    ],
+    "container-title": [
+     "Microscopy and Microanalysis"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S1431927615007539",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2023,
+       2,
+       14
+      ]
+     ],
+     "date-time": "2023-02-14T21:00:40Z",
+     "timestamp": 1676408440000
+    },
+    "score": 36.60206,
+    "resource": {
+     "primary": {
+      "URL": "https://academic.oup.com/mam/article/21/S3/1349/6954538"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       8
+      ]
+     ]
+    },
+    "references-count": 3,
+    "journal-issue": {
+     "issue": "S3",
+     "published-print": {
+      "date-parts": [
+       [
+        2015,
+        8
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "S1431927615007539"
+    ],
+    "URL": "https://doi.org/10.1017/s1431927615007539",
+    "ISSN": [
+     "1431-9276",
+     "1435-8115"
+    ],
+    "issn-type": [
+     {
+      "value": "1431-9276",
+      "type": "print"
+     },
+     {
+      "value": "1435-8115",
+      "type": "electronic"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       8
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       2
+      ]
+     ],
+     "date-time": "2026-12-02T00:21:40Z",
+     "timestamp": 1796170900590,
+     "version": "4.11.3"
+    },
+    "reference-count": 41,
+    "publisher": "Springer Science and Business Media LLC",
+    "issue": "1",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2015,
+         9,
+         29
+        ]
+       ],
+       "date-time": "2015-09-29T00:00:00Z",
+       "timestamp": 1443484800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2015,
+         9,
+         29
+        ]
+       ],
+       "date-time": "2015-09-29T00:00:00Z",
+       "timestamp": 1443484800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://creativecommons.org/licenses/by/4.0"
+     }
+    ],
+    "content-domain": {
+     "domain": [
+      "link.springer.com"
+     ],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Nat Commun"
+    ],
+    "abstract": "<jats:title>Abstract</jats:title>\n                  <jats:p>Configurational disorder can be compositionally engineered into mixed oxide by populating a single sublattice with many distinct cations. The formulations promote novel and entropy-stabilized forms of crystalline matter where metal cations are incorporated in new ways. Here, through rigorous experiments, a simple thermodynamic model, and a five-component oxide formulation, we demonstrate beyond reasonable doubt that entropy predominates the thermodynamic landscape, and drives a reversible solid-state transformation between a multiphase and single-phase state. In the latter, cation distributions are proven to be random and homogeneous. The findings validate the hypothesis that deliberate configurational disorder provides an orthogonal strategy to imagine and discover new phases of crystalline matter and untapped opportunities for property engineering.</jats:p>",
+    "DOI": "10.1038/ncomms9485",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2015,
+       9,
+       29
+      ]
+     ],
+     "date-time": "2015-09-29T06:10:00Z",
+     "timestamp": 1443507000000
+    },
+    "update-policy": "https://doi.org/10.1007/springer_crossmark_policy",
+    "source": "Crossref",
+    "is-referenced-by-count": 3565,
+    "title": [
+     "Entropy-stabilized oxides"
+    ],
+    "prefix": "10.1038",
+    "volume": "6",
+    "author": [
+     {
+      "given": "Christina M.",
+      "family": "Rost",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Edward",
+      "family": "Sachet",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "ORCID": "https://orcid.org/0000-0003-4916-9678",
+      "authenticated-orcid": false,
+      "given": "Trent",
+      "family": "Borman",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Ali",
+      "family": "Moballegh",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Elizabeth C.",
+      "family": "Dickey",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Dong",
+      "family": "Hou",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Jacob L.",
+      "family": "Jones",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Stefano",
+      "family": "Curtarolo",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Jon-Paul",
+      "family": "Maria",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "published-online": {
+     "date-parts": [
+      [
+       2015,
+       9,
+       29
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "BFncomms9485_CR1",
+      "doi-asserted-by": "publisher",
+      "first-page": "477",
+      "DOI": "10.1007/BF01507527",
+      "volume": "14",
+      "author": "VM Goldschmidt",
+      "year": "1926",
+      "unstructured": "Goldschmidt, V. M. The laws of crystal chemistry. Naturwissenschaften 14, 477\u2013485 (1926).",
+      "journal-title": "Naturwissenschaften"
+     },
+     {
+      "key": "BFncomms9485_CR2",
+      "doi-asserted-by": "crossref",
+      "first-page": "23",
+      "DOI": "10.1524/zkri.1935.91.1.23",
+      "volume": "91",
+      "author": "W Hume-Rothery",
+      "year": "1935",
+      "unstructured": "Hume-Rothery, W. & Powell, H. M. On the theory of super-lattice structures in alloys. Z. Kristallogr. 91, 23\u201347 (1935).",
+      "journal-title": "Z. Kristallogr."
+     },
+     {
+      "key": "BFncomms9485_CR3",
+      "doi-asserted-by": "publisher",
+      "first-page": "765",
+      "DOI": "10.1021/ja01402a019",
+      "volume": "49",
+      "author": "L Pauling",
+      "year": "1927",
+      "unstructured": "Pauling, L. The sizes of ions and the structure of ionic crystals. J. Am. Chem. Soc. 49, 765\u2013790 (1927).",
+      "journal-title": "J. Am. Chem. Soc."
+     },
+     {
+      "key": "BFncomms9485_CR4",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Muller, O. & Roy, R. The Major Ternary Structural Families Springer (1974).",
+      "DOI": "10.1007/978-3-642-65706-1"
+     },
+     {
+      "key": "BFncomms9485_CR5",
+      "doi-asserted-by": "publisher",
+      "first-page": "1005",
+      "DOI": "10.1126/science.1103218",
+      "volume": "306",
+      "author": "K Choi",
+      "year": "2004",
+      "unstructured": "Choi, K. et al. Enhancement of ferroelectricity in strained BaTiO3 thin films. Science 306, 1005\u20131009 (2004).",
+      "journal-title": "Science"
+     },
+     {
+      "key": "BFncomms9485_CR6",
+      "doi-asserted-by": "publisher",
+      "first-page": "617",
+      "DOI": "10.1038/415617a",
+      "volume": "415",
+      "author": "M Gudiksen",
+      "year": "2002",
+      "unstructured": "Gudiksen, M., Lauhon, L., Wang, J., Smith, D. & Lieber, C. Growth of nanowire superlattice structures for nanoscale photonics and electronics. Nature 415, 617\u2013620 (2002).",
+      "journal-title": "Nature"
+     },
+     {
+      "key": "BFncomms9485_CR7",
+      "doi-asserted-by": "publisher",
+      "first-page": "1804",
+      "DOI": "10.1063/1.365983",
+      "volume": "82",
+      "author": "S Park",
+      "year": "1997",
+      "unstructured": "Park, S. & Shrout, T. Ultrahigh strain and piezoelectric behavior in relaxor based ferroelectric single crystals. J. Appl. Phys. 82, 1804 (1997).",
+      "journal-title": "J. Appl. Phys."
+     },
+     {
+      "key": "BFncomms9485_CR8",
+      "doi-asserted-by": "publisher",
+      "first-page": "1738",
+      "DOI": "10.1126/science.268.5218.1738",
+      "volume": "268",
+      "author": "X Xiang",
+      "year": "1995",
+      "unstructured": "Xiang, X. et al. A combinatorial approach to materials discovery. Science 268, 1738\u20131740 (1995).",
+      "journal-title": "Science"
+     },
+     {
+      "key": "BFncomms9485_CR9",
+      "doi-asserted-by": "publisher",
+      "first-page": "369",
+      "DOI": "10.1038/433369a",
+      "volume": "433",
+      "author": "G Rijnders",
+      "year": "2005",
+      "unstructured": "Rijnders, G. & Blank, D. Materials science: build your own superlattice. Nature 433, 369\u2013370 (2005).",
+      "journal-title": "Nature"
+     },
+     {
+      "key": "BFncomms9485_CR10",
+      "doi-asserted-by": "publisher",
+      "first-page": "092904",
+      "DOI": "10.1063/1.4748886",
+      "volume": "101",
+      "author": "E Paisley",
+      "year": "2012",
+      "unstructured": "Paisley, E. et al. Surfactant assisted growth of MgO films on GaN. Appl. Phys. Lett. 101, 092904 (2012).",
+      "journal-title": "Appl. Phys. Lett."
+     },
+     {
+      "key": "BFncomms9485_CR11",
+      "doi-asserted-by": "publisher",
+      "first-page": "1700",
+      "DOI": "10.1126/science.1116495",
+      "volume": "309",
+      "author": "P Gao",
+      "year": "2005",
+      "unstructured": "Gao, P. et al. Conversion of zinc oxide nanobelts into superlattice-structured nanohelices. Science 309, 1700\u20131704 (2005).",
+      "journal-title": "Science"
+     },
+     {
+      "key": "BFncomms9485_CR12",
+      "doi-asserted-by": "publisher",
+      "first-page": "79",
+      "DOI": "10.1016/j.calphad.2004.05.002",
+      "volume": "28",
+      "author": "Y Wang",
+      "year": "2004",
+      "unstructured": "Wang, Y. et al. Ab initio lattice stability in comparison with CALPHAD lattice stability. Calphad 28, 79\u201390 (2004).",
+      "journal-title": "Calphad"
+     },
+     {
+      "key": "BFncomms9485_CR13",
+      "doi-asserted-by": "publisher",
+      "first-page": "218",
+      "DOI": "10.1016/j.commatsci.2012.02.005",
+      "volume": "58",
+      "author": "S Curtarolo",
+      "year": "2012",
+      "unstructured": "Curtarolo, S. et al. AFLOW: An automatic framework for high-throughput materials discovery. Comput. Mater. Sci. 58, 218\u2013226 (2012).",
+      "journal-title": "Comput. Mater. Sci."
+     },
+     {
+      "key": "BFncomms9485_CR14",
+      "doi-asserted-by": "publisher",
+      "first-page": "227",
+      "DOI": "10.1016/j.commatsci.2012.02.002",
+      "volume": "58",
+      "author": "S Curtarolo",
+      "year": "2012",
+      "unstructured": "Curtarolo, S. et al. AFLOWLIB.ORG: a distributed materials properties repository from high-throughput ab initio calculations. Comput. Mater. Sci. 58, 227\u2013235 (2012).",
+      "journal-title": "Comput. Mater. Sci."
+     },
+     {
+      "key": "BFncomms9485_CR15",
+      "doi-asserted-by": "publisher",
+      "first-page": "579",
+      "DOI": "10.1021/co200007w",
+      "volume": "13",
+      "author": "R Potyrailo",
+      "year": "2011",
+      "unstructured": "Potyrailo, R. et al. Combinatorial and high-throughput screening of materials libraries: review of state of the art. ACS Comb. Sci. 13, 579\u2013633 (2011).",
+      "journal-title": "ACS Comb. Sci."
+     },
+     {
+      "key": "BFncomms9485_CR16",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Curtarolo, S., Morgan, D., Persson, K., Rodgers, J. & Ceder, G. Predicting crystal structures with data mining of quantum calculations. Phys. Rev. Lett. 91, (2003).",
+      "DOI": "10.1103/PhysRevLett.91.135503"
+     },
+     {
+      "key": "BFncomms9485_CR17",
+      "doi-asserted-by": "publisher",
+      "first-page": "191",
+      "DOI": "10.1038/nmat3568",
+      "volume": "12",
+      "author": "S Curtarolo",
+      "year": "2013",
+      "unstructured": "Curtarolo, S. et al. The high-throughput highway to computational materials design. Nat. Mater. 12, 191\u2013201 (2013).",
+      "journal-title": "Nat. Mater."
+     },
+     {
+      "key": "BFncomms9485_CR18",
+      "doi-asserted-by": "publisher",
+      "first-page": "656",
+      "DOI": "10.1021/ic102031h",
+      "volume": "50",
+      "author": "G Hautier",
+      "year": "2011",
+      "unstructured": "Hautier, G., Fischer, C., Ehrlacher, V., Jain, A. & Ceder, G. Data mined ionic substitutions for the discovery of new compounds. Inorg. Chem. 50, 656\u2013663 (2011).",
+      "journal-title": "Inorg. Chem."
+     },
+     {
+      "key": "BFncomms9485_CR19",
+      "doi-asserted-by": "publisher",
+      "first-page": "7427",
+      "DOI": "10.1002/adfm.201401201",
+      "volume": "24",
+      "author": "J Carrete",
+      "year": "2014",
+      "unstructured": "Carrete, J., Mingo, N. & Wang, S. et al. Nanograined half-Heusler semiconductors as advanced thermoelectrics: an ab-initio high-throughput statistical study. Adv. Funct. Mater. 24, 7427\u20137432 (2014).",
+      "journal-title": "Adv. Funct. Mater."
+     },
+     {
+      "key": "BFncomms9485_CR20",
+      "doi-asserted-by": "publisher",
+      "first-page": "308",
+      "DOI": "10.1038/nchem.2207",
+      "volume": "7",
+      "author": "R Gautier",
+      "year": "2015",
+      "unstructured": "Gautier, R. et al. Prediction and accelerated laboratory discovery of previously unknown 18-electron ABX compounds. Nat. Chem. 7, 308\u2013316 (2015).",
+      "journal-title": "Nat. Chem."
+     },
+     {
+      "key": "BFncomms9485_CR21",
+      "doi-asserted-by": "publisher",
+      "first-page": "017603",
+      "DOI": "10.1103/PhysRevLett.110.017603",
+      "volume": "110",
+      "author": "J Bennet",
+      "year": "2013",
+      "unstructured": "Bennet, J., Garrity, K., Rabe, K. & Vanderbilt, D. Orthorhombic A BC semiconductors as antiferroelectrics. Phys. Rev. Lett. 110, 017603 (2013).",
+      "journal-title": "Phys. Rev. Lett."
+     },
+     {
+      "key": "BFncomms9485_CR22",
+      "doi-asserted-by": "publisher",
+      "first-page": "213",
+      "DOI": "10.1016/j.msea.2003.10.257",
+      "volume": "375",
+      "author": "B Cantor",
+      "year": "2004",
+      "unstructured": "Cantor, B., Chang, I., Knight, P. & Vincent, A. Microstructural development in equiatomic multicomponent alloys. Mater. Sci. Eng. A 375, 213\u2013218 (2004).",
+      "journal-title": "Mater. Sci. Eng. A"
+     },
+     {
+      "key": "BFncomms9485_CR23",
+      "doi-asserted-by": "publisher",
+      "first-page": "1153",
+      "DOI": "10.1126/science.1254581",
+      "volume": "345",
+      "author": "B Gludovatz",
+      "year": "2014",
+      "unstructured": "Gludovatz, B. et al. A fracture-resistant high-entropy alloy for cryogenic applications. Science 345, 1153\u20131158 (2014).",
+      "journal-title": "Science"
+     },
+     {
+      "key": "BFncomms9485_CR24",
+      "doi-asserted-by": "publisher",
+      "first-page": "74",
+      "DOI": "10.1016/j.intermet.2013.03.018",
+      "volume": "39",
+      "author": "A Gali",
+      "year": "2013",
+      "unstructured": "Gali, A. & George, E. Tensile properties of high- and medium-entropy alloys. Intermetallics 39, 74\u201378 (2013).",
+      "journal-title": "Intermetallics"
+     },
+     {
+      "key": "BFncomms9485_CR25",
+      "doi-asserted-by": "publisher",
+      "first-page": "148",
+      "DOI": "10.1016/j.intermet.2014.06.004",
+      "volume": "54",
+      "author": "N Jones",
+      "year": "2014",
+      "unstructured": "Jones, N., Aveson, J., Bhowmik, A., Conduit, B. & Stone, H. On the entropic stabilisation of an Al0.5CrFeCoNiCu high entropy alloy. Intermetallics 54, 148\u2013153 (2014).",
+      "journal-title": "Intermetallics"
+     },
+     {
+      "key": "BFncomms9485_CR26",
+      "doi-asserted-by": "publisher",
+      "first-page": "2628",
+      "DOI": "10.1016/j.actamat.2013.01.042",
+      "volume": "61",
+      "author": "F Otto",
+      "year": "2013",
+      "unstructured": "Otto, F., Yang, Y., Bei, H. & George, E. Relative effects of enthalpy and entropy on the phase stability of equiatomic high-entropy alloys. Acta Mater. 61, 2628\u20132638 (2013).",
+      "journal-title": "Acta Mater."
+     },
+     {
+      "key": "BFncomms9485_CR27",
+      "doi-asserted-by": "publisher",
+      "first-page": "131",
+      "DOI": "10.1016/j.intermet.2013.10.024",
+      "volume": "46",
+      "author": "Z Wu",
+      "year": "2014",
+      "unstructured": "Wu, Z., Bei, H., Otto, F., Pharr, G. & George, E. Recovery, recrystallization, grain growth and phase stability of a family of FCC-structured multi-component equiatomic solid solution alloys. Intermetallics 46, 131\u2013140 (2014).",
+      "journal-title": "Intermetallics"
+     },
+     {
+      "key": "BFncomms9485_CR28",
+      "doi-asserted-by": "publisher",
+      "first-page": "1",
+      "DOI": "10.1016/j.calphad.2013.10.006",
+      "volume": "45",
+      "author": "F Zhang",
+      "year": "2014",
+      "unstructured": "Zhang, F. et al. An understanding of high entropy alloys from phase diagram calculations. Calphad 45, 1\u201310 (2014).",
+      "journal-title": "Calphad"
+     },
+     {
+      "key": "BFncomms9485_CR29",
+      "doi-asserted-by": "publisher",
+      "first-page": "5964",
+      "DOI": "10.1038/ncomms6964",
+      "volume": "6",
+      "author": "L Santodonato",
+      "year": "2015",
+      "unstructured": "Santodonato, L. et al. Deviation from high-entropy configurations in the atomic distributions of a multi-principal-element alloy. Nat. Commun. 6, 5964 (2015).",
+      "journal-title": "Nat. Commun."
+     },
+     {
+      "key": "BFncomms9485_CR30",
+      "doi-asserted-by": "publisher",
+      "first-page": "2701",
+      "DOI": "10.1016/0022-1902(67)80008-3",
+      "volume": "29",
+      "author": "A Navrotsky",
+      "year": "1967",
+      "unstructured": "Navrotsky, A. & Kleppa, O. The thermodynamics of cation distributions in simple spinels. J. Inorg. Nucl. Chem. 29, 2701\u20132714 (1967).",
+      "journal-title": "J. Inorg. Nucl. Chem."
+     },
+     {
+      "key": "BFncomms9485_CR31",
+      "doi-asserted-by": "publisher",
+      "first-page": "479",
+      "DOI": "10.1016/0022-1902(68)80475-0",
+      "volume": "30",
+      "author": "A Navrotsky",
+      "year": "1968",
+      "unstructured": "Navrotsky, A. & Kleppa, O. Thermodynamics of formation of simple spinels. J. Inorg. Nucl. Chem. 30, 479\u2013498 (1968).",
+      "journal-title": "J. Inorg. Nucl. Chem."
+     },
+     {
+      "key": "BFncomms9485_CR32",
+      "doi-asserted-by": "publisher",
+      "first-page": "61",
+      "DOI": "10.1016/0040-6031(87)80241-1",
+      "volume": "114",
+      "author": "S Jones",
+      "year": "1987",
+      "unstructured": "Jones, S., Fenerty, J. & Pearce, J. The enantiotropic phase transition of antimony(III) oxide. Thermochim. Acta 114, 61\u201366 (1987).",
+      "journal-title": "Thermochim. Acta"
+     },
+     {
+      "key": "BFncomms9485_CR33",
+      "doi-asserted-by": "publisher",
+      "first-page": "540",
+      "DOI": "10.1098/rspa.1935.0165",
+      "volume": "151",
+      "author": "W Bragg",
+      "year": "1935",
+      "unstructured": "Bragg, W. & Williams, E. The effect of thermal agitation on atomic arrangement in alloys. II. Proc. R. Soc. Lond. A 151, 540\u2013566 (1935).",
+      "journal-title": "Proc. R. Soc. Lond. A"
+     },
+     {
+      "key": "BFncomms9485_CR34",
+      "doi-asserted-by": "publisher",
+      "first-page": "1321",
+      "DOI": "10.1016/0022-3697(85)90133-7",
+      "volume": "46",
+      "author": "G Knapp",
+      "year": "1985",
+      "unstructured": "Knapp, G., Nevitt, M., Aldred, A. & Klippert, T. An EXAFS study of interionic distances in complex lanthanide oxides. J. Phys. Chem. Solids 46, 1321\u20131325 (1985).",
+      "journal-title": "J. Phys. Chem. Solids"
+     },
+     {
+      "key": "BFncomms9485_CR35",
+      "doi-asserted-by": "publisher",
+      "first-page": "9",
+      "DOI": "10.1016/0146-3535(84)90012-1",
+      "volume": "10",
+      "author": "G Antonioli",
+      "year": "1984",
+      "unstructured": "Antonioli, G., Lottici, P., Parisini, A. & Razzetti, C. EXAFS study of mixed crystals of the AIIBIII2XVI4 family. Prog. Cryst. Growth Charact. 10, 9\u201318 (1984).",
+      "journal-title": "Prog. Cryst. Growth Charact."
+     },
+     {
+      "key": "BFncomms9485_CR36",
+      "doi-asserted-by": "publisher",
+      "first-page": "264",
+      "DOI": "10.1016/0022-4596(81)90044-X",
+      "volume": "38",
+      "author": "P Davies",
+      "year": "1981",
+      "unstructured": "Davies, P. & Navrotsky, A. Thermodynamics of solid solution formation in NiO-MgO and NiO-ZnO. J. Solid State Chem. 38, 264\u2013276 (1981).",
+      "journal-title": "J. Solid State Chem."
+     },
+     {
+      "key": "BFncomms9485_CR37",
+      "doi-asserted-by": "publisher",
+      "first-page": "453",
+      "DOI": "10.1111/j.1151-2916.1986.tb07444.x",
+      "volume": "69",
+      "author": "J Bularzik",
+      "year": "1986",
+      "unstructured": "Bularzik, J., Davies, P. & Navrotsky, A. Thermodynamics of solid-solution formation in NiO-CuO. J. Am. Ceram. Soc. 69, 453\u2013457 (1986).",
+      "journal-title": "J. Am. Ceram. Soc."
+     },
+     {
+      "key": "BFncomms9485_CR38",
+      "unstructured": "Megaw, H. Crystal Structures: A Working Approach Saunders (1973)."
+     },
+     {
+      "key": "BFncomms9485_CR39",
+      "doi-asserted-by": "publisher",
+      "first-page": "1759",
+      "DOI": "10.1351/pac199466091759",
+      "volume": "66",
+      "author": "A Navrotsky",
+      "year": "1994",
+      "unstructured": "Navrotsky, A. Thermochemistry of perovskite-related oxides with high oxidation states: superconductors, sensors, fuel cell materials. Pure Appl. Chem. 66, 1759\u20131764 (1994).",
+      "journal-title": "Pure Appl. Chem."
+     },
+     {
+      "key": "BFncomms9485_CR40",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Calvin, S. XAFS for Everyone CRC (2013).",
+      "DOI": "10.1201/b14843"
+     },
+     {
+      "key": "BFncomms9485_CR41",
+      "doi-asserted-by": "publisher",
+      "first-page": "251",
+      "DOI": "10.1016/S0304-3991(03)00092-5",
+      "volume": "96",
+      "author": "P Voyles",
+      "year": "2003",
+      "unstructured": "Voyles, P., Grazul, J. & Muller, D. Imaging individual atoms inside crystals with ADF-STEM. Ultramicroscopy 96, 251\u2013273 (2003).",
+      "journal-title": "Ultramicroscopy"
+     }
+    ],
+    "container-title": [
+     "Nature Communications"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://www.nature.com/articles/ncomms9485.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://www.nature.com/articles/ncomms9485",
+      "content-type": "text/html",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://www.nature.com/articles/ncomms9485.pdf",
+      "content-type": "application/pdf",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2023,
+       1,
+       5
+      ]
+     ],
+     "date-time": "2023-01-05T05:46:33Z",
+     "timestamp": 1672897593000
+    },
+    "score": 35.491188,
+    "resource": {
+     "primary": {
+      "URL": "https://www.nature.com/articles/ncomms9485"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2015,
+       9,
+       29
+      ]
+     ]
+    },
+    "references-count": 41,
+    "journal-issue": {
+     "issue": "1",
+     "published-online": {
+      "date-parts": [
+       [
+        2015,
+        12,
+        22
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "BFncomms9485"
+    ],
+    "URL": "https://doi.org/10.1038/ncomms9485",
+    "ISSN": [
+     "2041-1723"
+    ],
+    "issn-type": [
+     {
+      "value": "2041-1723",
+      "type": "electronic"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2015,
+       9,
+       29
+      ]
+     ]
+    },
+    "assertion": [
+     {
+      "value": "8 April 2015",
+      "order": 1,
+      "name": "received",
+      "label": "Received",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "25 August 2015",
+      "order": 2,
+      "name": "accepted",
+      "label": "Accepted",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "29 September 2015",
+      "order": 3,
+      "name": "first_online",
+      "label": "First Online",
+      "group": {
+       "name": "ArticleHistory",
+       "label": "Article History"
+      }
+     },
+     {
+      "value": "The authors declare no competing financial interests.",
+      "order": 1,
+      "name": "Ethics",
+      "group": {
+       "name": "EthicsHeading",
+       "label": "Competing interests"
+      }
+     }
+    ],
+    "article-number": "8485"
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       15
+      ]
+     ],
+     "date-time": "2026-11-15T13:36:12Z",
+     "timestamp": 1794749772136,
+     "version": "4.9.1"
+    },
+    "description": "Supplemental Information for 10.1021/acs.chemmater.4c01702",
+    "reference-count": 0,
+    "publisher": "American Chemical Society (ACS)",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "DOI": "10.1021/acs.chemmater.4c01702.s001",
+    "type": "component",
+    "created": {
+     "date-parts": [
+      [
+       2024,
+       9,
+       19
+      ]
+     ],
+     "date-time": "2024-09-19T20:00:22Z",
+     "timestamp": 1726776022000
+    },
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "Short-Range Order and Local Distortions in Entropy Stabilized Oxides"
+    ],
+    "prefix": "10.1021",
+    "member": "316",
+    "deposited": {
+     "date-parts": [
+      [
+       2024,
+       10,
+       8
+      ]
+     ],
+     "date-time": "2024-10-08T04:05:51Z",
+     "timestamp": 1728360351000
+    },
+    "score": 31.526157,
+    "resource": {
+     "primary": {
+      "URL": "https://pubs.acs.org/doi/suppl/10.1021/acs.chemmater.4c01702/suppl_file/cm4c01702_si_001.pdf"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       null
+      ]
+     ]
+    },
+    "references-count": 0,
+    "URL": "https://doi.org/10.1021/acs.chemmater.4c01702.s001",
+    "relation": {
+     "is-part-of": [
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1021/acs.chemmater.4c01702",
+       "asserted-by": "object"
+      }
+     ],
+     "is-component-of": [
+      {
+       "id-type": "doi",
+       "id": "10.1021/acs.chemmater.4c01702",
+       "asserted-by": "object"
+      }
+     ]
+    }
+   }
+  ],
+  "items-per-page": 3,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ }
+}
