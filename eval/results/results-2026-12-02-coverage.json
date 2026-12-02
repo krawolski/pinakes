@@ -1,0 +1,290 @@
+{
+ "meta": {
+  "date": "2026-12-02T12:59:23+00:00",
+  "pinakes": "0.1.0",
+  "commit": "341b90e",
+  "providers": "openalex (verified 2026-12-02), crossref (verified 2026-12-02), inspire (verified 2026-12-02), semantic_scholar (verified 2026-12-02), arxiv (verified 2026-12-02), doaj (verified 2026-12-02)"
+ },
+ "coverage": [
+  {
+   "query_id": "hep-higgs",
+   "source": "openalex",
+   "found": 0,
+   "relevant": 6,
+   "note": "",
+   "recall": 0.0
+  },
+  {
+   "query_id": "hep-higgs",
+   "source": "crossref",
+   "found": 0,
+   "relevant": 6,
+   "note": "",
+   "recall": 0.0
+  },
+  {
+   "query_id": "hep-higgs",
+   "source": "semantic_scholar",
+   "found": 0,
+   "relevant": 6,
+   "note": "no answer: No provider could serve 'search_text'. Tried: semantic_scholar: rate_limited (HT",
+   "recall": 0.0
+  },
+  {
+   "query_id": "hep-higgs",
+   "source": "inspire",
+   "found": 0,
+   "relevant": 6,
+   "note": "",
+   "recall": 0.0
+  },
+  {
+   "query_id": "hep-higgs",
+   "source": "arxiv",
+   "found": 0,
+   "relevant": 6,
+   "note": "no answer: No provider could serve 'search_text'. Tried: arxiv: forbidden (HTTP 403: the pr",
+   "recall": 0.0
+  },
+  {
+   "query_id": "hep-higgs",
+   "source": "doaj",
+   "found": 0,
+   "relevant": 6,
+   "note": "",
+   "recall": 0.0
+  },
+  {
+   "query_id": "hep-higgs",
+   "source": "merged",
+   "found": 0,
+   "relevant": 6,
+   "note": "failed: arxiv",
+   "recall": 0.0
+  },
+  {
+   "query_id": "hep-neutrino-oscillation",
+   "source": "openalex",
+   "found": 1,
+   "relevant": 5,
+   "note": "",
+   "recall": 0.2
+  },
+  {
+   "query_id": "hep-neutrino-oscillation",
+   "source": "crossref",
+   "found": 0,
+   "relevant": 5,
+   "note": "",
+   "recall": 0.0
+  },
+  {
+   "query_id": "hep-neutrino-oscillation",
+   "source": "semantic_scholar",
+   "found": 0,
+   "relevant": 5,
+   "note": "no answer: No provider could serve 'search_text'. Tried: semantic_scholar: rate_limited (HT",
+   "recall": 0.0
+  },
+  {
+   "query_id": "hep-neutrino-oscillation",
+   "source": "inspire",
+   "found": 0,
+   "relevant": 5,
+   "note": "",
+   "recall": 0.0
+  },
+  {
+   "query_id": "hep-neutrino-oscillation",
+   "source": "arxiv",
+   "found": 0,
+   "relevant": 5,
+   "note": "no answer: No provider could serve 'search_text'. Tried: arxiv: forbidden (HTTP 403: the pr",
+   "recall": 0.0
+  },
+  {
+   "query_id": "hep-neutrino-oscillation",
+   "source": "doaj",
+   "found": 0,
+   "relevant": 5,
+   "note": "",
+   "recall": 0.0
+  },
+  {
+   "query_id": "hep-neutrino-oscillation",
+   "source": "merged",
+   "found": 1,
+   "relevant": 5,
+   "note": "failed: arxiv",
+   "recall": 0.2
+  },
+  {
+   "query_id": "mat-graphene",
+   "source": "openalex",
+   "found": 1,
+   "relevant": 6,
+   "note": "",
+   "recall": 0.16666666666666666
+  },
+  {
+   "query_id": "mat-graphene",
+   "source": "crossref",
+   "found": 0,
+   "relevant": 6,
+   "note": "",
+   "recall": 0.0
+  },
+  {
+   "query_id": "mat-graphene",
+   "source": "semantic_scholar",
+   "found": 0,
+   "relevant": 6,
+   "note": "no answer: No provider could serve 'search_text'. Tried: semantic_scholar: rate_limited (HT",
+   "recall": 0.0
+  },
+  {
+   "query_id": "mat-graphene",
+   "source": "inspire",
+   "found": 2,
+   "relevant": 6,
+   "note": "",
+   "recall": 0.3333333333333333
+  },
+  {
+   "query_id": "mat-graphene",
+   "source": "arxiv",
+   "found": 0,
+   "relevant": 6,
+   "note": "no answer: No provider could serve 'search_text'. Tried: arxiv: forbidden (HTTP 403: the pr",
+   "recall": 0.0
+  },
+  {
+   "query_id": "mat-graphene",
+   "source": "doaj",
+   "found": 0,
+   "relevant": 6,
+   "note": "",
+   "recall": 0.0
+  },
+  {
+   "query_id": "mat-graphene",
+   "source": "merged",
+   "found": 2,
+   "relevant": 6,
+   "note": "failed: arxiv",
+   "recall": 0.3333333333333333
+  },
+  {
+   "query_id": "mat-perovskite-pv",
+   "source": "openalex",
+   "found": 3,
+   "relevant": 6,
+   "note": "",
+   "recall": 0.5
+  },
+  {
+   "query_id": "mat-perovskite-pv",
+   "source": "crossref",
+   "found": 0,
+   "relevant": 6,
+   "note": "",
+   "recall": 0.0
+  },
+  {
+   "query_id": "mat-perovskite-pv",
+   "source": "semantic_scholar",
+   "found": 0,
+   "relevant": 6,
+   "note": "no answer: No provider could serve 'search_text'. Tried: semantic_scholar: rate_limited (HT",
+   "recall": 0.0
+  },
+  {
+   "query_id": "mat-perovskite-pv",
+   "source": "inspire",
+   "found": 0,
+   "relevant": 6,
+   "note": "",
+   "recall": 0.0
+  },
+  {
+   "query_id": "mat-perovskite-pv",
+   "source": "arxiv",
+   "found": 0,
+   "relevant": 6,
+   "note": "no answer: No provider could serve 'search_text'. Tried: arxiv: forbidden (HTTP 403: the pr",
+   "recall": 0.0
+  },
+  {
+   "query_id": "mat-perovskite-pv",
+   "source": "doaj",
+   "found": 0,
+   "relevant": 6,
+   "note": "",
+   "recall": 0.0
+  },
+  {
+   "query_id": "mat-perovskite-pv",
+   "source": "merged",
+   "found": 2,
+   "relevant": 6,
+   "note": "failed: semantic_scholar",
+   "recall": 0.3333333333333333
+  },
+  {
+   "query_id": "cs-deep-learning",
+   "source": "openalex",
+   "found": 0,
+   "relevant": 6,
+   "note": "",
+   "recall": 0.0
+  },
+  {
+   "query_id": "cs-deep-learning",
+   "source": "crossref",
+   "found": 0,
+   "relevant": 6,
+   "note": "",
+   "recall": 0.0
+  },
+  {
+   "query_id": "cs-deep-learning",
+   "source": "semantic_scholar",
+   "found": 0,
+   "relevant": 6,
+   "note": "no answer: No provider could serve 'search_text'. Tried: semantic_scholar: rate_limited (HT",
+   "recall": 0.0
+  },
+  {
+   "query_id": "cs-deep-learning",
+   "source": "inspire",
+   "found": 0,
+   "relevant": 6,
+   "note": "",
+   "recall": 0.0
+  },
+  {
+   "query_id": "cs-deep-learning",
+   "source": "arxiv",
+   "found": 0,
+   "relevant": 6,
+   "note": "no answer: No provider could serve 'search_text'. Tried: arxiv: forbidden (HTTP 403: the pr",
+   "recall": 0.0
+  },
+  {
+   "query_id": "cs-deep-learning",
+   "source": "doaj",
+   "found": 0,
+   "relevant": 6,
+   "note": "",
+   "recall": 0.0
+  },
+  {
+   "query_id": "cs-deep-learning",
+   "source": "merged",
+   "found": 0,
+   "relevant": 6,
+   "note": "failed: arxiv,semantic_scholar",
+   "recall": 0.0
+  }
+ ]
+}

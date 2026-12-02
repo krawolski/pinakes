@@ -1,0 +1,38 @@
+{
+ "meta": {
+  "date": "2026-12-02T12:50:53+00:00",
+  "pinakes": "0.1.0",
+  "commit": "8509f7d",
+  "providers": "openalex (verified 2026-12-02), crossref (verified 2026-12-02), inspire (verified 2026-12-02), semantic_scholar (verified 2026-12-02), arxiv (verified 2026-12-02), doaj (verified 2026-12-02)"
+ },
+ "resilience": [
+  {
+   "exhausted": "none",
+   "with_failover_success": 1.0,
+   "without_failover_success": 1.0,
+   "with_failover_ms": 80.1,
+   "without_failover_ms": 67.2
+  },
+  {
+   "exhausted": "openalex",
+   "with_failover_success": 1.0,
+   "without_failover_success": 0.0,
+   "with_failover_ms": 71.2,
+   "without_failover_ms": 1.5
+  },
+  {
+   "exhausted": "crossref",
+   "with_failover_success": 1.0,
+   "without_failover_success": 0.0,
+   "with_failover_ms": 78.4,
+   "without_failover_ms": 1.3
+  },
+  {
+   "exhausted": "doaj",
+   "with_failover_success": 1.0,
+   "without_failover_success": 0.0,
+   "with_failover_ms": 67.8,
+   "without_failover_ms": 1.3
+  }
+ ]
+}

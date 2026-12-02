@@ -1,0 +1,48 @@
+{
+ "meta": {
+  "date": "2026-12-02T13:10:25+00:00",
+  "pinakes": "0.1.0",
+  "commit": "ee159b2",
+  "providers": "openalex (verified 2026-12-02), crossref (verified 2026-12-02), inspire (verified 2026-12-02), semantic_scholar (verified 2026-12-02), arxiv (verified 2026-12-02), doaj (verified 2026-12-02)"
+ },
+ "hallucination": [
+  {
+   "providers": "crossref",
+   "real": {
+    "FOUND": 98,
+    "NOT_FOUND": 1,
+    "PARTIAL": 1
+   },
+   "fabricated": {
+    "NOT_FOUND": 87,
+    "PARTIAL": 13
+   },
+   "false_found": [],
+   "missed_real": [
+    "real-028:NOT_FOUND",
+    "real-093:PARTIAL"
+   ],
+   "recall": 0.98,
+   "precision": 1.0
+  },
+  {
+   "providers": "all enabled",
+   "real": {
+    "FOUND": 98,
+    "NOT_FOUND": 1,
+    "PARTIAL": 1
+   },
+   "fabricated": {
+    "NOT_FOUND": 87,
+    "PARTIAL": 13
+   },
+   "false_found": [],
+   "missed_real": [
+    "real-028:NOT_FOUND",
+    "real-093:PARTIAL"
+   ],
+   "recall": 0.98,
+   "precision": 1.0
+  }
+ ]
+}

@@ -35,7 +35,9 @@ async def hallucination_section(limit: int | None, sets: list) -> tuple[list[str
         rejected = s.false_found[:10] or ""
         lines.append(f"| {s.providers} | {percent(s.recall)} | {percent(s.precision)} | "
                      f"{len(s.false_found)} {rejected} | {counts(s.real)} | {counts(s.fabricated)} |")
-        raw.append({**asdict(s), "recall": s.recall, "precision": s.precision})
+        raw.append({"providers": s.providers, "real": dict(s.real), "fabricated": dict(s.fabricated),
+                    "false_found": s.false_found, "missed_real": s.missed_real,
+                    "recall": s.recall, "precision": s.precision})  # asdict() mangles Counter keys
     return lines, raw
 
 
