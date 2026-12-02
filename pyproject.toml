@@ -48,6 +48,7 @@ select = ["E", "F", "I", "B", "UP", "SIM", "PLR0913"]
 [tool.ruff.lint.per-file-ignores]
 # MCP tool parameters are the tool's input schema; flat arguments are easier for models.
 "src/pinakes/server.py" = ["PLR0913"]
+"src/pinakes/tools_analysis.py" = ["PLR0913"]
 
 [tool.ruff.lint.pylint]
 max-args = 4

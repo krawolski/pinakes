@@ -21,6 +21,7 @@ from pinakes.services.schemas import (
     StatusEnvelope,
     VerifyEnvelope,
 )
+from pinakes.tools_analysis import register_analysis_tools
 
 MAX_RESULTS = 50
 READ_ONLY_OPEN_WORLD = ToolAnnotations(read_only_hint=True, open_world_hint=True,
@@ -105,4 +106,5 @@ def build_server(gateway: Gateway) -> MCPServer:
         """Per provider: enabled, missing keys, circuit-breaker state, calls today, budget left."""
         return to_result(gateway.status(), "lit_status")
 
+    register_analysis_tools(server, gateway, READ_ONLY_OPEN_WORLD, to_result, failure_result)
     return server

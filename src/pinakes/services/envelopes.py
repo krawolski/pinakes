@@ -4,6 +4,8 @@ from __future__ import annotations
 
 from typing import Any
 
+from pydantic import BaseModel
+
 from pinakes.core.envelope import Envelope
 from pinakes.core.sanitize import INJECTION_FLAG, sanitize_text
 from pinakes.core.work import Work
@@ -36,12 +38,17 @@ def clean_works(works: list[Work]) -> list[Work]:
     return [cap_abstract(sanitize_work(work)) for work in works]
 
 
+def has_injection_flag(data: Any) -> bool:
+    """True if any record anywhere in the result was flagged by the sanitiser."""
+    items = data if isinstance(data, list) else [data]
+    return any(INJECTION_FLAG in item.model_dump_json() for item in items if isinstance(item, BaseModel))
+
+
 def envelope_from(routed: RoutedResult, data: Any) -> Envelope:
-    answered = [provider for provider, _ in routed.answers]
+    answered = list(dict.fromkeys(provider for provider, _ in routed.answers))
     envelope = Envelope(data=data, providers_answered=answered,
                         fallbacks_used=routed.failed_providers, attempts=routed.attempts)
-    works = data if isinstance(data, list) else [data]
-    if any(isinstance(w, Work) and INJECTION_FLAG in w.flags for w in works):
+    if has_injection_flag(data):
         envelope.warnings.append(INJECTION_WARNING)
     if routed.failed_providers:
         envelope.warnings.append("Some providers failed or were skipped: "

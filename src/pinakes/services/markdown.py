@@ -8,6 +8,7 @@ from pinakes.core.envelope import Envelope
 from pinakes.core.work import Work
 
 MAX_AUTHORS_SHOWN = 3
+MAX_LINES = 15
 
 
 def work_line(work: Work) -> str:
@@ -42,6 +43,10 @@ def render(envelope: Envelope, heading: str) -> str:
         lines.append(f"Verdict: {data.verdict} (confidence {data.confidence})")
         if data.matched_work:
             lines.append(work_line(data.matched_work))
+    elif hasattr(data, "summary"):
+        lines.append(data.summary)
+        nested = getattr(data, "works", None) or [i.work for i in getattr(data, "items", [])]
+        lines += [work_line(work) for work in nested[:MAX_LINES]]
     elif data is None:
         lines.append("Nothing found.")
     lines += footer(envelope)
