@@ -59,3 +59,33 @@ async def test_verify_real_and_fabricated_references():
     print(real.content[0].text, "\n", fake.content[0].text)
     assert real.structured_content["data"]["verdict"] == "FOUND"
     assert fake.structured_content["data"]["verdict"] == "NOT_FOUND"
+
+
+PHASE4_CALLS = [
+    ("lit_trending", {"query": "high-entropy perovskite oxides", "limit": 15}),
+    ("lit_citations", {"identifier": "10.1038/ncomms9485", "direction": "references", "limit": 10}),
+    ("lit_citations", {"identifier": "10.1038/ncomms9485", "direction": "cited_by", "depth": 2, "limit": 5}),
+    ("lit_related", {"identifier": "10.1038/ncomms9485", "limit": 5}),
+    ("lit_expand_terms", {"query": "high-entropy oxides"}),
+    ("lit_debate_map", {"query": "high-entropy perovskite oxides", "limit": 25}),
+    ("lit_duplication_check", {"idea": "solar lanterns reduce kerosene use in rural households",
+                               "population": "rural households", "geography": "Kenya"}),
+    ("lit_gap_saturation", {"query": "high-entropy perovskite oxides"}),
+    ("lit_journal_profile", {"issn": "2041-1723"}),
+    ("lit_find_fulltext", {"identifier": "10.1038/ncomms9485"}),
+    ("lit_check_retraction", {"identifier": "10.1177/1758835919874651"}),
+    ("lit_export", {"identifiers": ["10.1038/ncomms9485", "10.1016/j.physletb.2012.08.020"],
+                    "format": "bibtex"}),
+]
+
+
+async def test_every_analysis_tool_answers_live():
+    async with Client(build_server(build_gateway())) as client:
+        for name, arguments in PHASE4_CALLS:
+            result = await client.call_tool(name, arguments)
+            envelope = result.structured_content or {}
+            data = envelope.get("data") or {}
+            summary = data.get("summary") if isinstance(data, dict) else ""
+            print(f"{name}: error={result.is_error} answered={envelope.get('providers_answered')} "
+                  f"fallbacks={envelope.get('fallbacks_used')} | {summary}")
+            assert not result.is_error, result.content[0].text

@@ -13,7 +13,9 @@ from pinakes.server import build_server
 from pinakes.services.gateway import Gateway
 from tests.fakes import ScriptedProvider, make_work
 
-TOOLS = {"lit_search", "lit_get_paper", "lit_verify_citation", "lit_status"}
+TOOLS = {"lit_search", "lit_get_paper", "lit_verify_citation", "lit_status", "lit_trending", "lit_citations",
+         "lit_related", "lit_expand_terms", "lit_debate_map", "lit_duplication_check", "lit_gap_saturation",
+         "lit_journal_profile", "lit_find_fulltext", "lit_check_retraction", "lit_export"}
 ROST_DOI = "10.1038/ncomms9485"
 VERIFYING = [Capability.SEARCH_TEXT, Capability.GET_WORK, Capability.VERIFY_REFERENCE]
 

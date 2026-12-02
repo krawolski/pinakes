@@ -1,0 +1,1076 @@
+{
+ "id": "https://openalex.org/S64187185",
+ "issn_l": "2041-1723",
+ "issn": [
+  "2041-1723"
+ ],
+ "display_name": "Nature Communications",
+ "host_organization": "https://openalex.org/P4310319908",
+ "host_organization_name": "Nature Portfolio",
+ "host_organization_lineage": [
+  "https://openalex.org/P4310319908",
+  "https://openalex.org/P4310319965"
+ ],
+ "works_count": 94623,
+ "oa_works_count": 94581,
+ "cited_by_count": 8803078,
+ "summary_stats": {
+  "2yr_mean_citedness": 20.69,
+  "h_index": 793,
+  "i10_index": 76020
+ },
+ "is_oa": true,
+ "is_in_doaj": true,
+ "is_in_doaj_since_year": 2015,
+ "is_high_oa_rate": false,
+ "is_high_oa_rate_since_year": null,
+ "is_in_scielo": false,
+ "is_ojs": false,
+ "is_preprint_repository": false,
+ "is_core": true,
+ "listed_in": [
+  "anvur-class-a",
+  "anvur-scientific",
+  "cwts-core",
+  "doaj",
+  "dongbi-a",
+  "doyens",
+  "jufo-3",
+  "ki-jl-3",
+  "medline",
+  "norway-2",
+  "oarl",
+  "poland-200",
+  "russia-white-list-1",
+  "vabb-shw"
+ ],
+ "oa_flip_year": 2014,
+ "first_publication_year": 1970,
+ "last_publication_year": 2026,
+ "ids": {
+  "openalex": "https://openalex.org/S64187185",
+  "issn_l": "2041-1723",
+  "issn": [
+   "2041-1723"
+  ],
+  "mag": "64187185",
+  "wikidata": "https://www.wikidata.org/entity/Q573880"
+ },
+ "homepage_url": "http://www.nature.com/ncomms/index.html",
+ "apc_prices": [
+  {
+   "price": 7350,
+   "currency": "USD"
+  },
+  {
+   "price": 6150,
+   "currency": "EUR"
+  },
+  {
+   "price": 5490,
+   "currency": "GBP"
+  }
+ ],
+ "apc_usd": 7350,
+ "apc_usd_by_year": [
+  {
+   "year": 2025,
+   "price": 6990
+  },
+  {
+   "year": 2024,
+   "price": 6790
+  },
+  {
+   "year": 2023,
+   "price": 6290
+  },
+  {
+   "year": 2022,
+   "price": 5890
+  },
+  {
+   "year": 2021,
+   "price": 5560
+  },
+  {
+   "year": 2020,
+   "price": 5380
+  },
+  {
+   "year": 2019,
+   "price": 5200
+  }
+ ],
+ "country_code": "GB",
+ "societies": [],
+ "alternate_titles": [],
+ "type": "journal",
+ "topics": [
+  {
+   "id": "https://openalex.org/T10222",
+   "display_name": "Genomics and Chromatin Dynamics",
+   "count": 3470,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1312",
+    "display_name": "Molecular Biology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10275",
+   "display_name": "2D Materials and Applications",
+   "count": 2405,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2505",
+    "display_name": "Materials Chemistry"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/25",
+    "display_name": "Materials Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10044",
+   "display_name": "Protein Structure and Dynamics",
+   "count": 2222,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1312",
+    "display_name": "Molecular Biology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10120",
+   "display_name": "Bacterial Genetics and Biotechnology",
+   "count": 2181,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1311",
+    "display_name": "Genetics"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10077",
+   "display_name": "Neuroscience and Neuropharmacology Research",
+   "count": 2127,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2804",
+    "display_name": "Cellular and Molecular Neuroscience"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/28",
+    "display_name": "Neuroscience"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10269",
+   "display_name": "Epigenetics and DNA Methylation",
+   "count": 1850,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1312",
+    "display_name": "Molecular Biology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10268",
+   "display_name": "Developmental Biology and Gene Regulation",
+   "count": 1844,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1312",
+    "display_name": "Molecular Biology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10521",
+   "display_name": "RNA and protein synthesis mechanisms",
+   "count": 1810,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1312",
+    "display_name": "Molecular Biology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10657",
+   "display_name": "Topological Materials and Phenomena",
+   "count": 1807,
+   "subfield": {
+    "id": "https://openalex.org/subfields/3104",
+    "display_name": "Condensed Matter Physics"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/31",
+    "display_name": "Physics and Astronomy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10261",
+   "display_name": "Genetic Associations and Epidemiology",
+   "count": 1769,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1311",
+    "display_name": "Genetics"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10031",
+   "display_name": "T-cell and B-cell Immunology",
+   "count": 1743,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2403",
+    "display_name": "Immunology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/24",
+    "display_name": "Immunology and Microbiology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10030",
+   "display_name": "Electrocatalysts for Energy Conversion",
+   "count": 1714,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11289",
+   "display_name": "Single-cell and spatial transcriptomics",
+   "count": 1668,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1312",
+    "display_name": "Molecular Biology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10604",
+   "display_name": "RNA Research and Splicing",
+   "count": 1662,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1312",
+    "display_name": "Molecular Biology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11162",
+   "display_name": "Enzyme Structure and Function",
+   "count": 1645,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1315",
+    "display_name": "Structural Biology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10158",
+   "display_name": "Cancer Immunotherapy and Biomarkers",
+   "count": 1641,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2730",
+    "display_name": "Oncology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/27",
+    "display_name": "Medicine"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/4",
+    "display_name": "Health Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11682",
+   "display_name": "Advanced Condensed Matter Physics",
+   "count": 1638,
+   "subfield": {
+    "id": "https://openalex.org/subfields/3104",
+    "display_name": "Condensed Matter Physics"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/31",
+    "display_name": "Physics and Astronomy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10118",
+   "display_name": "SARS-CoV-2 and COVID-19 Research",
+   "count": 1539,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2725",
+    "display_name": "Infectious Diseases"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/27",
+    "display_name": "Medicine"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/4",
+    "display_name": "Health Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10123",
+   "display_name": "DNA Repair Mechanisms",
+   "count": 1539,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1312",
+    "display_name": "Molecular Biology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10083",
+   "display_name": "Graphene research and applications",
+   "count": 1462,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2505",
+    "display_name": "Materials Chemistry"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/25",
+    "display_name": "Materials Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10581",
+   "display_name": "Neural dynamics and brain function",
+   "count": 1383,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2805",
+    "display_name": "Cognitive Neuroscience"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/28",
+    "display_name": "Neuroscience"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10015",
+   "display_name": "Genomics and Phylogenetic Studies",
+   "count": 1382,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1312",
+    "display_name": "Molecular Biology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10878",
+   "display_name": "CRISPR and Genetic Engineering",
+   "count": 1382,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1312",
+    "display_name": "Molecular Biology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10382",
+   "display_name": "Quantum and electron transport phenomena",
+   "count": 1381,
+   "subfield": {
+    "id": "https://openalex.org/subfields/3104",
+    "display_name": "Condensed Matter Physics"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/31",
+    "display_name": "Physics and Astronomy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10049",
+   "display_name": "Magnetic properties of thin films",
+   "count": 1312,
+   "subfield": {
+    "id": "https://openalex.org/subfields/3104",
+    "display_name": "Condensed Matter Physics"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/31",
+    "display_name": "Physics and Astronomy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  }
+ ],
+ "topic_share": [
+  {
+   "id": "https://openalex.org/T12610",
+   "display_name": "RNA regulation and disease",
+   "value": 0.0138846,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1312",
+    "display_name": "Molecular Biology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10657",
+   "display_name": "Topological Materials and Phenomena",
+   "value": 0.0129854,
+   "subfield": {
+    "id": "https://openalex.org/subfields/3104",
+    "display_name": "Condensed Matter Physics"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/31",
+    "display_name": "Physics and Astronomy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11289",
+   "display_name": "Single-cell and spatial transcriptomics",
+   "value": 0.0124099,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1312",
+    "display_name": "Molecular Biology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12065",
+   "display_name": "Hippo pathway signaling and YAP/TAZ",
+   "value": 0.0109122,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1307",
+    "display_name": "Cell Biology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11041",
+   "display_name": "Ubiquitin and proteasome pathways",
+   "value": 0.0087227,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1312",
+    "display_name": "Molecular Biology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10275",
+   "display_name": "2D Materials and Applications",
+   "value": 0.0085462,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2505",
+    "display_name": "Materials Chemistry"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/25",
+    "display_name": "Materials Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12611",
+   "display_name": "Neural Networks and Reservoir Computing",
+   "value": 0.0084166,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1702",
+    "display_name": "Artificial Intelligence"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/17",
+    "display_name": "Computer Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10878",
+   "display_name": "CRISPR and Genetic Engineering",
+   "value": 0.0083652,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1312",
+    "display_name": "Molecular Biology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11784",
+   "display_name": "CO2 Reduction Techniques and Catalysts",
+   "value": 0.0081185,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2105",
+    "display_name": "Renewable Energy, Sustainability and the Environment"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/21",
+    "display_name": "Energy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12038",
+   "display_name": "Covalent Organic Framework Applications",
+   "value": 0.0079304,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2505",
+    "display_name": "Materials Chemistry"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/25",
+    "display_name": "Materials Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12534",
+   "display_name": "Protein Degradation and Inhibitors",
+   "value": 0.0075101,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1312",
+    "display_name": "Molecular Biology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10604",
+   "display_name": "RNA Research and Splicing",
+   "value": 0.0073488,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1312",
+    "display_name": "Molecular Biology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10247",
+   "display_name": "Perovskite Materials and Applications",
+   "value": 0.0072302,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2208",
+    "display_name": "Electrical and Electronic Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11482",
+   "display_name": "RNA modifications and cancer",
+   "value": 0.0071485,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1312",
+    "display_name": "Molecular Biology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11449",
+   "display_name": "Mechanical and Optical Resonators",
+   "value": 0.0070639,
+   "subfield": {
+    "id": "https://openalex.org/subfields/3107",
+    "display_name": "Atomic and Molecular Physics, and Optics"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/31",
+    "display_name": "Physics and Astronomy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11486",
+   "display_name": "Micro and Nano Robotics",
+   "value": 0.0070294,
+   "subfield": {
+    "id": "https://openalex.org/subfields/3104",
+    "display_name": "Condensed Matter Physics"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/31",
+    "display_name": "Physics and Astronomy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T10621",
+   "display_name": "Gene Regulatory Network Analysis",
+   "value": 0.0070121,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1312",
+    "display_name": "Molecular Biology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11582",
+   "display_name": "Nanopore and Nanochannel Transport Studies",
+   "value": 0.0068918,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2204",
+    "display_name": "Biomedical Engineering"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/22",
+    "display_name": "Engineering"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12528",
+   "display_name": "IL-33, ST2, and ILC Pathways",
+   "value": 0.0068783,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2403",
+    "display_name": "Immunology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/24",
+    "display_name": "Immunology and Microbiology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11262",
+   "display_name": "Quantum Mechanics and Non-Hermitian Physics",
+   "value": 0.0065846,
+   "subfield": {
+    "id": "https://openalex.org/subfields/3107",
+    "display_name": "Atomic and Molecular Physics, and Optics"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/31",
+    "display_name": "Physics and Astronomy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T11419",
+   "display_name": "Supramolecular Self-Assembly in Materials",
+   "value": 0.0063166,
+   "subfield": {
+    "id": "https://openalex.org/subfields/2502",
+    "display_name": "Biomaterials"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/25",
+    "display_name": "Materials Science"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12612",
+   "display_name": "Strong Light-Matter Interactions",
+   "value": 0.0060255,
+   "subfield": {
+    "id": "https://openalex.org/subfields/3107",
+    "display_name": "Atomic and Molecular Physics, and Optics"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/31",
+    "display_name": "Physics and Astronomy"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/3",
+    "display_name": "Physical Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T13187",
+   "display_name": "Diffusion and Search Dynamics",
+   "value": 0.006002,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1312",
+    "display_name": "Molecular Biology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T13127",
+   "display_name": "Biotin and Related Studies",
+   "value": 0.0059791,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1307",
+    "display_name": "Cell Biology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  },
+  {
+   "id": "https://openalex.org/T12835",
+   "display_name": "FOXO transcription factor regulation",
+   "value": 0.0058917,
+   "subfield": {
+    "id": "https://openalex.org/subfields/1312",
+    "display_name": "Molecular Biology"
+   },
+   "field": {
+    "id": "https://openalex.org/fields/13",
+    "display_name": "Biochemistry, Genetics and Molecular Biology"
+   },
+   "domain": {
+    "id": "https://openalex.org/domains/1",
+    "display_name": "Life Sciences"
+   }
+  }
+ ],
+ "counts_by_year": [
+  {
+   "year": 2026,
+   "works_count": 11818,
+   "oa_works_count": 11818,
+   "cited_by_count": 1678244
+  },
+  {
+   "year": 2025,
+   "works_count": 12669,
+   "oa_works_count": 12669,
+   "cited_by_count": 1437166
+  },
+  {
+   "year": 2024,
+   "works_count": 10941,
+   "oa_works_count": 10941,
+   "cited_by_count": 1192886
+  },
+  {
+   "year": 2023,
+   "works_count": 8536,
+   "oa_works_count": 8536,
+   "cited_by_count": 966843
+  },
+  {
+   "year": 2022,
+   "works_count": 7996,
+   "oa_works_count": 7996,
+   "cited_by_count": 870359
+  },
+  {
+   "year": 2021,
+   "works_count": 7370,
+   "oa_works_count": 7370,
+   "cited_by_count": 758703
+  },
+  {
+   "year": 2020,
+   "works_count": 6477,
+   "oa_works_count": 6477,
+   "cited_by_count": 570521
+  },
+  {
+   "year": 2019,
+   "works_count": 5836,
+   "oa_works_count": 5836,
+   "cited_by_count": 415612
+  },
+  {
+   "year": 2018,
+   "works_count": 5526,
+   "oa_works_count": 5526,
+   "cited_by_count": 316828
+  },
+  {
+   "year": 2017,
+   "works_count": 4550,
+   "oa_works_count": 4550,
+   "cited_by_count": 232149
+  },
+  {
+   "year": 2016,
+   "works_count": 3703,
+   "oa_works_count": 3703,
+   "cited_by_count": 165169
+  },
+  {
+   "year": 2015,
+   "works_count": 3351,
+   "oa_works_count": 3351,
+   "cited_by_count": 102312
+  },
+  {
+   "year": 2014,
+   "works_count": 2857,
+   "oa_works_count": 2839,
+   "cited_by_count": 55147
+  },
+  {
+   "year": 2013,
+   "works_count": 1663,
+   "oa_works_count": 1653,
+   "cited_by_count": 25307
+  },
+  {
+   "year": 2012,
+   "works_count": 726,
+   "oa_works_count": 722,
+   "cited_by_count": 11097
+  },
+  {
+   "year": 2011,
+   "works_count": 451,
+   "oa_works_count": 446,
+   "cited_by_count": 0
+  },
+  {
+   "year": 2010,
+   "works_count": 152,
+   "oa_works_count": 148,
+   "cited_by_count": 0
+  },
+  {
+   "year": 1970,
+   "works_count": 1,
+   "oa_works_count": 0,
+   "cited_by_count": 0
+  }
+ ],
+ "works_api_url": "https://api.openalex.org/works?filter=primary_location.source.id:S64187185",
+ "updated_date": "2026-12-02T02:08:24",
+ "created_date": "2016-06-24T00:00:00"
+}

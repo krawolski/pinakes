@@ -1,0 +1,209 @@
+{
+ "offset": 0,
+ "next": 5,
+ "data": [
+  {
+   "contexts": [],
+   "intents": [],
+   "citingPaper": {
+    "paperId": "5b6c24249fa4a13a10ba6149827a967bd21c41cc",
+    "externalIds": {
+     "DOI": "10.1016/j.ccr.2026.218790",
+     "CorpusId": 295951171
+    },
+    "title": "From atomic disorder to catalytic order: unveiling the mechanisms and challenges of high-entropy perovskite oxides in green energy electrocatalysis",
+    "year": 2027,
+    "authors": [
+     {
+      "authorId": "2222852988",
+      "name": "Jia-Hui Chen"
+     },
+     {
+      "authorId": "2243197503",
+      "name": "Jia Wei"
+     },
+     {
+      "authorId": "81067744",
+      "name": "Meng-Yu Zhai"
+     },
+     {
+      "authorId": "2169374164",
+      "name": "Nan Cui"
+     },
+     {
+      "authorId": "2586644251",
+      "name": "Xin-Yu Yan"
+     },
+     {
+      "authorId": "2152787663",
+      "name": "Li Xie"
+     },
+     {
+      "authorId": "2309178144",
+      "name": "Cheng-Long Meng"
+     },
+     {
+      "authorId": "2244265544",
+      "name": "Jia-Mei Li"
+     },
+     {
+      "authorId": "2351889538",
+      "name": "Sai-Rui Guan"
+     },
+     {
+      "authorId": "2264754909",
+      "name": "Jun Li"
+     },
+     {
+      "authorId": "2586653885",
+      "name": "Yu-Feng Wu"
+     }
+    ]
+   }
+  },
+  {
+   "contexts": [],
+   "intents": [],
+   "citingPaper": {
+    "paperId": "e6b3d8294a2191d10859d877f3d49a046706d511",
+    "externalIds": {
+     "DOI": "10.1016/j.ccr.2026.218742",
+     "CorpusId": 296023883
+    },
+    "title": "Transition metal oxides for oxygen electrocatalysis: Electronic structure engineering, benchmarking strategies, and advanced OER catalysis",
+    "year": 2027,
+    "authors": [
+     {
+      "authorId": "152253295",
+      "name": "Mohd. Ubaidullah"
+     },
+     {
+      "authorId": "2512268969",
+      "name": "Anuj Kumar"
+     },
+     {
+      "authorId": "2284571938",
+      "name": "Monika Singh"
+     },
+     {
+      "authorId": "100707511",
+      "name": "Meenakshi Dixit"
+     },
+     {
+      "authorId": "2238573306",
+      "name": "Mohammad Khalid"
+     },
+     {
+      "authorId": "100929683",
+      "name": "Mohammad Yusuf"
+     },
+     {
+      "authorId": "15104704",
+      "name": "A. Al-Enizi"
+     }
+    ]
+   }
+  },
+  {
+   "contexts": [],
+   "intents": [],
+   "citingPaper": {
+    "paperId": "6ff6819eaee1564f8d992ee1fe9381b9445fd78b",
+    "externalIds": {
+     "DOI": "10.1016/j.jpowsour.2026.241988",
+     "CorpusId": 296109477
+    },
+    "title": "Low noble metal high entropy rutile Ru0.13Ir0.12Cr0.25Mn0.29Sn0.21O2 nanofibers enabling sub-200 mV overpotential and durable acidic oxygen evolution catalysis",
+    "year": 2027,
+    "authors": [
+     {
+      "authorId": "2587797675",
+      "name": "Hyeon Gyeong Jeon"
+     },
+     {
+      "authorId": "2587892322",
+      "name": "Hyeonseo Kim"
+     },
+     {
+      "authorId": "102290418",
+      "name": "Youngmi Lee"
+     },
+     {
+      "authorId": "3268541",
+      "name": "M. Kim"
+     }
+    ]
+   }
+  },
+  {
+   "contexts": [],
+   "intents": [],
+   "citingPaper": {
+    "paperId": "0c8506e8e6ae7e2ec4f7678f9525e34bcc81fa6f",
+    "externalIds": {
+     "DOI": "10.1016/j.colsurfa.2026.142424",
+     "CorpusId": 296329912
+    },
+    "title": "High-entropy spinel oxide (FeCrNiMnZn)Co2O4 anode for lithium-ion batteries with enhanced rate capability",
+    "year": 2027,
+    "authors": [
+     {
+      "authorId": "2359396180",
+      "name": "Fu-Lei Liu"
+     },
+     {
+      "authorId": "9133759",
+      "name": "Jia-Chang Zhao"
+     },
+     {
+      "authorId": "14807518",
+      "name": "Yi-Chuan Rui"
+     },
+     {
+      "authorId": "2589373570",
+      "name": "Qing-Quan Liu"
+     },
+     {
+      "authorId": "2370755346",
+      "name": "Jun Jin"
+     }
+    ]
+   }
+  },
+  {
+   "contexts": [],
+   "intents": [],
+   "citingPaper": {
+    "paperId": "8e568f506aa2691dce56ce09f284cf32830a137c",
+    "externalIds": {
+     "DOI": "10.1016/j.est.2026.125947",
+     "CorpusId": 296610462
+    },
+    "title": "Non-equimolar, Fe-enriched (NiFeCoMnZn)3O4 high-entropy oxide nanoparticles for asymmetric supercapacitors",
+    "year": 2027,
+    "authors": [
+     {
+      "authorId": "2112021326",
+      "name": "X. Le"
+     },
+     {
+      "authorId": "147371268",
+      "name": "L. T. Son"
+     },
+     {
+      "authorId": "2463681939",
+      "name": "Phuc Huu Huy Nguyen"
+     },
+     {
+      "authorId": "151482462",
+      "name": "Thao Dinh Vu"
+     },
+     {
+      "authorId": "2463983123",
+      "name": "Thu Viet Tran"
+     }
+    ]
+   }
+  }
+ ]
+}
