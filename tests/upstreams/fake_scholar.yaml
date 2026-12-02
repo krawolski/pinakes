@@ -1,0 +1,18 @@
+# Mapping for the test upstream tests/upstreams/fake_scholar.py
+tools:
+  search_text:
+    tool: search_papers
+    arguments: {query: "{text}", max_results: "{limit}"}
+    results: papers
+  verify_reference:
+    tool: search_papers
+    arguments: {query: "{title}", max_results: "{limit}"}
+    results: papers
+fields:
+  title: title
+  doi: doi
+  authors: authors
+  year: year
+  venue: venue
+  abstract: abstract
+  cited_by_count: citations
