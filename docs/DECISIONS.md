@@ -1,0 +1,48 @@
+# Decisions
+
+Dated log of design decisions. Newest last. Each entry: decision, why, what would change it.
+
+## 2026-12-02: build from scratch, do not fork
+`docs/prior-art.md`: no open project has a capability router with budget-aware failover, and paper-search-mcp (MIT) is one 2115-line file whose adapters return `[]` on errors, so "no results" and "provider down" look the same. We borrow adapter knowledge with attribution, not structure. scholar-mcp is PolyForm Noncommercial with a no-competing-products clause: nothing is copied or ported from it, not even its rate-limit table.
+
+## 2026-12-02: honest novelty claim
+FOUND/PARTIAL/NOT_FOUND verification, retraction checks and fan-out search with DOI dedup already exist in other open projects (see prior-art). Our claim is the router (failover across providers with budgets and breakers, including upstream MCP servers) plus the measured evaluation, the debate map, citation velocity, duplication check, gap saturation and the PRISMA-S query log. Publication texts must not claim verification itself as new.
+
+## 2026-12-02: Python, MCP SDK 2.x
+Python because the owner's existing scripts and stack are Python. The installed SDK is `mcp` 2.3.0, where FastMCP became `mcp.server.MCPServer` and model fields are snake_case (`read_only_hint`). Pinned `mcp>=2.3,<3`. Tools return `Annotated[CallToolResult, Envelope]`: Markdown text plus validated structured content with a published output schema.
+
+## 2026-12-02: one envelope for every tool
+`data`, `providers_answered`, `fallbacks_used`, `attempts` (every provider tried or skipped, with outcome and latency), `warnings`, `thin_result`, `next_steps`. Each `Work` carries its own `provenance` (provider, provider id, retrieval time) and `confidence`.
+
+## 2026-12-02: router semantics
+- Candidate order: discipline tier (specialist, then general), then healthy before recently failed, then declared `priority`. Budget is a gate, not a sort key, so ordering stays predictable.
+- Skip reasons are reported as attempts: `auth_missing`, `skipped_breaker_open`, `skipped_budget`.
+- `first_success` for lookups (`get_work`), `fan_out` for search; at most 4 real provider calls per tool call. No same-provider retry inside a call; failover always means a different provider (hard rule 3).
+- Circuit breaker: 30 s cooldown doubling per consecutive failure, cap 30 min; a longer `Retry-After` wins; one success closes it.
+- "Not found" (404 or empty) is not a failure and does not trip the breaker.
+- An adapter exception (parsing bug) is contained as `bad_response` and fails over.
+
+## 2026-12-02: unverified providers cannot run
+`config/loader.py` forces `enabled: false` for any provider whose `verified` is false, whatever the YAML or `LIT_MCP_ENABLE` says. Facts live in `docs/providers.md`, numbers in `providers.yaml`.
+
+## 2026-12-02: provider text is data
+Every record passes `services/envelopes.sanitize_work` before leaving the server, whichever provider or upstream produced it: control and bidi characters removed, instruction-like phrases replaced with a visible marker, record flagged `possible_prompt_injection`, envelope warns. The pattern list is deliberately narrow (phrases with no business in an abstract) to avoid redacting real science; Phase 3 adds a hostile-upstream test.
+
+## 2026-12-02: confidence heuristics (documented, not magic)
+- Search/merge: 0.6 with DOI, 0.4 without, +0.2 per extra provider that returned the same work, cap 1.0.
+- Verification: 0.6 x title similarity + 0.2 x year match + 0.2 x first-author match (unknown counts 0.5); a matching DOI lifts the score to at least the title similarity. Thresholds: FOUND at title similarity >= 0.9 with no contradiction, PARTIAL from 0.75. Year tolerance 1 (online-first vs issue year). These thresholds get calibrated against the Phase 5 hallucination set and the result is reported, including misses.
+
+## 2026-12-02: cache and query log
+SQLite at `$LIT_MCP_CACHE_DIR` (default `~/.cache/literature-mcp/cache.sqlite3`), TTL per provider. Cache keys never contain key or e-mail parameters (tested). The query log stores tool, query text, answering providers and result count: the raw material for the PRISMA-S export.
+
+## 2026-12-02: code lives in its own private repo
+`projects/literature-mcp/repo/` with its own git history, ignored by the assistant repo (same pattern as `projects/ai-cofounder/`). Planning files stay one level up. Nothing is pushed anywhere.
+
+## 2026-12-02: search merge interleaves providers
+The first live run of the acceptance query showed OpenAlex filling all 10 slots because batches were concatenated. Batches are now interleaved round-robin (in provider priority order) before dedup, so every answering provider is represented. Crossref's keyword relevance is visibly weaker than OpenAlex's on that query (book chapters ranked high); a real cross-provider ranking is a Phase 2 item, not solved here.
+
+## 2026-12-02: typed output schemas, errors flagged as errors
+Each tool publishes its own envelope schema (`services/schemas.py`), which cleared the 4 Inspector `--strict` portability warnings. "No provider could answer" and missing arguments come back as `isError: true` with the reason and a next step, not as an exception.
+
+## 2026-12-02: OpenAlex key is recommended, not required
+Starting assumption was "key required since 2026-02-13". Official pages read today say otherwise: basic keyless queries work with a 0.10 USD/day budget per IP (search costs 10 credits = 0.001 USD per call, so roughly 100 keyword searches a day), a free key gives 1 USD/day. The keyless budget is shared per IP with any other script on the same machine. The date 2026-02-13 is on no official page read. `auth: key_optional`; `lit_status` shows the budget reported in `X-RateLimit-*` headers.
