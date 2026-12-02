@@ -10,6 +10,7 @@ from typing import Any
 from urllib.parse import quote
 
 from pinakes.core.normalize import normalize_doi, strip_markup
+from pinakes.core.records import RetractionNotice, RetractionReport
 from pinakes.core.work import Author, SourceRef, Work
 from pinakes.providers.base import Provider
 from pinakes.providers.requests import ReferenceQuery, SearchQuery, WorkLookup
@@ -92,11 +93,25 @@ class CrossrefProvider(Provider):
             return []
         return await self._query({"query.bibliographic": bibliographic, "rows": reference.limit})
 
-    async def get_work(self, lookup: WorkLookup) -> Work | None:
-        doi = normalize_doi(lookup.identifier)
+    async def _message(self, identifier: str) -> dict[str, Any] | None:
+        doi = normalize_doi(identifier)
         if doi is None:
             return None
         payload = await self.get_json(f"{self.spec.base_url}/works/{quote(doi, safe='/')}",
                                       self._params({}))
-        message = (payload or {}).get("message")
+        return (payload or {}).get("message")
+
+    async def get_work(self, lookup: WorkLookup) -> Work | None:
+        message = await self._message(lookup.identifier)
         return parse_work(message) if message else None
+
+    async def retraction_status(self, lookup: WorkLookup) -> list[RetractionReport]:
+        """Crossref carries publisher notices and Retraction Watch data in `updated-by`."""
+        message = await self._message(lookup.identifier)
+        if not message:
+            return []
+        notices = [RetractionNotice(kind=(u.get("type") or "update").lower(), notice_doi=u.get("DOI"),
+                                    date=((u.get("updated") or {}).get("date-time") or "")[:10] or None,
+                                    source=u.get("source"))
+                   for u in message.get("updated-by") or []]
+        return [RetractionReport(provider="crossref", retracted=retraction_state(message), notices=notices)]

@@ -68,6 +68,13 @@ class Work(BaseModel):
         default=None, description="0..1, how sure the gateway is this record is complete and right"
     )
     flags: list[str] = Field(default_factory=list, description="e.g. possible_prompt_injection")
+    topics: list[str] = Field(default_factory=list)
+    keywords: list[str] = Field(default_factory=list)
+    citation_contexts: list[str] = Field(
+        default_factory=list, description="sentences where a citing work cites the source (when known)")
+    # Graph links used by the analysis tools; kept out of tool output to keep responses small.
+    referenced_ids: list[str] = Field(default_factory=list, exclude=True)
+    related_ids: list[str] = Field(default_factory=list, exclude=True)
 
     @property
     def first_author_name(self) -> str | None:

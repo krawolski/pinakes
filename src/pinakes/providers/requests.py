@@ -20,6 +20,22 @@ class WorkLookup:
     """A DOI, or a provider-prefixed id such as 'openalex:W123' / 'arxiv:2101.00001'."""
 
     identifier: str
+    limit: int = DEFAULT_LIMIT
+
+
+@dataclass(frozen=True)
+class JournalQuery:
+    issn: str | None = None
+    name: str | None = None
+
+
+@dataclass(frozen=True)
+class FacetQuery:
+    """Count works matching `text`, grouped by `field` (e.g. publication_year)."""
+
+    text: str
+    field: str
+    filter: str | None = None
 
 
 @dataclass(frozen=True)

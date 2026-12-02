@@ -9,7 +9,7 @@ providers:
     verified: true
     verified_on: "2026-12-02"
     base_url: https://api.openalex.org
-    capabilities: [search_text, get_work, verify_reference]
+    capabilities: [search_text, get_work, verify_reference, citations_backward, citations_forward, related_works, fulltext_legal, retraction_status, journal_info, facet_counts]
     disciplines: [general]
     priority: 10
     auth: key_optional        # keyless works with a $0.10/day budget; free key gives $1/day
@@ -28,7 +28,7 @@ providers:
     verified: true
     verified_on: "2026-12-02"
     base_url: https://api.crossref.org
-    capabilities: [search_text, get_work, verify_reference]
+    capabilities: [search_text, get_work, verify_reference, retraction_status]
     disciplines: [general]
     priority: 20
     auth: email_optional      # mailto joins the polite pool (3 req/s queries instead of 1)
@@ -65,7 +65,7 @@ providers:
     verified: true
     verified_on: "2026-12-02"
     base_url: https://api.semanticscholar.org/graph/v1
-    capabilities: [search_text, get_work, verify_reference]
+    capabilities: [search_text, get_work, verify_reference, citations_backward, citations_forward, related_works, fulltext_legal]
     disciplines: [general]
     priority: 30
     auth: key_optional        # keyless shares one pool with all users; a key gives 1 RPS of its own
@@ -101,7 +101,7 @@ providers:
     verified: true
     verified_on: "2026-12-02"
     base_url: https://doaj.org/api
-    capabilities: [search_text, verify_reference]
+    capabilities: [search_text, verify_reference, journal_info]
     disciplines: [general]
     priority: 60
     auth: none

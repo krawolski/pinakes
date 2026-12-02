@@ -11,11 +11,14 @@ from typing import Any
 from urllib.parse import quote
 
 from pinakes.core.normalize import normalize_doi, strip_markup
+from pinakes.core.records import OaLocation
 from pinakes.core.work import Author, SourceRef, Work
 from pinakes.providers.base import Provider
 from pinakes.providers.requests import ReferenceQuery, SearchQuery, WorkLookup
 
 PROVIDER = "semantic_scholar"
+RECOMMENDATIONS_URL = "https://api.semanticscholar.org/recommendations/v1"
+MAX_CONTEXTS = 3
 ARXIV_DOI_PREFIX = "10.48550/arxiv."
 MAX_LIMIT = 100
 MAX_QUERY_CHARS = 300
@@ -98,3 +101,40 @@ class SemanticScholarProvider(Provider):
         payload = await self.get_json(f"{self.spec.base_url}/paper/{quote(paper_id, safe=':/')}",
                                       {"fields": FIELDS}, self._headers())
         return parse_work(payload) if payload else None
+
+    async def _edges(self, lookup: WorkLookup, edge: str, side: str) -> list[Work]:
+        paper_id = s2_paper_id(lookup.identifier)
+        if paper_id is None:
+            return []
+        fields = ",".join(["contexts", *(f"{side}.{f}" for f in FIELDS.split(","))])
+        url = f"{self.spec.base_url}/paper/{quote(paper_id, safe=':/')}/{edge}"
+        params = {"fields": fields, "limit": min(lookup.limit, MAX_LIMIT)}
+        payload = await self.get_json(url, params, self._headers())
+        works = []
+        for item in (payload or {}).get("data", []):
+            if item.get(side):
+                work = parse_work(item[side])
+                work.citation_contexts = [c for c in item.get("contexts") or [] if c][:MAX_CONTEXTS]
+                works.append(work)
+        return works
+
+    async def citations_backward(self, lookup: WorkLookup) -> list[Work]:
+        return await self._edges(lookup, "references", "citedPaper")
+
+    async def citations_forward(self, lookup: WorkLookup) -> list[Work]:
+        return await self._edges(lookup, "citations", "citingPaper")
+
+    async def related_works(self, lookup: WorkLookup) -> list[Work]:
+        paper_id = s2_paper_id(lookup.identifier)
+        if paper_id is None:
+            return []
+        url = f"{RECOMMENDATIONS_URL}/papers/forpaper/{quote(paper_id, safe=':/')}"
+        payload = await self.get_json(url, {"fields": FIELDS, "limit": min(lookup.limit, MAX_LIMIT)},
+                                      self._headers())
+        return [parse_work(item) for item in (payload or {}).get("recommendedPapers", [])]
+
+    async def fulltext_legal(self, lookup: WorkLookup) -> list[OaLocation]:
+        work = await self.get_work(lookup)
+        if work is None or not work.oa_url:
+            return []
+        return [OaLocation(provider=PROVIDER, pdf_url=work.oa_url, first_author=work.first_author_name)]

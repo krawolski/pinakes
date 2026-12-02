@@ -10,9 +10,10 @@ from typing import Any
 from urllib.parse import quote
 
 from pinakes.core.normalize import normalize_doi, strip_markup
+from pinakes.core.records import JournalFacts, Price
 from pinakes.core.work import Author, SourceRef, Work
 from pinakes.providers.base import Provider
-from pinakes.providers.requests import ReferenceQuery, SearchQuery
+from pinakes.providers.requests import JournalQuery, ReferenceQuery, SearchQuery
 
 PROVIDER = "doaj"
 MAX_PAGE_SIZE = 50
@@ -46,7 +47,30 @@ def parse_work(record: dict[str, Any]) -> Work:
     )
 
 
+def parse_journal(record: dict[str, Any]) -> JournalFacts:
+    bibjson = record.get("bibjson") or {}
+    apc = bibjson.get("apc") or {}
+    prices = [Price(amount=p["price"], currency=p["currency"]) for p in apc.get("max") or []
+              if p.get("price") is not None and p.get("currency")]
+    return JournalFacts(
+        provider=PROVIDER, name=bibjson.get("title"),
+        issns=[i for i in (bibjson.get("eissn"), bibjson.get("pissn")) if i],
+        publisher=(bibjson.get("publisher") or {}).get("name"), is_oa=True, in_doaj=True,
+        apc=prices, has_apc=apc.get("has_apc"),
+        licenses=[lic.get("type") for lic in bibjson.get("license") or [] if lic.get("type")],
+        oa_since=bibjson.get("oa_start"))
+
+
 class DoajProvider(Provider):
+    async def journal_info(self, query: JournalQuery) -> list[JournalFacts]:
+        text = query.issn or query.name or ""
+        if not text:
+            return []
+        url = f"{self.spec.base_url}/search/journals/{quote(text[:MAX_QUERY_CHARS], safe='')}"
+        payload = await self.get_json(url, {"pageSize": 3})
+        journals = [parse_journal(item) for item in (payload or {}).get("results", [])]
+        return [j for j in journals if query.issn in j.issns] if query.issn else journals[:1]
+
     async def _search(self, text: str, size: int) -> list[Work]:
         url = f"{self.spec.base_url}/search/articles/{quote(text[:MAX_QUERY_CHARS], safe='')}"
         payload = await self.get_json(url, {"pageSize": min(size, MAX_PAGE_SIZE), "page": 1})

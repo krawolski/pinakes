@@ -28,6 +28,7 @@ SCALAR_FIELDS = (
     "doi", "title", "year", "publication_date", "venue", "work_type", "abstract",
     "cited_by_count", "references_count", "is_oa", "oa_url", "is_retracted",
 )
+LIST_FIELDS = ("counts_by_year", "topics", "keywords", "citation_contexts", "referenced_ids", "related_ids")
 BASE_CONFIDENCE_WITH_DOI = 0.6
 BASE_CONFIDENCE_WITHOUT_DOI = 0.4
 CONFIDENCE_PER_EXTRA_SOURCE = 0.2
@@ -143,8 +144,9 @@ def merge_into(target: Work, extra: Work) -> None:
             setattr(target, name, getattr(extra, name))
     if not target.authors:
         target.authors = extra.authors
-    if not target.counts_by_year:
-        target.counts_by_year = extra.counts_by_year
+    for name in LIST_FIELDS:
+        if not getattr(target, name):
+            setattr(target, name, getattr(extra, name))
     target.ids = {**extra.ids, **target.ids}
     target.provenance = target.provenance + extra.provenance
     target.flags = sorted(set(target.flags) | set(extra.flags))

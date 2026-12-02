@@ -7,9 +7,17 @@ from typing import Any
 import httpx
 
 from pinakes.core.normalize import normalize_doi, strip_markup
+from pinakes.core.records import FacetCount, JournalFacts, OaLocation, RetractionReport
 from pinakes.core.work import Author, SourceRef, Work, YearCount
 from pinakes.providers.base import Provider
-from pinakes.providers.requests import ReferenceQuery, SearchQuery, WorkLookup
+from pinakes.providers.requests import FacetQuery, JournalQuery, ReferenceQuery, SearchQuery, WorkLookup
+from pinakes.providers.rest.openalex_records import (
+    LOCATION_FIELDS,
+    parse_groups,
+    parse_locations,
+    parse_retraction,
+    parse_source,
+)
 
 API_KEY_PARAM = "api_key"
 MAX_PER_PAGE = 50
@@ -19,7 +27,12 @@ SELECT_FIELDS = ",".join([
     "id", "doi", "title", "authorships", "publication_year", "publication_date",
     "primary_location", "type", "abstract_inverted_index", "cited_by_count",
     "referenced_works_count", "open_access", "is_retracted", "ids", "counts_by_year",
+    "referenced_works", "related_works", "keywords", "topics",
 ])
+
+
+def short_id(openalex_url: str | None) -> str:
+    return (openalex_url or "").rsplit("/", 1)[-1]
 
 
 def rebuild_abstract(inverted: dict[str, list[int]] | None) -> str | None:
@@ -51,6 +64,10 @@ def parse_work(raw: dict[str, Any]) -> Work:
         ids=ids, counts_by_year=[YearCount(**c) for c in raw.get("counts_by_year") or []
                                  if "year" in c and "cited_by_count" in c],
         provenance=[SourceRef(provider="openalex", provider_id=raw.get("id"))],
+        topics=[t["display_name"] for t in raw.get("topics") or [] if t.get("display_name")],
+        keywords=[k["display_name"] for k in raw.get("keywords") or [] if k.get("display_name")],
+        referenced_ids=[short_id(r) for r in raw.get("referenced_works") or []],
+        related_ids=[short_id(r) for r in raw.get("related_works") or []],
     )
 
 
@@ -78,11 +95,65 @@ class OpenAlexProvider(Provider):
         if remaining is not None or limit is not None:
             self.budget.record_report(remaining, limit)
 
-    def _params(self, extra: dict[str, Any]) -> dict[str, Any]:
-        params = {"select": SELECT_FIELDS, **{k: v for k, v in extra.items() if v is not None}}
+    def _params(self, extra: dict[str, Any], select: str | None = SELECT_FIELDS) -> dict[str, Any]:
+        params = {**({"select": select} if select else {}),
+                  **{k: v for k, v in extra.items() if v is not None}}
         if self.api_key:
             params[API_KEY_PARAM] = self.api_key
         return params
+
+    async def _raw_work(self, identifier: str, select: str) -> dict[str, Any] | None:
+        path = openalex_path(identifier)
+        if path is None:
+            return None
+        return await self.get_json(f"{self.spec.base_url}/works/{path}", self._params({}, select))
+
+    async def _list(self, filters: str, limit: int, sort: str | None = None) -> list[Work]:
+        params = self._params({"filter": filters, "per-page": min(limit, MAX_PER_PAGE), "sort": sort})
+        payload = await self.get_json(f"{self.spec.base_url}/works", params)
+        return [parse_work(item) for item in (payload or {}).get("results", [])]
+
+    async def _by_ids(self, ids: list[str], limit: int) -> list[Work]:
+        chosen = [i for i in ids if i][: min(limit, MAX_PER_PAGE)]
+        return await self._list(f"openalex:{'|'.join(chosen)}", len(chosen)) if chosen else []
+
+    async def citations_backward(self, lookup: WorkLookup) -> list[Work]:
+        work = await self.get_work(lookup)
+        return await self._by_ids(work.referenced_ids, lookup.limit) if work else []
+
+    async def citations_forward(self, lookup: WorkLookup) -> list[Work]:
+        work = await self.get_work(lookup)
+        if work is None:
+            return []
+        work_id = short_id(work.provenance[0].provider_id)
+        return await self._list(f"cites:{work_id}", lookup.limit, sort="cited_by_count:desc")
+
+    async def related_works(self, lookup: WorkLookup) -> list[Work]:
+        work = await self.get_work(lookup)
+        return await self._by_ids(work.related_ids, lookup.limit) if work else []
+
+    async def fulltext_legal(self, lookup: WorkLookup) -> list[OaLocation]:
+        raw = await self._raw_work(lookup.identifier, LOCATION_FIELDS)
+        return parse_locations(raw) if raw else []
+
+    async def retraction_status(self, lookup: WorkLookup) -> list[RetractionReport]:
+        raw = await self._raw_work(lookup.identifier, LOCATION_FIELDS)
+        return [parse_retraction(raw)] if raw else []
+
+    async def journal_info(self, query: JournalQuery) -> list[JournalFacts]:
+        if query.issn:
+            url = f"{self.spec.base_url}/sources/issn:{query.issn}"
+            raw = await self.get_json(url, self._params({}, None))
+            return [parse_source(raw)] if raw else []
+        payload = await self.get_json(f"{self.spec.base_url}/sources",
+                                      self._params({"search": query.name, "per-page": 3}, None))
+        return [parse_source(item) for item in (payload or {}).get("results", [])]
+
+    async def facet_counts(self, query: FacetQuery) -> list[FacetCount]:
+        params = self._params({"search": query.text[:MAX_SEARCH_CHARS], "group_by": query.field,
+                               "filter": query.filter}, None)
+        payload = await self.get_json(f"{self.spec.base_url}/works", params)
+        return parse_groups(payload) if payload else []
 
     async def _search(self, text: str, limit: int, filters: str | None) -> list[Work]:
         params = self._params({"search": text[:MAX_SEARCH_CHARS],

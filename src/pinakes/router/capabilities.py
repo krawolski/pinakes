@@ -16,6 +16,7 @@ class Capability(StrEnum):
     RETRACTION_STATUS = "retraction_status"
     VERIFY_REFERENCE = "verify_reference"
     PREPRINT_LINK = "preprint_link"
+    FACET_COUNTS = "facet_counts"
 
 
 class Discipline(StrEnum):
