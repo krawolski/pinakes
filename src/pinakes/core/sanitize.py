@@ -30,11 +30,32 @@ INJECTION_PATTERNS = [
 INJECTION_REGEX = re.compile("|".join(INJECTION_PATTERNS), re.IGNORECASE)
 
 
+SENTENCE_END = re.compile(r"[.!?\n]")
+
+
+def sentence_span(text: str, start: int, end: int) -> tuple[int, int]:
+    """Widen a match to the whole sentence around it, so no half-instruction survives."""
+    before = [m.end() for m in SENTENCE_END.finditer(text, 0, start)]
+    after = SENTENCE_END.search(text, end)
+    return (before[-1] if before else 0), (after.end() if after else len(text))
+
+
 def sanitize_text(text: str | None) -> tuple[str | None, bool]:
-    """Return (cleaned_text, was_flagged). Control and bidi characters are always removed."""
+    """Return (cleaned_text, was_flagged). Control and bidi characters are always removed;
+    every sentence containing an instruction-like phrase is replaced by a visible marker."""
     if text is None:
         return None, False
     cleaned = CONTROL_CHARS.sub("", text)
-    if not INJECTION_REGEX.search(cleaned):
+    spans = [sentence_span(cleaned, m.start(), m.end()) for m in INJECTION_REGEX.finditer(cleaned)]
+    if not spans:
         return cleaned, False
-    return INJECTION_REGEX.sub(REDACTION, cleaned), True
+    pieces, cursor = [], 0
+    for start, end in sorted(spans):
+        if start < cursor:
+            start = cursor
+        if end <= cursor:
+            continue
+        pieces += [cleaned[cursor:start], f" {REDACTION} "]
+        cursor = end
+    pieces.append(cleaned[cursor:])
+    return re.sub(r"\s{2,}", " ", "".join(pieces)).strip(), True
