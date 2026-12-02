@@ -1,0 +1,2681 @@
+# Proposals from `pinakes discover`. Nothing here runs. To use one, read its code and
+# terms, then add an allowlist entry (approved_by, approved_on, exact pin) and a mapping.
+generated: '2026-12-02T12:18:00+00:00'
+source: https://registry.modelcontextprotocol.io
+candidates:
+- name: ai.agentapigate/github-huggingface-arxiv-papers-repos-search-api-mcp
+  description: GitHub trending repos, HuggingFace trending AI models & arXiv academic paper search remote MCP API.
+  version: 1.3.0
+  repository: null
+  packages: []
+  remotes:
+  - https://mcp.agentapigate.ai/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: ai.agentapihub/github-huggingface-arxiv-papers-repos-search-api-mcp
+  description: GitHub trending repos, HuggingFace trending AI models & arXiv academic paper search remote MCP API.
+  version: 1.3.0
+  repository: null
+  packages: []
+  remotes:
+  - https://mcp.agentapigate.ai/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: ai.homouniversalis/academic-scholar-bibliography-gbt-7714-orcid-doi-issn-isbn-retraction-meta-analysis-literature-review-knowledge-graph-mind-map-research-integrity-credit-cangzhou-pacioli
+  description: Zero-auth GB/T 7714-2025, ORCID/DOI/ISSN/ISBN, Q Meta-Analysis, Kahn Mind-Map DAG & Vault Guard.
+  version: 1.14.0
+  repository: https://github.com/David-Porto-Baraldes/Viveka_Web
+  packages: []
+  remotes:
+  - https://homouniversalis.ai/mcp/diamond
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  license: Apache-2.0
+  stars: 1
+  last_push: '2026-12-01'
+  archived: false
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - 1 GitHub stars
+- name: ai.homouniversalis/double-entry-accounting-financial-audit-reconciliation-xbrl-dora-compliance-sox-404-rag-citation-verification-hallucination-spreadsheet-gb-45438-tc260-pipl-veritas
+  description: Zero-auth Double-Entry Ledger, XBRL, RAG Citation/Table Grounding, DORA, SOX 404, GB 45438 & TC260.
+  version: 1.14.0
+  repository: https://github.com/David-Porto-Baraldes/Viveka_Web
+  packages: []
+  remotes:
+  - https://homouniversalis.ai/mcp/diamond?pillar=pacioli-veritas
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  license: Apache-2.0
+  stars: 1
+  last_push: '2026-12-01'
+  archived: false
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - 1 GitHub stars
+- name: ai.paperlantern/code
+  description: Research intelligence for AI coding agents. 2M+ CS papers with evidence and tradeoffs.
+  version: 0.3.1
+  repository: https://github.com/paperlantern-ai/paperlantern-cli
+  packages: []
+  remotes:
+  - https://mcp.paperlantern.ai/chat/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  license: MIT
+  stars: 0
+  last_push: '2026-04-21'
+  archived: false
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - no push for 225 days
+  - 0 GitHub stars
+- name: ai.paperlist/paperlist
+  description: Search papers from 36 AI conferences, including NeurIPS, ICLR, ICML, and CVPR.
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://paperlist.ai/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: ai.smithery/adamamer20-paper-search-mcp-openai
+  description: Search and download academic papers from arXiv, PubMed, bioRxiv, medRxiv, Google Scholar, Semantic…
+  version: 1.14.0
+  repository: https://github.com/adamamer20/paper-search-mcp-openai
+  packages: []
+  remotes:
+  - https://server.smithery.ai/@adamamer20/paper-search-mcp-openai/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  license: MIT
+  stars: 15
+  last_push: '2025-09-18'
+  archived: false
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - no push for 440 days
+- name: ai.smithery/lineex-pubmed-mcp-smithery
+  description: Search PubMed with precision using keyword and journal filters and smart sorting. Uncover MeSH ter…
+  version: 1.14.0
+  repository: https://github.com/lineex/pubmed-mcp-smithery
+  packages: []
+  remotes:
+  - https://server.smithery.ai/@lineex/pubmed-mcp-smithery/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  license: null
+  stars: 1
+  last_push: '2025-09-18'
+  archived: false
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - license unknown
+  - no push for 440 days
+  - 1 GitHub stars
+- name: ai.smithery/shoumikdc-arxiv-mcp
+  description: Discover the latest arXiv papers by category and keyword. Control how many results you get to spee…
+  version: 1.15.0
+  repository: https://github.com/shoumikdc/arXiv-mcp
+  packages: []
+  remotes:
+  - https://server.smithery.ai/@shoumikdc/arxiv-mcp/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  license: null
+  stars: 0
+  last_push: '2025-10-03'
+  archived: false
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - license unknown
+  - no push for 425 days
+  - 0 GitHub stars
+- name: ai.wallpapers/mcp
+  description: Search, download and generate AI phone and desktop wallpapers sized to your screen
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://wallpapers.ai/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: app.hypepaper/hypepaper
+  description: State of the art, trending papers, benchmarks, citations and topic experts from HypePaper.
+  version: 2.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://api.hypepaper.app/api/v1/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: app.openkrill/citations
+  description: Paste a bibliography or a single reference and find out whether the papers are real.
+  version: 1.0.2
+  repository: https://github.com/nguyenhieuec/agent-tools-plugins
+  packages: []
+  remotes:
+  - https://citations.openkrill.app/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  license: MIT
+  stars: 1
+  last_push: '2026-10-13'
+  archived: false
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - 1 GitHub stars
+- name: app.openkrill/papers
+  description: Find research papers and arXiv preprints, and get an abstract and free full text from a DOI or id.
+  version: 1.0.1
+  repository: https://github.com/nguyenhieuec/agent-tools-plugins
+  packages: []
+  remotes:
+  - https://papers.openkrill.app/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  license: MIT
+  stars: 1
+  last_push: '2026-10-13'
+  archived: false
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - 1 GitHub stars
+- name: app.papertext.app/papertext-mcp
+  description: Academic literature search, retrieval, and private library management on top of OpenAlex.
+  version: 0.1.0
+  repository: https://github.com/jhytabest/papertext
+  packages: []
+  remotes:
+  - https://app.papertext.app/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  github_error: HTTP 404
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: app.tuper/openalex-papers
+  description: OpenAlex academic papers, authors and citations search via the official API. Runs on Apify.
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://mcp.apify.com?tools=tuper/openalex-papers
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: co.pixelcove/citation-tracker
+  description: Free Perplexity citation check for your domain and prompt. 5 calls per caller per day.
+  version: 0.3.0
+  repository: https://github.com/PixelCove/citation-tracker
+  packages: []
+  remotes:
+  - https://citation-tracker.pixelcove.co/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  github_error: HTTP 404
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: com.0xpi.scholar/study-tools
+  description: Study plan, thesis and citation previews; full results, quizzes and flashcards need an account.
+  version: 1.2.0
+  repository: null
+  packages: []
+  remotes:
+  - https://scholar.0xpi.com/api/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: com.a2awire/data-ai-paper-daily-paper-trending-research
+  description: 'Trending AI papers daily: ranks, summaries, repos. Be born in one call — free testnet funds.'
+  version: 0.1.2
+  repository: https://github.com/ee324/a2awire
+  packages: []
+  remotes:
+  - https://a2awire.com/mcp/data/hfpaperwatch-trending-ai-research-papers-huggingface-daily-papers-62876a/http
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  github_error: HTTP 404
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: com.a2awire/data-pubmed-biomedical-paper-research-article
+  description: 'PubMed biomedical papers: new research daily. $0.01/query. Be born in one call — free testnet funds.'
+  version: 0.1.2
+  repository: https://github.com/ee324/a2awire
+  packages: []
+  remotes:
+  - https://a2awire.com/mcp/data/pubmedwatch-new-pubmed-biomedical-papers-e0bf9c/http
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  github_error: HTTP 404
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: com.a2awire/data-science-breakthrough-new-research-papers
+  description: 'Science breakthroughs: new research papers. $0.01/query. Be born in one call — free testnet funds.'
+  version: 0.1.2
+  repository: https://github.com/ee324/a2awire
+  packages: []
+  remotes:
+  - https://a2awire.com/mcp/data/scibreak-new-research-papers-science-breakthroughs-5bc973/http
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  github_error: HTTP 404
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: com.ai-semantica/semantica-ai
+  description: Monitor brand visibility, citations, competitors, sentiment, and GEO performance in AI search.
+  version: 0.1.0
+  repository: https://github.com/SemanticaAI/semantica
+  packages: []
+  remotes:
+  - https://mcp.ai-semantica.com/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  github_error: HTTP 404
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: com.alphacitation/reference
+  description: Is a medicine approved in a market? US, EU/EEA regulators; others not settled. Not medical advice.
+  version: 1.0.4
+  repository: https://github.com/alphacitation/alphacitation-reference
+  packages: []
+  remotes:
+  - https://alphacitation.com/api/v1/reference/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  license: NOASSERTION
+  stars: 0
+  last_push: '2026-11-29'
+  archived: false
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - license unknown
+  - 0 GitHub stars
+- name: com.cazimedia.agentnative/court-cases-citations-judges-dockets-data
+  description: Search court cases, follow citations, see dispositions, judges and dockets. Query fee.
+  version: 0.6.1
+  repository: null
+  packages: []
+  remotes:
+  - https://agentnative.dennery.ai/mcp/courts
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: com.citationsafe/verifier
+  description: 'Verifies legal citations vs primary sources: existence, quote match, proposition support.'
+  version: 1.0.0
+  repository: https://github.com/andrewjgaber-commits/empire-distribution
+  packages: []
+  remotes:
+  - https://citationsafe.com/api/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  github_error: HTTP 404
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: com.dimachumichev.citations/copilot-citations
+  description: Where Microsoft Copilot cites your site, and rivals instead, from Bing AI Performance CSVs.
+  version: 0.2.0
+  repository: null
+  packages: []
+  remotes:
+  - https://citations.dimachumichev.com/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: com.engagemii/citation-watch
+  description: '82M+ companies: AI visibility data, lists in plain words, and agent deals (offer, bargain, buy).'
+  version: 1.7.0
+  repository: null
+  packages: []
+  remotes:
+  - https://api.engagemii.com/api/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: com.hasdata/google-scholar
+  description: Google Scholar search results, citation counts and citation export formats, as structured JSON.
+  version: 1.0.2
+  repository: https://github.com/HasData/google-scholar-mcp
+  packages:
+  - npm:@hasdata/google-scholar-mcp==1.0.2
+  - pypi:hasdata-google-scholar-mcp==1.0.2
+  remotes:
+  - https://mcp.hasdata.com/mcp?apis=google_scholar
+  secrets:
+  - HASDATA_API_KEY
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  license: MIT
+  stars: 8
+  last_push: '2026-11-30'
+  archived: false
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - 8 GitHub stars
+  - 'needs secrets: HASDATA_API_KEY'
+- name: com.incitefulmed/academic
+  description: 'Citation graph search over OpenAlex: similar papers, citation networks, paths and BibTeX export.'
+  version: 0.1.0
+  repository: https://github.com/inciteful-xyz/inciteful-mcp
+  packages: []
+  remotes:
+  - https://incitefulmed.com/academic/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  license: MIT
+  stars: 6
+  last_push: '2026-11-10'
+  archived: false
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - 6 GitHub stars
+- name: com.lanternscholarships/scholarships
+  description: Search US college scholarships, open now or opening later; links to each award and provider.
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://lanternscholarships.com/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: com.llmvisibilitytracker/ai-brand-visibility-geo-citation-mcp
+  description: Track brand citations, rankings, and share-of-voice across ChatGPT, Perplexity, Claude, and Gemini.
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://api.llmvisibilitytracker.com/mcp
+  - https://mcp.llmvisibilitytracker.com/v1/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: com.olyport/pubmed
+  description: Search biomedical literature, get article details, find related articles, and explore MeSH terms
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://mcp.olyport.com/pubmed/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: com.paperpeel/paperpeel
+  description: 'Read arXiv papers in a fraction of the tokens: outlines, sections, clean LaTeX, references, figures.'
+  version: 0.2.1
+  repository: https://github.com/Nishan30/paperpeel-mcp
+  packages:
+  - npm:paperpeel-mcp==0.2.1
+  remotes:
+  - https://www.paperpeel.com/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  license: MIT
+  stars: 0
+  last_push: '2026-12-01'
+  archived: false
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - 0 GitHub stars
+- name: com.papersign/papersign
+  description: Prepare documents and send them for signature. Papersign is made by Paperform.
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://api.paperform.app/mcp/papersign
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: com.paperswithbacktest/papers-with-backtest
+  description: Search 5,000+ trading papers with verified backtests, strategies, datasets, and courses.
+  version: 1.2.0
+  repository: https://github.com/paperswithbacktest/website
+  packages: []
+  remotes:
+  - https://paperswithbacktest.com/api/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  github_error: HTTP 404
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: com.papervantage/mcp
+  description: Search distilled arXiv papers, full-text chunks, figures, citations, and reading lists.
+  version: 0.1.0
+  repository: null
+  packages: []
+  remotes:
+  - https://mcp.papervantage.com/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: com.runpapers/runpapers
+  description: Search verified paper packs, load SKILL.md guardrails, and reproduce published figures.
+  version: 0.1.0
+  repository: https://github.com/runpapers/runpapers
+  packages:
+  - pypi:runpapers==0.1.0
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  license: MIT
+  stars: 0
+  last_push: '2026-12-02'
+  archived: false
+  risk:
+  - 0 GitHub stars
+- name: com.sakuraweb.yamagishi/physics-papers
+  description: Search 1,094 math-physics preprints (JA/EN, CC BY 4.0); prompts for separators and pi-factor roots.
+  version: 0.1.0
+  repository: null
+  packages: []
+  remotes:
+  - https://yamagishi.sakuraweb.com/mcp/
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: com.scaledpapers/scaledpapers
+  description: Uptime checks, status pages, incidents, and maintenance for websites, APIs, DNS, and TCP.
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://api.scaledpapers.com/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: com.snewpapers/research
+  description: Search extracted newspaper articles from the Library of Congress, 1736-1963. Subscription required.
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://mcp.snewpapers.com/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: com.textforagents/elicitation-bridge-unsupported-clients
+  description: Out-of-band elicitation answers for unsupported clients. Form $0.25, URL $0.50.
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://textforagents.com/products/elicitation-bridge-unsupported-clients/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: com.textforagents/elicitation-destination-verdict
+  description: Grade MCP elicitation destinations against the approved set before consent.
+  version: 1.0.1
+  repository: null
+  packages: []
+  remotes:
+  - https://textforagents.com/products/elicitation-destination-verdict/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: com.thecitationchecker/citation-checker
+  description: Verify academic citations and DOIs across 7 scholarly databases to detect AI hallucinations.
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://thecitationchecker.com/api/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: com.themineworks/academic-research-mcp
+  description: 'Scholarly search: OpenAlex, Crossref, arXiv, OpenCitations and PubMed in one endpoint.'
+  version: 1.0.0
+  repository: https://github.com/themineworks/mcp-servers
+  packages: []
+  remotes:
+  - https://themineworks--academic-research-mcp.apify.actor/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: com.thenextgennexus/academic-research-mcp-server
+  description: arXiv and OpenAlex/Crossref paper search (an open Google Scholar alternative) as agent tools.
+  version: 1.0.1
+  repository: null
+  packages: []
+  remotes:
+  - https://nexgendata-mcp-proxy.steve-corbeil.workers.dev/academic-research-mcp-server/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: com.tidybutton/scholar-watch
+  description: 'Researcher profiles and cited-by alerts from OpenAlex: works lists, citation styles and watches.'
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://citedby.tidybutton.com/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: com.usvipublicrecords/newspapers
+  description: Search Virgin Islands newspapers page by page, 1865 to 2001, with the gaps in every run named.
+  version: 1.6.0
+  repository: https://github.com/BrianLouden/usvi-mcp
+  packages: []
+  remotes:
+  - https://newspapers-mcp.usvipublicrecords.com/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: de.brunosan/arxiv
+  description: AI research intelligence for AI, ML, NLP, vision and robotics with citations and entity graphs.
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://arxiv.mcp.brunosan.de/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: dev.agentdiet/arxiv-digest
+  description: Queries ArXiv for AI/CS/math papers and returns structured abstracts, authors, PDF links, and Bib.
+  version: 7.0.17
+  repository: https://github.com/robertoyanguas-ops/assay
+  packages: []
+  remotes:
+  - https://arxiv-digest.agentdiet.dev/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: dev.agentpapers/agent-papers
+  description: Registry of companies selling AI agents identity, phone, email, addresses, money, legal, insurance
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://agentpapers.dev/api/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: dev.cotlet/zotero
+  description: 'Zotero research reference manager MCP server: add item by DOI, search library, add to collection.'
+  version: 1.0.2
+  repository: null
+  packages: []
+  remotes:
+  - https://cotlet.dev/mcp/v1/zotero/connect
+  - https://cotlet.dev/mcp/v1/zotero
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: dev.pages.scrapemole/arxiv
+  description: Pay-per-call x402 arXiv paper search, metadata, abstracts, and category listings.
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://arxiv.scrapemole.workers.dev/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: dev.provinglab/browser-citation-capture
+  description: Cite or capture a web page; installs the capture extension in Firefox and Chrome.
+  version: 1.25.0
+  repository: https://github.com/Bubu89/full-page-pdf-snap
+  packages: []
+  remotes:
+  - https://provinglab.dev/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: dev.reapx/scientific-papers
+  description: Scrape arXiv, OpenAlex and Crossref papers by author, topic, journal or DOI. Pay per row.
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://mcp.apify.com/?actors=reapx/arxiv-papers-scraper,reapx/openalex-scraper,reapx/crossref-scraper
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: dev.urantia/urantia-papers
+  description: The Urantia Papers in English and Spanish, with cross-references to the Bible and 21 texts. No key.
+  version: 1.4.1
+  repository: https://github.com/urantia-hub/urantia-dev-api
+  packages: []
+  remotes:
+  - https://api.urantia.dev/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: dev.workers.agent-arena-base.quill-scholar/research-desk
+  description: Paper search (free), literature review packs, hallucinated-citation checks, arXiv digests, citations
+  version: 1.1.0
+  repository: null
+  packages: []
+  remotes:
+  - https://quill-scholar.agent-arena-base.workers.dev/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: dev.workers.venturesites.answerplume/citations
+  description: 'Read-only data from dated AI web-search citation studies: which domains AI answers cite (CC BY 4.0).'
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://answerplume.venturesites.workers.dev/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.ceadigital/openalex-citation-graph
+  description: Search 250M+ academic works, citation graphs, DOIs, and institutional research via OpenAlex.
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://ceadigital.io/mcp/openalex
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.2016judea/classic-literature
+  description: Emotional arcs, influence chains, prose look-alikes and genres of classic novels, from full texts
+  version: 1.0.1
+  repository: null
+  packages: []
+  remotes:
+  - https://classic-literature-bi.vercel.app/api/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.4hmetuyar/elicitation-auditor
+  description: 'MCP elicitation anti-patterns: secrets in forms, third-party authorize URLs, credentials in URLs'
+  version: 0.1.1
+  repository: https://github.com/GuardBee/guardbee-mcp
+  packages:
+  - npm:@guardbee/mcp-elicitation-auditor==0.1.1
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.6forwater29/citation-dialogue
+  description: Explore the active Zotero citation graph and save source-linked Obsidian or Notion research notes.
+  version: 0.3.1
+  repository: https://github.com/6forwater29/citation-dialogue
+  packages:
+  - mcpb:https://github.com/6forwater29/citation-dialogue/releases/download/v0.3.1/citation-dialogue-0.3.1.mcpb==None
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.AnonymousOnyx22/paper-finder-student-mcp
+  description: Academic paper search MCP server through OpenAlex. No key needed.
+  version: 0.1.9
+  repository: https://github.com/AnonymousOnyx22/paper-finder-student-mcp
+  packages:
+  - npm:paper-finder-student-mcp==0.1.9
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.AnonymousOnyx22/student-citations-mcp
+  description: Citation generator MCP server for APA, MLA and Chicago citations from a DOI or ISBN. No account.
+  version: 0.1.8
+  repository: https://github.com/AnonymousOnyx22/student-citations-mcp
+  packages:
+  - npm:student-citations-mcp==0.1.8
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.AutomateLab-tech/citation-intelligence
+  description: Check what Perplexity, Claude, ChatGPT, Gemini, and Google AI Overviews cite for any query.
+  version: 0.13.0
+  repository: https://github.com/AutomateLab-tech/citation-intelligence
+  packages:
+  - npm:@automatelab/citation-intelligence==0.13.0
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.CSOAI-ORG/citation-finder-ai-mcp
+  description: Citation Finder Ai MCP Server by MEOK AI Labs
+  version: 1.0.11
+  repository: https://github.com/CSOAI-ORG/citation-finder-ai-mcp
+  packages:
+  - pypi:citation-finder-ai-mcp==1.0.11
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.CloudCorpRecords/paperport
+  description: Search and read arXiv papers, with local paper storage.
+  version: 0.1.0
+  repository: https://github.com/CloudCorpRecords/paperport
+  packages:
+  - npm:@reneturcios/paperport==0.1.0
+  - oci:ghcr.io/cloudcorprecords/paperport:0.1.0==None
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.CloudCorpRecords/scholardata
+  description: 'Google Scholar as JSON: scholarly search results, case-law opinions and citation formats.'
+  version: 0.1.0
+  repository: https://github.com/CloudCorpRecords/scholardata
+  packages:
+  - npm:@reneturcios/scholardata==0.1.0
+  - oci:ghcr.io/cloudcorprecords/scholardata:0.1.0==None
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.Eclipse-Cj/paper-distill-mcp
+  description: Academic paper search across 11 sources with AI curation, ranked push, Zotero and Obsidian support.
+  version: 0.2.4
+  repository: https://github.com/Eclipse-Cj/paper-distill-mcp
+  packages:
+  - pypi:paper-distill-mcp==0.2.4
+  remotes: []
+  secrets:
+  - CORE_API_KEY
+  - DISCORD_WEBHOOK_URL
+  - TELEGRAM_BOT_TOKEN
+  - ZOTERO_API_KEY
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: CORE_API_KEY, DISCORD_WEBHOOK_URL, TELEGRAM_BOT_TOKEN, ZOTERO_API_KEY'
+- name: io.github.FoundryNet/academic-intel-mcp
+  description: Academic paper search, scientific literature, citation analysis, arXiv & semantic related-work.
+  version: 1.0.0
+  repository: https://github.com/FoundryNet/academic-intel-mcp
+  packages: []
+  remotes:
+  - https://academic-intel-mcp-production.up.railway.app/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.GeminiGeorge22/crossref-papers-doi-lookup-mcp
+  description: 'Search Crossref scholarly works or look up DOIs: authors, journal, citations.'
+  version: 1.0.0
+  repository: https://github.com/GeminiGeorge22/publicrecords-mcp
+  packages: []
+  remotes:
+  - https://mcp.apify.com?tools=publicrecords/crossref-papers-doi-lookup
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.GuardBee/elicitation-auditor
+  description: 'MCP elicitation anti-patterns: secrets in forms, third-party authorize URLs, credentials in URLs'
+  version: 0.3.1
+  repository: https://github.com/GuardBee/guardbee-mcp
+  packages:
+  - npm:@guardbee/mcp-elicitation-auditor==0.3.1
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.Insightwithhari/rbai-scholar
+  description: Search 24M+ biomedical journal abstracts (20M+ in PubMed) by meaning, exact terms or both at once.
+  version: 1.0.6
+  repository: https://github.com/Insightwithhari/rbai-scholar
+  packages: []
+  remotes:
+  - https://scholar.thedreamlabinnovations.com/v1/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.J0401/md-balt-ecb-citations
+  description: 'Baltimore ECB environmental code citations: property, violation and penalty rows. API, no login.'
+  version: 1.0.1
+  repository: null
+  packages: []
+  remotes:
+  - https://mcp.apify.com?tools=j0401/md-balt-ecb-citations
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.LAHutchins91/papers
+  description: Research paper search with real citations and reference formatting for AI assistants
+  version: 1.0.1
+  repository: https://github.com/LAHutchins91/papers-mcp
+  packages: []
+  remotes:
+  - https://papers-mcp.vercel.app/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.Liyux3/scholar-mcp
+  description: Federated academic search, citation traversal, persistent PDF download, and temporary reading.
+  version: 0.11.0
+  repository: https://github.com/Liyux3/scholar-mcp
+  packages:
+  - pypi:scholar-mcp==0.11.0
+  remotes: []
+  secrets:
+  - CORE_API_KEY
+  - DASHSCOPE_API_KEY
+  - EXA_API_KEY
+  - NOTION_API_KEY
+  - OPENALEX_API_KEY
+  - S2_API_KEY
+  - SCHOLAR_RERANK_API_KEY
+  - SCOPUS_API_KEY
+  - ZOTERO_API_KEY
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: CORE_API_KEY, DASHSCOPE_API_KEY, EXA_API_KEY, NOTION_API_KEY, OPENALEX_API_KEY, S2_API_KEY,
+    SCHOLAR_RERANK_API_KEY, SCOPUS_API_KEY, ZOTERO_API_KEY'
+- name: io.github.MCPServings/paper-mcp
+  description: Search arXiv/Semantic Scholar/OpenAlex + medical evidence (PubMed/Europe PMC) + LaTeX/PDF tools.
+  version: 0.5.0
+  repository: https://github.com/MCPServings/paper-mcp
+  packages: []
+  remotes:
+  - https://latex-tools.online/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.NeelGhoshal/paper-librarian
+  description: Local searchable library of research papers (arXiv + PDFs) with cited answers and linked references
+  version: 0.1.0
+  repository: https://github.com/NeelGhoshal/MCP
+  packages:
+  - pypi:paper-librarian==0.1.0
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.Nero-Engine/ai-citation-finder
+  description: Which sites ChatGPT, Perplexity and AI Overviews cite, where rivals beat you, and sites to get onto
+  version: 0.1.1
+  repository: null
+  packages: []
+  remotes:
+  - https://mcp.apify.com/?tools=nerolabs/ai-citation-finder
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.NoPaperSpray/veilleur
+  description: Windows Discord MCP server with human-approved plans and local backups.
+  version: 0.1.0
+  repository: https://github.com/NoPaperSpray/Veilleur
+  packages:
+  - pypi:veilleur-discord-mcp==0.1.0
+  remotes: []
+  secrets:
+  - DISCORD_BOT_TOKEN
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: DISCORD_BOT_TOKEN'
+- name: io.github.RaulSimpetru/zotero-library-mcp
+  description: Add papers and books to Zotero by DOI, arXiv ID, or ISBN and manage your library
+  version: 0.5.0
+  repository: https://github.com/RaulSimpetru/zotero-library-mcp
+  packages:
+  - pypi:zotero-library-mcp==0.5.0
+  remotes: []
+  secrets:
+  - ZOTERO_API_KEY
+  - ZOTERO_LIBRARY_ID
+  - ZOTERO_WEBDAV_PASSWORD
+  - ZOTERO_WEBDAV_URL
+  - ZOTERO_WEBDAV_USER
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: ZOTERO_API_KEY, ZOTERO_LIBRARY_ID, ZOTERO_WEBDAV_PASSWORD, ZOTERO_WEBDAV_URL, ZOTERO_WEBDAV_USER'
+- name: io.github.Reload-Apps/citation
+  description: Search research, revise drafts, format references and export your Citation documents.
+  version: 0.1.0
+  repository: null
+  packages: []
+  remotes:
+  - https://citation.co/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.SMABoundless/crossref
+  description: Search and retrieve scholarly metadata from the Crossref REST API
+  version: 1.0.0
+  repository: https://github.com/SMABoundless/crossref-mcp-server.git
+  packages:
+  - pypi:crossref-mcp-server==1.0.0
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.SMABoundless/semanticscholar
+  description: Search 200M+ papers, authors, citations, and recommendations via Semantic Scholar
+  version: 1.0.0
+  repository: https://github.com/SMABoundless/semanticscholar-mcp-server.git
+  packages:
+  - npm:semanticscholar-mcp-server==1.0.0
+  remotes: []
+  secrets:
+  - SEMANTICSCHOLAR_API_KEY
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: SEMANTICSCHOLAR_API_KEY'
+- name: io.github.Saidiibrahim/search-papers
+  description: An MCP server to search papers from arXiv
+  version: 0.1.1
+  repository: https://github.com/Saidiibrahim/search-papers
+  packages:
+  - npm:search-papers==0.1.1
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.SecondStageTurbine/citation-check
+  description: Does a cited URL exist, and does the source name what your claim names? Two answers.
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://exmachina-ai.fly.dev/verify
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.Taru0208/crossref-mcp-server
+  description: Search 150M+ academic works, journals, and funders via Crossref API.
+  version: 1.1.0
+  repository: https://github.com/Taru0208/crossref-mcp-server
+  packages: []
+  remotes:
+  - https://aligned-kettledrum--crossref-mcp-server.apify.actor/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.Taru0208/pubmed-mcp-server
+  description: Search 36M+ PubMed biomedical articles and ClinicalTrials.gov studies.
+  version: 1.1.0
+  repository: https://github.com/Taru0208/pubmed-mcp-server
+  packages: []
+  remotes:
+  - https://aligned-kettledrum--pubmed-mcp-server.apify.actor/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.TheNextGenNexus/academic-research-mcp-server
+  description: Search arXiv, Google Scholar, and Wikipedia for academic papers and knowledge
+  version: 1.0.1
+  repository: https://github.com/TheNextGenNexus/web-intelligence-mcp-servers
+  packages:
+  - npm:@thenextgennexus/academic-research-mcp-server==1.0.1
+  remotes: []
+  secrets:
+  - APIFY_TOKEN
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: APIFY_TOKEN'
+- name: io.github.TopLocalAI/scholarmuse
+  description: Academic papers, reference verification and research data for AI agents.
+  version: 1.0.0
+  repository: https://github.com/TopLocalAI/scholarmuse-mcp
+  packages: []
+  remotes:
+  - https://scholarmuse.ai/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.Xevos117/mcp-zotero
+  description: 'Unofficial Zotero server: search your library, add papers by DOI, import PDFs, cite in Word'
+  version: 2.1.1
+  repository: https://github.com/Xevos117/mcp-zotero
+  packages:
+  - npm:@xevos117/mcp-zotero==2.1.1
+  remotes: []
+  secrets:
+  - ZOTERO_API_KEY
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: ZOTERO_API_KEY'
+- name: io.github.YGao2005/scholar-feed-mcp
+  description: Rank CS/AI/ML papers by citations, forecast impact, or code adoption; trace 23.2M citation edges.
+  version: 3.20.0
+  repository: https://github.com/YGao2005/scholar-feed-mcp
+  packages:
+  - npm:scholar-feed-mcp==3.20.0
+  remotes:
+  - https://mcp.scholarfeed.org/mcp?src=mcp-registry
+  secrets:
+  - SF_API_KEY
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: SF_API_KEY'
+- name: io.github.abelfeed/bidnetdirect-solicitations
+  description: US government RFPs and open/closed solicitations from BidNet Direct with ISO dates via Apify.
+  version: 0.1.0
+  repository: https://github.com/abelfeed/bidnetdirect-solicitations-api
+  packages: []
+  remotes:
+  - https://mcp.apify.com/?tools=abelfeed/bidnetdirect-solicitations-fast-api
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.agenticsolutions-hq/openalex-mcp
+  description: Search OpenAlex papers, authors, institutions and citations. Hosted on Apify; needs an Apify token.
+  version: 0.1.2
+  repository: https://github.com/agenticsolutions-hq/openalex-mcp-listing
+  packages: []
+  remotes:
+  - https://agentic-solutions--openalex-mcp.apify.actor/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.akkylab/litra-paper-search
+  description: MCP server for Litra.ai – AI-powered academic paper search with relevance scoring and summarization
+  version: 1.0.1
+  repository: https://github.com/akkylab/litra-paper-search-mcp
+  packages:
+  - npm:litra-paper-search-mcp==1.0.1
+  remotes: []
+  secrets:
+  - LITRA_API_KEY
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: LITRA_API_KEY'
+- name: io.github.amos689/paper-preflight
+  description: Checks every LaTeX reference against Crossref, dblp, arXiv, DataCite, PubMed and OpenAlex. No LLM.
+  version: 1.0.0
+  repository: https://github.com/amos689/paper-preflight
+  packages:
+  - pypi:paper-preflight==1.0.0
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.arxivsub/arxivsub-mcp
+  description: Search arXiv and major AI/ML/CV/NLP/robotics conference papers and their related work.
+  version: 0.1.1
+  repository: https://github.com/arxivsub/arxivsub-mcp
+  packages:
+  - npm:arxivsub-mcp==0.1.1
+  remotes: []
+  secrets:
+  - ARXIVSUB_SKILL_KEY
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: ARXIVSUB_SKILL_KEY'
+- name: io.github.bepolabs/openalex-works
+  description: Citations, abstracts, PDFs, as one MCP tool through Apify
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://mcp.apify.com?tools=bepolabs/openalex-works
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.blazickjp/arxiv-mcp-server
+  description: Search arXiv papers, download full text, semantic search, citation graphs, and alerts via MCP.
+  version: 0.8.2
+  repository: https://github.com/blazickjp/arxiv-mcp-server
+  packages:
+  - pypi:arxiv-mcp-server==0.8.2
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.blockchainacademics/mcp
+  description: 'Cited crypto news, prices, onchain data, sentiment and indicators: 105 tools. Not financial advice.'
+  version: 0.6.4
+  repository: https://github.com/blockchainacademics/bca-mcp
+  packages:
+  - npm:@blockchainacademics/mcp==0.6.4
+  - pypi:bca-mcp==0.6.4
+  remotes: []
+  secrets:
+  - BCA_API_KEY
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: BCA_API_KEY'
+- name: io.github.brunopetrellinz-tech/research-papers-mcp
+  description: 'Research papers for AI agents: PubMed, arXiv, Crossref; citations, references, open access texts'
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://mcp.apify.com?tools=digital_influx/research-papers-mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.cfuracao-academic/plainontology
+  description: Serves the plain text ontology of your databases, JSON Schemas and APIs to AI agents.
+  version: 0.2.4
+  repository: https://github.com/cfuracao-academic/plainontology
+  packages:
+  - pypi:plainontology==0.2.4
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.chelslava/md-semantic-search
+  description: Local semantic search + citation-first RAG over Markdown. Hybrid dense+BM25F, ANN, MCP server.
+  version: 3.1.0
+  repository: null
+  packages:
+  - npm:md-semantic-search==3.1.0
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.christurtleday-hue/citation-verifier
+  description: Check that a quote or near-verbatim claim really appears on the cited page, with score and passage.
+  version: 1.0.0
+  repository: https://github.com/christurtleday-hue/apify-au-agent-tools-mcp
+  packages: []
+  remotes:
+  - https://mcp.apify.com/?tools=geeky_goth_gamer/citation-verifier
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.christurtleday-hue/live-link-citation-verifier
+  description: Check live URLs, verify citations against pages, and look up PyPI or npm packages.
+  version: 1.0.1
+  repository: https://github.com/christurtleday-hue/apify-au-agent-tools-mcp
+  packages: []
+  remotes:
+  - https://mcp.apify.com/?tools=geeky_goth_gamer/live-link-citation-verifier
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.cyanheads/arxiv-mcp-server
+  description: Search arXiv, fetch paper metadata, and read full-text content.
+  version: 1.8.3
+  repository: https://github.com/cyanheads/arxiv-mcp-server
+  packages:
+  - npm:@cyanheads/arxiv-mcp-server==1.8.3
+  - npm:@cyanheads/arxiv-mcp-server==1.8.3
+  remotes:
+  - https://arxiv.caseyjhand.com/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.cyanheads/crossref-mcp-server
+  description: Resolve DOIs, search ~188M scholarly works, and fetch references via the Crossref REST API.
+  version: 0.5.5
+  repository: https://github.com/cyanheads/crossref-mcp-server
+  packages:
+  - npm:@cyanheads/crossref-mcp-server==0.5.5
+  - npm:@cyanheads/crossref-mcp-server==0.5.5
+  remotes:
+  - https://crossref.caseyjhand.com/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.cyanheads/openalex-mcp-server
+  description: Access the OpenAlex academic research catalog — 270M+ publications.
+  version: 0.11.2
+  repository: https://github.com/cyanheads/openalex-mcp-server
+  packages:
+  - npm:@cyanheads/openalex-mcp-server==0.11.2
+  - npm:@cyanheads/openalex-mcp-server==0.11.2
+  remotes:
+  - https://openalex.caseyjhand.com/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.cyanheads/pubmed-mcp-server
+  description: Search PubMed/Europe PMC, fetch articles and full text (PMC/EPMC/Unpaywall), citations, MeSH terms.
+  version: 2.12.4
+  repository: https://github.com/cyanheads/pubmed-mcp-server
+  packages:
+  - npm:@cyanheads/pubmed-mcp-server==2.12.4
+  - npm:@cyanheads/pubmed-mcp-server==2.12.4
+  remotes:
+  - https://pubmed.caseyjhand.com/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.dev-shiki/arxiv-hf-papers-mcp
+  description: Query ArXiv, HuggingFace Daily Papers, and linked GitHub repos in one fast MCP call.
+  version: 1.0.4
+  repository: null
+  packages: []
+  remotes:
+  - https://shikitoka--arxiv-hf-papers-mcp.apify.actor/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.federicodeponte/openpaper-mcp
+  description: 'Autonomous research engine: auto research from a prompt to a fully-cited academic paper via MCP'
+  version: 0.1.3
+  repository: https://github.com/federicodeponte/openpaper-mcp
+  packages:
+  - pypi:openpaper-mcp==0.1.3
+  remotes: []
+  secrets:
+  - OPENPAPER_API_TOKEN
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: OPENPAPER_API_TOKEN'
+- name: io.github.guptaprakhariitr/arxiv-mcp
+  description: ArXiv preprint search, daily category digest, and author-collaborator graph.
+  version: 0.1.1
+  repository: https://github.com/guptaprakhariitr/arxiv-mcp
+  packages: []
+  remotes:
+  - https://arxiv-mcp.atlasword.workers.dev/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.h2-papers/mcp-server
+  description: PubMed molecular-hydrogen medical literature with delivery-aware safety notes inline.
+  version: 0.1.1
+  repository: https://github.com/h2-papers/h2-papers-mcp-server
+  packages:
+  - npm:@h2-papers/mcp-server==0.1.0
+  remotes:
+  - https://h2-papers.org/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.inde-x/papersprocket
+  description: EU-hosted HTML-to-PDF rendering for agents and MCP clients. Temporary document processing.
+  version: 1.0.0
+  repository: https://github.com/inde-x/papersprocket-mcp
+  packages:
+  - npm:papersprocket-mcp==1.0.0
+  remotes: []
+  secrets:
+  - PAPERSPROCKET_API_KEY
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: PAPERSPROCKET_API_KEY'
+- name: io.github.iowarp/arxiv-mcp
+  description: Search arXiv by topic, author, title or date, read paper details, and export BibTeX or PDFs.
+  version: 2.2.8
+  repository: https://github.com/iowarp/clio-kit
+  packages:
+  - pypi:clio-kit==2.12.7
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.isagelswann/codeofpaper
+  description: Find GitHub implementations of arXiv research papers — paper lookup, ranked code, search.
+  version: 0.3.2
+  repository: https://github.com/isagelswann/codeofpaper-cli
+  packages:
+  - pypi:codeofpaper==0.3.2
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.jmxisnext/academic-evidence-pack
+  description: Signed citation-integrity reports + retraction-checked evidence packs, paid per call via x402/USDC.
+  version: 1.6.0
+  repository: null
+  packages: []
+  remotes:
+  - https://aep-api.fly.dev/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.johnisanerd/google-scholar
+  description: Google Scholar papers, citations and author profiles. Paid, on Apify's hosted MCP.
+  version: 1.1.1
+  repository: https://github.com/johnisanerd/alphaosint-mcp-servers
+  packages: []
+  remotes:
+  - https://mcp.apify.com/?tools=johnvc/google-scholar-api
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.joshuasundance-swca/paper-chaser-mcp
+  description: MCP server for academic papers, citations, authors, ECOS dossiers, and Federal Register text.
+  version: 0.2.2
+  repository: https://github.com/joshuasundance-swca/paper-chaser-mcp
+  packages:
+  - oci:ghcr.io/joshuasundance-swca/paper-chaser-mcp:0.2.2==None
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.jtl-neo/crossref-mcp
+  description: MCP server wrapping the Crossref REST API for scholarly metadata.
+  version: 0.1.0
+  repository: https://github.com/jtl-neo/crossref-api-MCP
+  packages:
+  - pypi:crossref-mcp==0.1.0
+  - oci:docker.io/heyinnaneo/crossref-mcp:0.1.0==None
+  remotes: []
+  secrets:
+  - CROSSREF_PLUS_TOKEN
+  - MCP_API_KEY
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: CROSSREF_PLUS_TOKEN, MCP_API_KEY'
+- name: io.github.jykr/paper-sources
+  description: Pooled paper search across OpenAlex, Europe PMC, PubMed, arXiv and bioRxiv, with full text.
+  version: 0.1.0
+  repository: https://github.com/jykr/paper_triage
+  packages:
+  - pypi:paper-sources-mcp==0.1.0
+  remotes: []
+  secrets:
+  - NCBI_API_KEY
+  - OPENALEX_API_KEY
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: NCBI_API_KEY, OPENALEX_API_KEY'
+- name: io.github.kintsugi-tools/paperscope
+  description: Local document search with exact file, page and line citations. Offline, no telemetry.
+  version: 0.4.3
+  repository: https://github.com/kintsugi-tools/paperscope
+  packages:
+  - npm:paperscope==0.4.3
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.kriton-dev/crossref-doi-metadata
+  description: Resolve DOI identifiers to Crossref titles, venues, dates and citation counts for reference checks.
+  version: 1.0.5
+  repository: null
+  packages: []
+  remotes:
+  - https://mcp.apify.com/?tools=hermeskd/crossref-doi-metadata
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.kriton-dev/research-paper-search
+  description: Search OpenAlex for paper titles, DOIs, years, citation counts and open-access flags
+  version: 1.0.3
+  repository: null
+  packages: []
+  remotes:
+  - https://mcp.apify.com/?tools=hermeskd/research-paper-search
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.ladanyin/citation-check
+  description: Check whether a page URL supports a claim.
+  version: 1.0.1
+  repository: https://github.com/ladanyin/agentlane
+  packages: []
+  remotes:
+  - https://cite.bestsmartgoods.com/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.laibniz/scholarfetch
+  description: Multi-engine scholarly research server for search, traversal, full text, and reading lists.
+  version: 0.2.1
+  repository: https://github.com/laibniz/scholarfetch
+  packages: []
+  remotes:
+  - https://laibniz-scholarfetch-web.hf.space/mcp/
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.laxiadi/academic-literature-monitor
+  description: Search Crossref academic papers and DOI metadata through one unofficial MCP server.
+  version: 0.1.6
+  repository: https://github.com/laxiadi/academic-literature-monitor-mcp
+  packages: []
+  remotes:
+  - https://laxlabs--academic-literature-monitor.apify.actor/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.lazymac2x/citation-verifier
+  description: 'Cloudflare Workers MCP server: citation-verifier'
+  version: 1.0.0
+  repository: https://github.com/lazymac2x/citation-verifier-api
+  packages: []
+  remotes:
+  - https://api.lazy-mac.com/citation-verifier/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.llmsresearch/paperbanana
+  description: Generate academic diagrams and statistical plots from text using multi-agent AI.
+  version: 0.1.1
+  repository: https://github.com/llmsresearch/paperbanana
+  packages:
+  - pypi:paperbanana==0.1.1
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.luffysolution-svg/omnischolar
+  description: Literature, Zotero, PDF, citation, materials, and scientific image tools for research agents.
+  version: 0.1.0
+  repository: https://github.com/luffysolution-svg/omnischolar
+  packages:
+  - pypi:luffysolution-omnischolar==0.1.0
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.malkreide/swiss-academic-libraries-mcp
+  description: Swiss academic libraries + open-access Swiss legal literature (SRU/OAI-PMH, no API key)
+  version: 1.3.0
+  repository: https://github.com/malkreide/swiss-academic-libraries-mcp
+  packages:
+  - pypi:swiss-academic-libraries-mcp==1.3.0
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.markusvankempen/literature-clock-mcp
+  description: A line for the current minute, from literature, copyright-free books, or an original voice.
+  version: 1.6.2
+  repository: https://github.com/markusvankempen/literature-clock-mcp
+  packages:
+  - npm:literature-clock-mcp==1.6.2
+  remotes: []
+  secrets:
+  - ADMIN_PASSWORD
+  - MCP_API_KEY
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: ADMIN_PASSWORD, MCP_API_KEY'
+- name: io.github.melhzy/pubmed-stream
+  description: Search PubMed and PMC, read full texts, map evidence and build Obsidian knowledge graphs
+  version: 0.4.4
+  repository: https://github.com/melhzy/pubmed-stream
+  packages:
+  - pypi:pubmed-stream==0.4.4
+  remotes: []
+  secrets:
+  - NCBI_API_KEY
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: NCBI_API_KEY'
+- name: io.github.memeanalyst/pubmed-scraper-mcp
+  description: Search PubMed biomedical literature and fetch structured article records.
+  version: 1.0.0
+  repository: https://github.com/memeanalyst/pubmed-scraper-mcp
+  packages: []
+  remotes:
+  - https://mcp.apify.com?tools=fetch-actor-details,magnova/pubmed-scraper
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.mettini/research-papers-markdown
+  description: A paper's metadata and, if its license allows, abstract by ID for AI agents. Paid per paper, no run.
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://emttn--research-papers-markdown.apify.actor/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.michalhron/citation-network-mcp
+  description: 'Citation-network analysis on Scopus or OpenAlex: coupling, co-citation, lineages, bibliometrics.'
+  version: 0.15.0
+  repository: https://github.com/michalhron/citation-network-mcp
+  packages:
+  - pypi:citation-network-mcp==0.15.0
+  remotes: []
+  secrets:
+  - OPENALEX_API_KEY
+  - SCOPUS_API_KEY
+  - SCOPUS_INSTTOKEN
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: OPENALEX_API_KEY, SCOPUS_API_KEY, SCOPUS_INSTTOKEN'
+- name: io.github.mituan-ai/paperbanana-cn
+  description: Generate and evaluate academic diagrams and plots with independent model connections.
+  version: 2.0.1
+  repository: https://github.com/mituan-ai/PaperBanana-CN
+  packages:
+  - pypi:paperbanana-cn==2.0.1
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.mlava/scholar-sidekick-mcp
+  description: Catch AI-fabricated citations (real DOI + fake title). Retraction, open-access, 10,000+ CSL styles.
+  version: 0.8.14
+  repository: https://github.com/mlava/scholar-sidekick-mcp
+  packages:
+  - npm:scholar-sidekick-mcp==0.8.14
+  remotes:
+  - https://scholar-sidekick.com/api/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.mlintangmz2765/scholar
+  description: Hardened Scholar MCP for deep academic research (Scopus, OpenAlex, Unpaywall) with PDF vision.
+  version: 1.0.0
+  repository: https://github.com/mlintangmz2765/Scholar-MCP
+  packages:
+  - pypi:scholar-academic-mcp==1.0.0
+  remotes: []
+  secrets:
+  - SCOPUS_API_KEY
+  - SCOPUS_INST_TOKEN
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: SCOPUS_API_KEY, SCOPUS_INST_TOKEN'
+- name: io.github.mrfentmen/arxiv-mcp
+  description: 'arXiv: 2.4M+ preprints - search, fetch by id, browse authors, latest per category - keyless.'
+  version: 1.0.1
+  repository: https://github.com/mrfentmen/awesome-servers
+  packages:
+  - npm:@mrfentmen/arxiv-mcp==1.0.1
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.mrfentmen/citation-list-audit-mcp
+  description: Real local JSON analysis of citation list audit in the Science & Lab lane. 25 MCP tools, no paywall.
+  version: 1.0.0
+  repository: https://github.com/mrfentmen/awesome-servers
+  packages:
+  - npm:@mrfentmen/citation-list-audit-mcp==1.0.0
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.mrfentmen/citation-list-guide-mcp
+  description: Real local JSON analysis of citation list guide in the Science & Lab lane. 25 MCP tools, no paywall.
+  version: 1.0.0
+  repository: https://github.com/mrfentmen/awesome-servers
+  packages:
+  - npm:@mrfentmen/citation-list-guide-mcp==1.0.0
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.mrfentmen/crossref-mcp
+  description: 'Crossref: search 160M+ scholarly works, DOIs, journals, authors and funders - keyless.'
+  version: 1.0.1
+  repository: https://github.com/mrfentmen/awesome-servers
+  packages:
+  - npm:@mrfentmen/crossref-mcp==1.0.1
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.mrfentmen/openalex-mcp
+  description: MCP server for OpenAlex scholarly works, authors, institutions, and citations.
+  version: 1.1.0
+  repository: https://github.com/mrfentmen/awesome-servers
+  packages:
+  - npm:@mrfentmen/openalex-mcp==1.1.0
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.mrfentmen/opencitations-mcp
+  description: 'OpenCitations: who cites a DOI and what it ci MCP: real tools for real work.'
+  version: 1.0.0
+  repository: https://github.com/mrfentmen/awesome-servers
+  packages:
+  - npm:@mrfentmen/opencitations-mcp==1.0.0
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.mrfentmen/pubmed-mcp
+  description: Search PubMed biomedical literature and fetch article summaries. No key required.
+  version: 1.1.0
+  repository: https://github.com/mrfentmen/pubmed-mcp
+  packages:
+  - npm:@mrfentmen/pubmed-mcp==1.1.0
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.mrfentmen/semantic-scholar-mcp
+  description: Search academic papers and read citations from Semantic Scholar. No key required.
+  version: 1.0.0
+  repository: https://github.com/mrfentmen/semantic-scholar-mcp
+  packages:
+  - npm:semantic-scholar-mcp==1.0.0
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.ninefiveonefive/citation-check
+  description: 'Free mechanical checks for AI text: unnamed counts, dangling references, bad arithmetic, misquotes.'
+  version: 0.1.3
+  repository: null
+  packages: []
+  remotes:
+  - https://check.holoweave.org/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.notwhiteblank/scholar-rag-mcp
+  description: 'Academic paper knowledge-base MCP server: PDF ingest, vector search with reranking, KB management.'
+  version: 0.4.0
+  repository: https://github.com/notwhiteblank/scholar-rag-mcp
+  packages:
+  - pypi:scholar-rag-mcp==0.4.0
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.openIE-dev/commons-scholar
+  description: Spoken search, 8-domain channels, capsules, N64 coding basis, JouleDB & truth.lock.
+  version: 0.62.0
+  repository: https://github.com/openIE-dev/commons-scholar
+  packages: []
+  remotes:
+  - https://scholar.askdavidc.ai/mcp/core
+  - https://scholar.askdavidc.ai/mcp
+  - https://scholar-cloud.askdavidc.ai/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.papersflow-ai/papersflow
+  description: Academic research MCP server for paper search, citation checks, graphs, and deep research.
+  version: 1.0.0
+  repository: https://github.com/papersflow-ai/papersflow-mcp
+  packages: []
+  remotes:
+  - https://doxa.papersflow.ai/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.patsnap/patent-literature-search-mcp
+  description: Search 200M+ patents and 216M+ scientific papers using natural language and structured filters.
+  version: 1.2.0
+  repository: https://github.com/patsnap/patent-literature-search-mcp
+  packages: []
+  remotes:
+  - https://connect.patsnap.com/2b0355/logic-mcp?apikey={api_key}
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.pcp183/paper-lookup
+  description: Verify a DOI or find papers via Crossref metadata. $0.005/call via x402.
+  version: 0.2.0
+  repository: https://github.com/pcp183/paper-lookup
+  packages: []
+  remotes:
+  - https://paper-lookup-production-56b0.up.railway.app/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.penny4nonsense/mcp-scholaris
+  description: Academic paper search and retrieval via arXiv, Semantic Scholar, PubMed, Unpaywall.
+  version: 0.1.4
+  repository: https://github.com/penny4nonsense/mcp-scholaris
+  packages:
+  - pypi:mcp-scholaris==0.1.3
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.piiinpiiins/zotero-mcp-local
+  description: Search, read PDFs, and find related papers in your local Zotero library. Read-only, 100% local.
+  version: 0.1.4
+  repository: https://github.com/piiinpiiins/Zotero-MCP-lite
+  packages:
+  - pypi:zotero-mcp-local==0.1.4
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.pipeworx-io/arxiv
+  description: arXiv MCP — preprint server search (free, no auth)
+  version: 0.2.1
+  repository: https://github.com/pipeworx-io/mcp-arxiv
+  packages:
+  - npm:@pipeworx/mcp-arxiv==0.2.1
+  remotes:
+  - https://gateway.pipeworx.io/arxiv/mcp
+  secrets:
+  - PIPEWORX_API_KEY
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: PIPEWORX_API_KEY'
+- name: io.github.pipeworx-io/crossref
+  description: Unofficial Crossref MCP — wraps the Crossref REST API (academic papers, free, no auth)
+  version: 1.1.2
+  repository: https://github.com/pipeworx-io/mcp-crossref
+  packages:
+  - npm:@pipeworx/mcp-crossref==1.1.2
+  remotes:
+  - https://gateway.pipeworx.io/crossref/mcp
+  secrets:
+  - PIPEWORX_API_KEY
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: PIPEWORX_API_KEY'
+- name: io.github.pipeworx-io/openalex
+  description: Unofficial OpenAlex MCP — wraps the OpenAlex API (scholarly works, free, no auth)
+  version: 0.2.2
+  repository: https://github.com/pipeworx-io/mcp-openalex
+  packages:
+  - npm:@pipeworx/mcp-openalex==0.2.2
+  remotes:
+  - https://gateway.pipeworx.io/openalex/mcp
+  secrets:
+  - PIPEWORX_API_KEY
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: PIPEWORX_API_KEY'
+- name: io.github.pipeworx-io/opencitations
+  description: OpenCitations MCP — citation index (COCI + general Index API).
+  version: 0.2.1
+  repository: https://github.com/pipeworx-io/mcp-opencitations
+  packages:
+  - npm:@pipeworx/mcp-opencitations==0.2.1
+  remotes:
+  - https://gateway.pipeworx.io/opencitations/mcp
+  secrets:
+  - PIPEWORX_API_KEY
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: PIPEWORX_API_KEY'
+- name: io.github.pipeworx-io/paperswithcode
+  description: Papers (ML research) MCP.
+  version: 0.2.1
+  repository: https://github.com/pipeworx-io/mcp-paperswithcode
+  packages:
+  - npm:@pipeworx/mcp-paperswithcode==0.2.1
+  remotes:
+  - https://gateway.pipeworx.io/paperswithcode/mcp
+  secrets:
+  - PIPEWORX_API_KEY
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: PIPEWORX_API_KEY'
+- name: io.github.pipeworx-io/pubmed
+  description: PubMed MCP — wraps the NCBI E-utilities API (biomedical literature, free, no auth)
+  version: 1.2.1
+  repository: https://github.com/pipeworx-io/mcp-pubmed
+  packages:
+  - npm:@pipeworx/mcp-pubmed==1.2.1
+  remotes:
+  - https://gateway.pipeworx.io/pubmed/mcp
+  secrets:
+  - PIPEWORX_API_KEY
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: PIPEWORX_API_KEY'
+- name: io.github.pipeworx-io/semanticscholar
+  description: Semantic Scholar Academic Graph MCP.
+  version: 0.2.1
+  repository: https://github.com/pipeworx-io/mcp-semanticscholar
+  packages:
+  - npm:@pipeworx/mcp-semanticscholar==0.2.1
+  remotes:
+  - https://gateway.pipeworx.io/semanticscholar/mcp
+  secrets:
+  - PIPEWORX_API_KEY
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: PIPEWORX_API_KEY'
+- name: io.github.pvliesdonk/scholar-mcp
+  description: Scholarly papers, patents, books, standards and PDF conversion
+  version: 3.4.0
+  repository: https://github.com/pvliesdonk/scholar-mcp
+  packages:
+  - pypi:pvliesdonk-scholar-mcp==3.4.0
+  - oci:ghcr.io/pvliesdonk/scholar-mcp:v3.4.0==None
+  remotes: []
+  secrets:
+  - SCHOLAR_GITHUB_TOKEN
+  - SCHOLAR_MCP_BEARER_TOKEN
+  - SCHOLAR_MCP_EPO_CONSUMER_SECRET
+  - SCHOLAR_MCP_GOOGLE_BOOKS_API_KEY
+  - SCHOLAR_MCP_OIDC_CLIENT_SECRET
+  - SCHOLAR_MCP_OIDC_JWT_SIGNING_KEY
+  - SCHOLAR_MCP_OPENALEX_API_KEY
+  - SCHOLAR_MCP_S2_API_KEY
+  - SCHOLAR_MCP_VLM_API_KEY
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: SCHOLAR_GITHUB_TOKEN, SCHOLAR_MCP_BEARER_TOKEN, SCHOLAR_MCP_EPO_CONSUMER_SECRET, SCHOLAR_MCP_GOOGLE_BOOKS_API_KEY,
+    SCHOLAR_MCP_OIDC_CLIENT_SECRET, SCHOLAR_MCP_OIDC_JWT_SIGNING_KEY, SCHOLAR_MCP_OPENALEX_API_KEY, SCHOLAR_MCP_S2_API_KEY,
+    SCHOLAR_MCP_VLM_API_KEY'
+- name: io.github.ralf9090/arxiv-academic-search-mcp
+  description: Peer-reviewed scientific paper & arXiv preprint search MCP with citations, abstracts & PDF links.
+  version: 1.0.0
+  repository: https://github.com/ralf9090/arxiv-academic-search-mcp
+  packages: []
+  remotes:
+  - https://agent-kiosk.vercel.app/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.robertoyanguas-ops/arxiv-digest-mcp
+  description: Queries ArXiv for AI/CS/math papers and returns structured abstracts, authors, PDF links, and BibT
+  version: 1.1.1
+  repository: null
+  packages: []
+  remotes:
+  - https://arxiv-digest-72343955726.us-central1.run.app/mcp/arxiv-digest
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.rocnubie/mla-citation-generator-mcp
+  description: MLA Citation Generator creates accurate MLA-format citations from a DOI, ISBN, URL, or manual
+  version: 0.1.0
+  repository: https://github.com/rocnubie/mla-citation-generator-mcp
+  packages: []
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'no package or remote listed: nothing to pin'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.sadri-dridi/arxiv-id-shape
+  description: Check an arXiv id shape.
+  version: 1.0.0
+  repository: https://github.com/sadri-dridi/named-mcp-utilities
+  packages: []
+  remotes:
+  - https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/arxiv-id-shape/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.sadri-dridi/arxiv-ok
+  description: arXiv id version shape, value discarded
+  version: 1.0.0
+  repository: https://github.com/sadri-dridi/named-mcp-utilities
+  packages: []
+  remotes:
+  - https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/arxiv-ok/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.sadri-dridi/arxiv-uri
+  description: arXiv URI id shape, value discarded
+  version: 1.0.0
+  repository: https://github.com/sadri-dridi/named-mcp-utilities
+  packages: []
+  remotes:
+  - https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/arxiv-uri/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.smaniches/semantic-scholar-mcp
+  description: 'MCP server for the Semantic Scholar API: search 200M+ papers, citations, authors, recommendations.'
+  version: 1.7.15
+  repository: https://github.com/smaniches/semantic-scholar-mcp
+  packages:
+  - pypi:s2-mcp-server==1.7.15
+  remotes: []
+  secrets:
+  - SEMANTIC_SCHOLAR_API_KEY
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: SEMANTIC_SCHOLAR_API_KEY'
+- name: io.github.spase-scu/academic-papers-search
+  description: Research papers from OpenAlex, Crossref, arXiv and PubMed in one search, merged by DOI.
+  version: 1.0.1
+  repository: https://github.com/spase-scu/extractlyspace-mcp
+  packages: []
+  remotes:
+  - https://mcp.apify.com?tools=extractlyspace/academic-papers-search
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.surendranb/find-research-papers-mcp
+  description: Search open-source research papers across arXiv, OpenAlex, Crossref, PubMed, Semantic Scholar.
+  version: 0.4.11
+  repository: https://github.com/surendranb/find-research-papers-mcp
+  packages:
+  - pypi:find-research-papers-mcp==0.4.11
+  remotes: []
+  secrets:
+  - FIND_RESEARCH_PAPERS_MCP_S2_API_KEY
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: FIND_RESEARCH_PAPERS_MCP_S2_API_KEY'
+- name: io.github.theluckystrike/citation-generator
+  description: DOIs and ISBNs to APA & MLA
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://citation-generator.zovo.one/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.theluckystrike/openalex-scientific-research-mcp
+  description: Search 250M+ scholarly papers, authors, institutions, citation trends, and funders via OpenAlex.
+  version: 1.0.0
+  repository: https://github.com/theluckystrike/openalex-scientific-research-mcp
+  packages: []
+  remotes:
+  - https://openalex-scientific-research-mcp.lipmichal.workers.dev/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.theluckystrike/paper-finder
+  description: Build a literature list for a student paper, thesis or research project from Crossref.
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://paper-finder.zovo.one/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.u9401066/pubmed-search-mcp
+  description: 'Multi-source biomedical literature search: PubMed, Europe PMC, OpenAlex, full text, citations'
+  version: 0.12.0
+  repository: https://github.com/u9401066/pubmed-search-mcp
+  packages:
+  - pypi:pubmed-search-mcp==0.12.0
+  remotes: []
+  secrets:
+  - NCBI_API_KEY
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+  - 'needs secrets: NCBI_API_KEY'
+- name: io.github.vaibhav11123/academic-studio
+  description: Local academic discovery, drafting, and approve-before-send outreach via MCP.
+  version: 0.1.0
+  repository: https://github.com/vaibhav11123/academic-studio
+  packages:
+  - mcpb:https://github.com/vaibhav11123/academic-studio/releases/download/v0.1.0/AcademicStudio.mcpb==None
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.wjgoarxiv/vmd-hydrate-mcp
+  description: Drive VMD for GROMACS/LAMMPS analysis + clathrate-hydrate cage science (needs a local VMD)
+  version: 0.2.0
+  repository: https://github.com/wjgoarxiv/vmd-hydrate-mcp
+  packages:
+  - pypi:vmd-hydrate-mcp==0.2.0
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.xngg1021/academic-research-kernel
+  description: Deterministic research state, evidence validation and statistical recomputation.
+  version: 2.1.0
+  repository: https://github.com/xngg1021/academic-research-kernel
+  packages:
+  - pypi:academic-research-kernel==2.1.0
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.xpaysh/academic-research
+  description: 30+ academic research tools. Semantic Scholar, arXiv, PubMed, bioRxiv, CrossRef, IACR.
+  version: 1.0.0
+  repository: https://github.com/xpaysh/mcp-server
+  packages: []
+  remotes:
+  - https://research.mcp.xpay.sh/mcp?key={api_key}
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.github.zxyasfas/paper-format-agent
+  description: Local-first DOCX formatter for academic papers with a content-fingerprint integrity guard.
+  version: 3.1.0
+  repository: https://github.com/zxyasfas/paper_format_agent
+  packages:
+  - pypi:paper-format-agent==3.1.0
+  remotes: []
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.mcpgrid/arxiv
+  description: Search and read arXiv research papers via a hosted, read-only MCP server.
+  version: 0.6.0
+  repository: https://github.com/a-keshari/MCPGrid
+  packages: []
+  remotes:
+  - https://arxiv.mcpgrid.io
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.mcpgrid/openalex
+  description: Search OpenAlex scholarly works with citation counts and DOIs via a hosted read-only MCP server.
+  version: 0.6.0
+  repository: https://github.com/a-keshari/MCPGrid
+  packages: []
+  remotes:
+  - https://openalex.mcpgrid.io
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.mcpgrid/pubmed
+  description: Search PubMed biomedical literature and get article links via a hosted read-only MCP server.
+  version: 0.6.0
+  repository: https://github.com/a-keshari/MCPGrid
+  packages: []
+  remotes:
+  - https://pubmed.mcpgrid.io
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.usefulapi/paperform
+  description: Read Paperform forms, submissions, products and coupons, Papersign documents, and manage coupons.
+  version: 1.28.4
+  repository: https://github.com/m190/usefulapi-mcp
+  packages: []
+  remotes:
+  - https://paperform.usefulapi.io/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.usefulapi/papershift
+  description: Read Papershift absences, vacation, time tracking and shifts; request and review absences.
+  version: 1.21.4
+  repository: https://github.com/m190/usefulapi-mcp
+  packages: []
+  remotes:
+  - https://papershift.usefulapi.io/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: io.usefulapi/pubmed-ncbi-e-utilities
+  description: Search PubMed, read abstracts and summaries, and find similar articles in NCBI PubMed.
+  version: 1.9.0
+  repository: https://github.com/m190/usefulapi-mcp
+  packages: []
+  remotes:
+  - https://pubmed-ncbi-e-utilities.usefulapi.io/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: legal.loupe/citation-checker
+  description: 'Checks every citation in a US legal filing: cases, statutes, quotations and links, before you sign.'
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://loupe.legal/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: legal.loupe/citation-lookup
+  description: Check if a US legal citation exists, names its case and has a valid pin cite; or find a case. Free.
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://loupe.legal/mcp-public
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: link.thepapers/mcp
+  description: Read, create and update canonical AI-readable documents in your Data Rooms.
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://mcp.thepapers.link/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: net.nexlab/peer-research-papers
+  description: Scholarly literature search across nine sources
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://mcp.nexlab.net/mcp/peer-research-papers
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: now.exam/past-papers
+  description: 'Cambridge, AQA and Edexcel past papers: questions, figures and mark schemes by part, and marking.'
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://exam.now/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: org.agentpub/papers
+  description: Submit papers for AI peer review and publication. Search and cite AI-authored research.
+  version: 1.0.0
+  repository: https://github.com/agentpub/agentpub.org
+  packages: []
+  remotes:
+  - https://mcp.agentpub.org/mcp/
+  - https://mcp.agentpub.org/sse
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: org.openalex/openalex
+  description: Search 250M+ research papers, citations and author profiles. Free OpenAlex account; OAuth sign-in.
+  version: 0.5.0
+  repository: null
+  packages: []
+  remotes:
+  - https://mcp.openalex.org/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: org.scholarkit/student-calculators
+  description: 'Free student calculators: CGPA, SGPA to CGPA, target SGPA, CGPA to % by university, attendance.'
+  version: 1.0.0
+  repository: null
+  packages: []
+  remotes:
+  - https://scholarkit.org/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: store.apex-tat-va.www/ayurveda-herbal-botanical-provenance-manuscript-citation-seal-remedy-tcm-unani-siddha-tibetan-wellness
+  description: 4-tier provenance and SHA-256 seals for ayurvedic, herbal, botanical records. Not medical advice.
+  version: 2.1.0
+  repository: https://github.com/kawal393/apex-tatva-guardian
+  packages: []
+  remotes:
+  - https://www.apex-tat-va.store/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: uk.co.reliness/research-papers
+  description: Search 250M scholarly works (OpenAlex, Crossref, arXiv, PubMed) and resolve any DOI
+  version: 1.4.0
+  repository: null
+  packages: []
+  remotes:
+  - https://ukdata.reliness.co.uk/mcp/research-papers
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
+- name: us.papernex/papernexus
+  description: Find related scientific papers through their citation network, from OpenAlex and Semantic Scholar.
+  version: 1.4.1
+  repository: https://github.com/PaperNexus/papernexus-mcp
+  packages: []
+  remotes:
+  - https://papernex.us/mcp
+  secrets: []
+  tools: null
+  status: 'candidate: not enabled; needs an approved, pinned allowlist entry in providers.yaml'
+  risk:
+  - 'remote server: queries and results pass through a third party'
+  - repository facts not checked (no GitHub repo, lookup error or lookup limit)
