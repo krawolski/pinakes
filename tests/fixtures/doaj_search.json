@@ -1,0 +1,261 @@
+{
+ "total": 496,
+ "page": 1,
+ "pageSize": 3,
+ "timestamp": "2026-12-02T12:04:48.008806Z",
+ "query": "entropy oxides",
+ "results": [
+  {
+   "last_updated": "2026-08-01T04:34:27Z",
+   "bibjson": {
+    "identifier": [
+     {
+      "id": "0264-1275",
+      "type": "pissn"
+     },
+     {
+      "id": "10.1016/j.matdes.2026.116517",
+      "type": "doi"
+     }
+    ],
+    "journal": {
+     "volume": "268",
+     "number": "",
+     "country": "GB",
+     "issns": [
+      "0264-1275",
+      "1873-4197"
+     ],
+     "publisher": "Elsevier",
+     "language": [
+      "EN"
+     ],
+     "title": "Materials & Design"
+    },
+    "month": "08",
+    "end_page": "",
+    "keywords": [
+     "High-entropy oxides",
+     "Perovskites",
+     "Structural properties",
+     "Optical properties",
+     "Photoluminescence"
+    ],
+    "year": "2026",
+    "start_page": "116517",
+    "subject": [
+     {
+      "code": "TA401-492",
+      "scheme": "LCC",
+      "term": "Materials of engineering and construction. Mechanics of materials"
+     }
+    ],
+    "author": [
+     {
+      "affiliation": "Institute of Nanotechnology, Karlsruhe Institute of Technology, Kaiserstraße 12, 76131 Karlsruhe, Germany",
+      "name": "Anurag Khandelwal"
+     },
+     {
+      "affiliation": "Institute of Nanotechnology, Karlsruhe Institute of Technology, Kaiserstraße 12, 76131 Karlsruhe, Germany",
+      "name": "Piyush Anil Kumar Sharma"
+     },
+     {
+      "affiliation": "Institute of Nanotechnology, Karlsruhe Institute of Technology, Kaiserstraße 12, 76131 Karlsruhe, Germany",
+      "name": "Simon Schweidler"
+     },
+     {
+      "affiliation": "Light Technology Institute, Karlsruhe Institute of Technology, Kaiserstraße 12, 76131 Karlsruhe, Germany",
+      "name": "Pirmin Tischler"
+     },
+     {
+      "affiliation": "Light Technology Institute, Karlsruhe Institute of Technology, Kaiserstraße 12, 76131 Karlsruhe, Germany",
+      "name": "Uli Lemmer"
+     },
+     {
+      "affiliation": "Light Technology Institute, Karlsruhe Institute of Technology, Kaiserstraße 12, 76131 Karlsruhe, Germany; Material Research Center for Energy Systems, Karlsruhe Institute of Technology, Kaiserstraße 12, 76131 Karlsruhe, Germany",
+      "name": "Holger Röhm"
+     },
+     {
+      "affiliation": "Light Technology Institute, Karlsruhe Institute of Technology, Kaiserstraße 12, 76131 Karlsruhe, Germany; Material Research Center for Energy Systems, Karlsruhe Institute of Technology, Kaiserstraße 12, 76131 Karlsruhe, Germany; Corresponding authors.",
+      "name": "Alexander Colsmann"
+     },
+     {
+      "affiliation": "Institute of Nanotechnology, Karlsruhe Institute of Technology, Kaiserstraße 12, 76131 Karlsruhe, Germany",
+      "name": "Jasmin Aghassi-Hagmann"
+     },
+     {
+      "affiliation": "Institute of Nanotechnology, Karlsruhe Institute of Technology, Kaiserstraße 12, 76131 Karlsruhe, Germany; Corresponding authors.",
+      "name": "Ben Breitung"
+     }
+    ],
+    "link": [
+     {
+      "type": "fulltext",
+      "url": "http://www.sciencedirect.com/science/article/pii/S0264127526010907"
+     }
+    ],
+    "abstract": "In this study, 14 lanthanum-based high-entropy perovskite oxides (HEPOs) with equimolar mixtures of transition metals (Cr, Mn, Fe, Co, Ni, Cu, Zn) at the B-site were synthesized to investigate how multi-elemental interactions govern their structural and optical properties. Most compositions form single-phase perovskites after annealing at 1200 °C, as confirmed by XRD and Rietveld refinement. SEM and EDS reveal homogeneous elemental distributions with particle sizes tunable from < 250 nm to > 2 µm depending on composition. UV–Vis-NIR spectrometry shows broad absorption without a distinct measurable onset, while the electronic structure remains robust across the series. Ionisation potentials shift by up to 0.55 eV with cationic composition, demonstrating systematic compositional tuning of the occupied band (analogous to the valence band maximum). Photoluminescence measurements indicate thermally driven emission resembling broadband thermal radiation, consistent with a strong photothermal response in these materials. These results highlight high-entropy perovskite oxides as a versatile platform for engineering structural disorder, electronic energy-level alignment, and photothermal behavior, opening pathways toward oxide-based broadband infrared emission and high-temperature photothermal applications.",
+    "title": "Compositional tuning of structural, photothermal and optical properties of La-based high-entropy perovskite oxides"
+   },
+   "id": "0095c987609b4f0188e710c12db38f7a",
+   "created_date": "2026-08-01T04:34:27Z"
+  },
+  {
+   "last_updated": "2026-08-02T04:32:11Z",
+   "bibjson": {
+    "identifier": [
+     {
+      "id": "2772-9702",
+      "type": "eissn"
+     },
+     {
+      "id": "10.1016/j.enrev.2026.100193",
+      "type": "doi"
+     }
+    ],
+    "journal": {
+     "volume": "5",
+     "number": "2",
+     "country": "GB",
+     "issns": [
+      "2772-9702"
+     ],
+     "publisher": "Elsevier",
+     "language": [
+      "EN"
+     ],
+     "title": "Energy Reviews"
+    },
+    "month": "06",
+    "end_page": "",
+    "keywords": [
+     "High-entropy",
+     "Lithium-ion batteries",
+     "Lithium storage mechanism"
+    ],
+    "year": "2026",
+    "start_page": "100193",
+    "subject": [
+     {
+      "code": "T",
+      "scheme": "LCC",
+      "term": "Technology"
+     },
+     {
+      "code": "Q1-390",
+      "scheme": "LCC",
+      "term": "Science (General)"
+     }
+    ],
+    "author": [
+     {
+      "affiliation": "State Key Laboratory of Radio Frequency Heterogeneous Integration, College of Mechatronics and Control Engineering, Shenzhen University, Shenzhen, 518060, China",
+      "name": "Shida Yang"
+     },
+     {
+      "affiliation": "State Key Laboratory of Radio Frequency Heterogeneous Integration, College of Mechatronics and Control Engineering, Shenzhen University, Shenzhen, 518060, China",
+      "name": "Pengjie Ren"
+     },
+     {
+      "affiliation": "Corresponding author.; State Key Laboratory of Radio Frequency Heterogeneous Integration, College of Mechatronics and Control Engineering, Shenzhen University, Shenzhen, 518060, China",
+      "name": "Wenqing Ruan"
+     },
+     {
+      "affiliation": "Corresponding author.; State Key Laboratory of Radio Frequency Heterogeneous Integration, College of Mechatronics and Control Engineering, Shenzhen University, Shenzhen, 518060, China",
+      "name": "Jiang Ma"
+     }
+    ],
+    "link": [
+     {
+      "type": "fulltext",
+      "url": "http://www.sciencedirect.com/science/article/pii/S2772970226000192"
+     }
+    ],
+    "abstract": "Lithium-ion batteries constitute the cornerstone of modern energy storage. However, commercial graphite anodes are increasingly limited by their theoretical capacity and energy density. Although high-capacity alternatives such as silicon and transition metal oxides have been explored, their practical implementation remains severely bottlenecked by structural instability. High-entropy materials (HEMs) have emerged as promising candidates capable of transcending these conventional limitations. Governed by the four fundamental core effects, HEMs exhibit unique synergistic attributes, including enhanced lattice resilience and superior electrochemical kinetics, that surpass those of conventional binary or ternary counterparts. This review systematically evaluates recent progress in HEM-based anodes for lithium storage, categorizing high-entropy alloys, oxides, and burgeoning derivatives, including sulfides and phosphides. We further dissect the multifaceted storage mechanisms and the practical hurdles facing the predominant high-entropy oxide anodes. Finally, we offer forward-looking perspectives on the field, emphasizing the integration of artificial intelligence (AI) for accelerated material discovery and the pathways toward industrial-scale application.",
+    "title": "Recent advances in the application of high-entropy materials in lithium-based anodes"
+   },
+   "id": "00ff7bb285734b76a8d9a9ad59e0f4be",
+   "created_date": "2026-08-02T04:32:11Z"
+  },
+  {
+   "last_updated": "2025-08-20T03:26:21Z",
+   "bibjson": {
+    "identifier": [
+     {
+      "id": "10.3390/ceramics8020032",
+      "type": "doi"
+     },
+     {
+      "id": "2571-6131",
+      "type": "eissn"
+     }
+    ],
+    "journal": {
+     "volume": "8",
+     "number": "2",
+     "country": "CH",
+     "issns": [
+      "2571-6131"
+     ],
+     "publisher": "MDPI AG",
+     "language": [
+      "EN"
+     ],
+     "title": "Ceramics"
+    },
+    "month": "03",
+    "keywords": [
+     "high-entropy perovskites",
+     "barium cerate",
+     "carbonate-based co-precipitation",
+     "sintering"
+    ],
+    "year": "2025",
+    "start_page": "32",
+    "subject": [
+     {
+      "code": "T",
+      "scheme": "LCC",
+      "term": "Technology"
+     },
+     {
+      "code": "TP1-1185",
+      "scheme": "LCC",
+      "term": "Chemical technology"
+     }
+    ],
+    "author": [
+     {
+      "affiliation": "Department of Civil and Mechanical Engineering, University of Cassino and Southern Lazio, Via G. Di Biasio 43, 03043 Cassino, FR, Italy",
+      "name": "Luca Spiridigliozzi"
+     },
+     {
+      "affiliation": "Department of Civil and Mechanical Engineering, University of Cassino and Southern Lazio, Via G. Di Biasio 43, 03043 Cassino, FR, Italy",
+      "name": "Antonello Marocco"
+     },
+     {
+      "affiliation": "Department of Civil and Mechanical Engineering, University of Cassino and Southern Lazio, Via G. Di Biasio 43, 03043 Cassino, FR, Italy",
+      "name": "Viviana Monfreda"
+     },
+     {
+      "affiliation": "Department of Civil and Mechanical Engineering, University of Cassino and Southern Lazio, Via G. Di Biasio 43, 03043 Cassino, FR, Italy",
+      "name": "Gianfranco Dell’Agli"
+     }
+    ],
+    "link": [
+     {
+      "content_type": "text/html",
+      "type": "fulltext",
+      "url": "https://www.mdpi.com/2571-6131/8/2/32"
+     }
+    ],
+    "abstract": "This work presents the design and synthesis of novel high-entropy perovskite oxides (HEPOs) derived from BaCeO<sub>3</sub>, formulated using the cluster-plus-glue atom model. Particularly, through a carbonate-based co-precipitation technique, we synthesized three novel high-entropy perovskite oxides (HEPOs) derived from barium cerate by substituting cerium with different combinations of five different elements (Ce, Zr, Yb, Sm, La, Gd, Nd) in equal molar ratios, i.e., Ba(Ce<sub>0.2</sub>Zr<sub>0.2</sub>Yb<sub>0.2</sub>La<sub>0.2</sub>Sm<sub>0.2</sub>)O<sub>2.7</sub>, Ba(Ce<sub>0.2</sub>Sm<sub>0.2</sub>Yb<sub>0.2</sub>Nd<sub>0.2</sub>Gd<sub>0.2</sub>)O<sub>2.6</sub>, and Ba(Ce<sub>0.2</sub>Zr<sub>0.2</sub>Nd<sub>0.2</sub>La<sub>0.2</sub>Sm<sub>0.2</sub>)O<sub>2.7</sub>. Upon calcination of the as-synthesized samples at different temperatures and subsequent quenching, the formation of an entropy-stabilized single phase was analyzed and assessed. To rationalize the observed differences in phase evolution, a novel set of empirical descriptors, including configurational entropy, Goldschmidt tolerance factor, and B-site size mismatch, was proposed and discussed. With the aim of studying the sinterability of the single-phase samples, the calcination treatment was optimized by reducing its temperature and duration (i.e., 1300 °C for 6 h) so that subsequent densification higher than 95% was achieved by sintering at 1500 °C for 6 h.",
+    "title": "Synthesis and Sintering of Novel High-Entropy Barium Cerates Designed Through the Cluster-Plus-Glue Atom Model"
+   },
+   "id": "013c411e36064cde90c5a467dff7ce48",
+   "created_date": "2025-06-25T13:36:45Z"
+  }
+ ],
+ "next": "https://doaj.org/api/v4/search/articles/entropy%20oxides?page=2&pageSize=3",
+ "last": "https://doaj.org/api/v4/search/articles/entropy%20oxides?page=166&pageSize=3"
+}

@@ -1,0 +1,153 @@
+{
+ "hits": {
+  "hits": [
+   {
+    "created": "2019-01-11T00:00:00+00:00",
+    "updated": "2025-10-29T12:10:10.451444+00:00",
+    "links": {
+     "bibtex": "https://inspirehep.net/api/literature/1713141?format=bibtex",
+     "latex-eu": "https://inspirehep.net/api/literature/1713141?format=latex-eu",
+     "latex-us": "https://inspirehep.net/api/literature/1713141?format=latex-us",
+     "json": "https://inspirehep.net/api/literature/1713141?format=json",
+     "json-expanded": "https://inspirehep.net/api/literature/1713141?format=json-expanded",
+     "cv": "https://inspirehep.net/api/literature/1713141?format=cv",
+     "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1713141"
+    },
+    "id": "1713141",
+    "metadata": {
+     "publication_info": [
+      {
+       "year": 2018
+      }
+     ],
+     "authors": [
+      {
+       "full_name": "Ruggles, Tyler Henry"
+      }
+     ],
+     "citation_count": 0,
+     "abstracts": [
+      {
+       "source": "U. Wisconsin, Madison (main)",
+       "value": "This thesis presents a 5.5 standard deviation observation of the Higgs boson decaying to fermions using the data collected at the LHC at 13 TeV center-of-mass energy. The studied dataset corresponds to an integrated luminosity of 35.9 inverse femtobarns. The best fit signal strength for the H to tau tau process is measured to be mu = 1.24 ^{+0.29}/{-0.27}, consistent with standard model predictions. Unique event categories are used targeting the leading Higgs boson production processes, gluon fusion, vector boson fusion, and associated production. This provides signal regions sensitive to Higgs boson couplings to both fermions and vector bosons. These two Higgs boson couplings are measured and are consistent with standard model predictions within one standard deviation. This 5.5 standard deviation observation of the H to tau tau process and the consistency of the Higgs boson couplings with the standard model provide confirmation of the Higgs boson Yukawa couplings to fermions. This is evidence that the Higgs field provides mass for the tau lepton in addition to the vector bosons.",
+       "abstract_source_suggest": {
+        "input": "U. Wisconsin, Madison (main)"
+       }
+      },
+      {
+       "source": "submitter",
+       "value": "This thesis presents a 5.5 standard deviation observation of the Higgs boson decaying to fermions using the data collected at the LHC at 13TeV center-of-mass energy. The studied dataset corresponds to an integrated luminosity of 35.9 fb$^{−1}$. The best fit signal strength for the H → ττ process is measured to be μ = 1.24+0.29, consistent −0.27 with standard model predictions. Unique event categories are used targeting the leading Higgs boson production processes, gluon fusion, vector boson fusion, and associated production. This provides signal regions sensitive to Higgs boson couplings to both fermions and vector bosons. These two Higgs boson couplings are measured and are consistent with standard model predictions within one standard deviation. This 5.5 standard deviation observation of the H → ττ process and the consistency of the Higgs boson couplings with the standard model provide confirmation of the Higgs boson Yukawa couplings to fermions. This is evidence that the Higgs field provides mass for the τ lepton in addition to the vector bosons.",
+       "abstract_source_suggest": {
+        "input": "submitter"
+       }
+      }
+     ],
+     "control_number": 1713141,
+     "titles": [
+      {
+       "source": "U. Wisconsin, Madison (main)",
+       "title": "A study of the standard model Higgs boson decaying to a pair of tau leptons with the CMS detector at the LHC"
+      },
+      {
+       "source": "submitter",
+       "title": "A Study of the Standard Model Higgs Boson Decaying to a Pair of Tau Leptons with the CMS Detector atv the LHC"
+      }
+     ],
+     "earliest_date": "2018-05-10",
+     "document_type": [
+      "thesis"
+     ]
+    }
+   },
+   {
+    "created": "2018-07-12T00:00:00+00:00",
+    "updated": "2021-10-25T12:38:49.555600+00:00",
+    "links": {
+     "bibtex": "https://inspirehep.net/api/literature/1681882?format=bibtex",
+     "latex-eu": "https://inspirehep.net/api/literature/1681882?format=latex-eu",
+     "latex-us": "https://inspirehep.net/api/literature/1681882?format=latex-us",
+     "json": "https://inspirehep.net/api/literature/1681882?format=json",
+     "json-expanded": "https://inspirehep.net/api/literature/1681882?format=json-expanded",
+     "cv": "https://inspirehep.net/api/literature/1681882?format=cv",
+     "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1681882"
+    },
+    "id": "1681882",
+    "metadata": {
+     "citation_count": 17,
+     "abstracts": [
+      {
+       "value": "A search for the decay of the Standard Model Higgs boson into a $b\\bar{b}$ pair when produced in association with a $W$ or $Z$ boson is performed with the ATLAS detector. The analysed data, corresponding to an integrated luminosity of 79.8 fb$^{-1}$, were collected in proton-proton collisions in Run 2 of the Large Hadron Collider at a centre-of-mass energy of 13 TeV. For a Higgs boson mass of 125 GeV, an excess of events over the expected background from other Standard Model processes is found with an observed (expected) significance of 4.9 (4.3) standard deviations. A combination is performed with the results from other searches for the Higgs boson in the $b\\bar{b}$ decay mode, which yields an observed (expected) significance of 5.4 (5.5) standard deviations, thus providing direct observation of the Higgs boson decay into $b$-quarks. The measured ratio of the branching fraction for a Higgs boson decaying to $b\\bar{b}$ to the Standard Model expectation is $1.01 \\pm 0.12 \\mathrm{(stat.)} ^{+0.16}_{-0.15} \\mathrm{(syst.)}$. Additionally, a combination of Run 2 results searching for the Higgs boson produced in association with a vector boson, yields an observed (expected) significance of 5.3 (4.8) standard deviations."
+      }
+     ],
+     "control_number": 1681882,
+     "titles": [
+      {
+       "title": "Observation of $H \\to b\\bar{b}$ decays and $VH$ production with the ATLAS detector"
+      }
+     ],
+     "earliest_date": "2018-07-11",
+     "document_type": [
+      "note"
+     ]
+    }
+   },
+   {
+    "created": "2021-04-30T00:00:00+00:00",
+    "updated": "2023-03-06T14:08:03.994292+00:00",
+    "links": {
+     "bibtex": "https://inspirehep.net/api/literature/1861493?format=bibtex",
+     "latex-eu": "https://inspirehep.net/api/literature/1861493?format=latex-eu",
+     "latex-us": "https://inspirehep.net/api/literature/1861493?format=latex-us",
+     "json": "https://inspirehep.net/api/literature/1861493?format=json",
+     "json-expanded": "https://inspirehep.net/api/literature/1861493?format=json-expanded",
+     "cv": "https://inspirehep.net/api/literature/1861493?format=cv",
+     "citations": "https://inspirehep.net/api/literature/?q=refersto%3Arecid%3A1861493"
+    },
+    "id": "1861493",
+    "metadata": {
+     "publication_info": [
+      {
+       "year": 2019
+      }
+     ],
+     "authors": [
+      {
+       "full_name": "Wang, Sean-Jiun"
+      }
+     ],
+     "citation_count": 0,
+     "abstracts": [
+      {
+       "source": "Florida U.",
+       "value": "A search for the Standard Model Higgs boson (H) produced in association with a weak vector boson (VH) and decaying into a bottom-antibottom quark pair (bb) is reported for the decay channels where a Z boson decays into a pair of neutrinos, a W boson decays into an electron and a neutrino, a W boson decays into a muon and a neutrino, a Z boson decays into a pair of electrons, and a Z boson decays into a pair of muons, with a focus on Z decay to a neutrino pair in particular. The search is performed with a dataset corresponding to an integrated luminosity of 41.3 inverse femtobarns at a center-of-mass energy of 13 TeV recorded by the CMS experiment at the LHC during Run 2 in 2017. An excess of events is observed above the expected background with a significance of 3.3 standard deviations, which is compatible with the Standard Model expectation of 3.1 standard deviations for a Higgs boson of mass 125.09 GeV. When combined with the results of previous VH measurements and Higgs-to-bb searches using other Higgs production modes, the observed (expected) significance is 5.6 (5.5) standard deviations. This represents the first observation of Higgs-to-bb by the CMS experiment.",
+       "abstract_source_suggest": {
+        "input": "Florida U."
+       }
+      }
+     ],
+     "control_number": 1861493,
+     "titles": [
+      {
+       "title": "Observation of Higgs Boson Decay to Bottom Quarks when Produced in Association with a Weak Vector Boson"
+      }
+     ],
+     "earliest_date": "2019",
+     "document_type": [
+      "thesis"
+     ]
+    }
+   }
+  ],
+  "total": 1279
+ },
+ "links": {
+  "self": "https://inspirehep.net/api/literature/?q=higgs%20boson%20observation&size=3&page=1&fields=titles,authors.full_name,arxiv_eprints,dois,publication_info,citation_count,abstracts,earliest_date,document_type,control_number",
+  "next": "https://inspirehep.net/api/literature/?q=higgs%20boson%20observation&size=3&page=2&fields=titles,authors.full_name,arxiv_eprints,dois,publication_info,citation_count,abstracts,earliest_date,document_type,control_number",
+  "bibtex": "https://inspirehep.net/api/literature/?q=higgs%20boson%20observation&size=3&page=1&format=bibtex",
+  "latex-eu": "https://inspirehep.net/api/literature/?q=higgs%20boson%20observation&size=3&page=1&format=latex-eu",
+  "latex-us": "https://inspirehep.net/api/literature/?q=higgs%20boson%20observation&size=3&page=1&format=latex-us",
+  "json": "https://inspirehep.net/api/literature/?q=higgs%20boson%20observation&size=3&page=1&fields=titles,authors.full_name,arxiv_eprints,dois,publication_info,citation_count,abstracts,earliest_date,document_type,control_number&format=json",
+  "json-expanded": "https://inspirehep.net/api/literature/?q=higgs%20boson%20observation&size=3&page=1&format=json-expanded",
+  "cv": "https://inspirehep.net/api/literature/?q=higgs%20boson%20observation&size=3&page=1&format=cv"
+ }
+}

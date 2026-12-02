@@ -81,7 +81,7 @@ async def test_crossref_sends_mailto_only_when_configured(monkeypatch):
 
 @pytest.mark.parametrize(("status", "kind"), [
     (429, FailureKind.RATE_LIMITED), (503, FailureKind.UNAVAILABLE),
-    (403, FailureKind.AUTH_MISSING), (400, FailureKind.BAD_RESPONSE)])
+    (403, FailureKind.FORBIDDEN), (401, FailureKind.AUTH_MISSING), (400, FailureKind.BAD_RESPONSE)])
 @respx.mock
 async def test_http_failures_map_to_failure_kinds(status, kind):
     respx.get(f"{OPENALEX_URL}/works").respond(status, headers={"Retry-After": "7"})

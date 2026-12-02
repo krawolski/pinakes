@@ -1,0 +1,3163 @@
+[
+ {
+  "doi": "10.48550/arxiv.1611.09675",
+  "prefix": "10.48550",
+  "suffix": "arxiv.1611.09675",
+  "identifiers": [
+   {
+    "identifier": "1611.09675",
+    "identifierType": "arXiv"
+   }
+  ],
+  "alternateIdentifiers": [
+   {
+    "alternateIdentifierType": "arXiv",
+    "alternateIdentifier": "1611.09675"
+   }
+  ],
+  "creators": [
+   {
+    "name": "Arcadi, Giorgio",
+    "nameType": "Personal",
+    "givenName": "Giorgio",
+    "familyName": "Arcadi",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Gross, Christian",
+    "nameType": "Personal",
+    "givenName": "Christian",
+    "familyName": "Gross",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Lebedev, Oleg",
+    "nameType": "Personal",
+    "givenName": "Oleg",
+    "familyName": "Lebedev",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Pokorski, Stefan",
+    "nameType": "Personal",
+    "givenName": "Stefan",
+    "familyName": "Pokorski",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Toma, Takashi",
+    "nameType": "Personal",
+    "givenName": "Takashi",
+    "familyName": "Toma",
+    "affiliation": [],
+    "nameIdentifiers": []
+   }
+  ],
+  "titles": [
+   {
+    "title": "Evading Direct Dark Matter Detection in Higgs Portal Models"
+   }
+  ],
+  "publisher": "arXiv",
+  "container": {},
+  "publicationYear": 2016,
+  "subjects": [
+   {
+    "lang": "en",
+    "subject": "High Energy Physics - Phenomenology (hep-ph)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   }
+  ],
+  "contributors": [],
+  "dates": [
+   {
+    "date": "2016-11-29T15:15:28Z",
+    "dateType": "Submitted",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2017-04-28T00:07:18Z",
+    "dateType": "Updated",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2016-11",
+    "dateType": "Available",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2016",
+    "dateType": "Issued"
+   }
+  ],
+  "language": null,
+  "types": {
+   "ris": "RPRT",
+   "bibtex": "article",
+   "citeproc": "article-journal",
+   "schemaOrg": "ScholarlyArticle",
+   "resourceType": "Article",
+   "resourceTypeGeneral": "Text"
+  },
+  "relatedIdentifiers": [
+   {
+    "relationType": "IsVersionOf",
+    "relatedIdentifier": "10.1016/j.physletb.2017.03.044",
+    "relatedIdentifierType": "DOI"
+   }
+  ],
+  "relatedItems": [],
+  "sizes": [],
+  "formats": [],
+  "version": "1",
+  "rightsList": [
+   {
+    "rights": "arXiv.org perpetual, non-exclusive license",
+    "rightsUri": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+   }
+  ],
+  "descriptions": [
+   {
+    "description": "Many models of Higgs portal Dark Matter (DM) find themselves under pressure from increasingly tight direct detection constraints. In the framework of gauge field DM, we study how such bounds can be relaxed while retaining the thermal WIMP paradigm. When the hidden sector gauge symmetry is broken via the Higgs mechanism, the hidden sector generally contains unstable states which are lighter than dark matter. These states provide DM with an efficient annihilation channel. As a result, the DM relic abundance and the direct detection limits are controlled by different parameters, and the two can easily be reconciled. This simple setup realizes the idea of `secluded' dark matter naturally.",
+    "descriptionType": "Abstract"
+   },
+   {
+    "description": "9 pages",
+    "descriptionType": "Other"
+   }
+  ],
+  "geoLocations": [],
+  "fundingReferences": [],
+  "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjMvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC40ODU1MC9BUlhJVi4xNjExLjA5Njc1PC9pZGVudGlmaWVyPgogIDxhbHRlcm5hdGVJZGVudGlmaWVycz4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJhclhpdiI+MTYxMS4wOTY3NTwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICA8L2FsdGVybmF0ZUlkZW50aWZpZXJzPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5BcmNhZGksIEdpb3JnaW88L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkdpb3JnaW88L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+QXJjYWRpPC9mYW1pbHlOYW1lPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkdyb3NzLCBDaHJpc3RpYW48L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkNocmlzdGlhbjwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5Hcm9zczwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5MZWJlZGV2LCBPbGVnPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5PbGVnPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkxlYmVkZXY8L2ZhbWlseU5hbWU+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+UG9rb3Jza2ksIFN0ZWZhbjwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+U3RlZmFuPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPlBva29yc2tpPC9mYW1pbHlOYW1lPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPlRvbWEsIFRha2FzaGk8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPlRha2FzaGk8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+VG9tYTwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGU+RXZhZGluZyBEaXJlY3QgRGFyayBNYXR0ZXIgRGV0ZWN0aW9uIGluIEhpZ2dzIFBvcnRhbCBNb2RlbHM8L3RpdGxlPgogIDwvdGl0bGVzPgogIDxwdWJsaXNoZXI+YXJYaXY8L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMTY8L3B1YmxpY2F0aW9uWWVhcj4KICA8c3ViamVjdHM+CiAgICA8c3ViamVjdCB4bWw6bGFuZz0iZW4iIHN1YmplY3RTY2hlbWU9ImFyWGl2Ij5IaWdoIEVuZXJneSBQaHlzaWNzIC0gUGhlbm9tZW5vbG9neSAoaGVwLXBoKTwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9IkZpZWxkcyBvZiBTY2llbmNlIGFuZCBUZWNobm9sb2d5IChGT1MpIj5GT1M6IFBoeXNpY2FsIHNjaWVuY2VzPC9zdWJqZWN0PgogIDwvc3ViamVjdHM+CiAgPGRhdGVzPgogICAgPGRhdGUgZGF0ZVR5cGU9IlN1Ym1pdHRlZCIgZGF0ZUluZm9ybWF0aW9uPSJ2MSI+MjAxNi0xMS0yOVQxNToxNToyOFo8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iVXBkYXRlZCIgZGF0ZUluZm9ybWF0aW9uPSJ2MSI+MjAxNy0wNC0yOFQwMDowNzoxOFo8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iQXZhaWxhYmxlIiBkYXRlSW5mb3JtYXRpb249InYxIj4yMDE2LTExPC9kYXRlPgogIDwvZGF0ZXM+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJUZXh0Ij5BcnRpY2xlPC9yZXNvdXJjZVR5cGU+CiAgPHJlbGF0ZWRJZGVudGlmaWVycz4KICAgIDxyZWxhdGVkSWRlbnRpZmllciByZWxhdGVkSWRlbnRpZmllclR5cGU9IkRPSSIgcmVsYXRpb25UeXBlPSJJc1ZlcnNpb25PZiI+MTAuMTAxNi9qLnBoeXNsZXRiLjIwMTcuMDMuMDQ0PC9yZWxhdGVkSWRlbnRpZmllcj4KICA8L3JlbGF0ZWRJZGVudGlmaWVycz4KICA8dmVyc2lvbj4xPC92ZXJzaW9uPgogIDxyaWdodHNMaXN0PgogICAgPHJpZ2h0cyByaWdodHNVUkk9Imh0dHA6Ly9hcnhpdi5vcmcvbGljZW5zZXMvbm9uZXhjbHVzaXZlLWRpc3RyaWIvMS4wLyI+YXJYaXYub3JnIHBlcnBldHVhbCwgbm9uLWV4Y2x1c2l2ZSBsaWNlbnNlPC9yaWdodHM+CiAgPC9yaWdodHNMaXN0PgogIDxkZXNjcmlwdGlvbnM+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+TWFueSBtb2RlbHMgb2YgSGlnZ3MgcG9ydGFsIERhcmsgTWF0dGVyIChETSkgZmluZCB0aGVtc2VsdmVzIHVuZGVyIHByZXNzdXJlIGZyb20gaW5jcmVhc2luZ2x5IHRpZ2h0IGRpcmVjdCBkZXRlY3Rpb24gY29uc3RyYWludHMuIEluIHRoZSBmcmFtZXdvcmsgb2YgZ2F1Z2UgZmllbGQgRE0sIHdlIHN0dWR5IGhvdyBzdWNoIGJvdW5kcyBjYW4gYmUgcmVsYXhlZCB3aGlsZSByZXRhaW5pbmcgdGhlIHRoZXJtYWwgV0lNUCBwYXJhZGlnbS4gV2hlbiB0aGUgaGlkZGVuIHNlY3RvciBnYXVnZSBzeW1tZXRyeSBpcyBicm9rZW4gdmlhIHRoZSBIaWdncyBtZWNoYW5pc20sIHRoZSBoaWRkZW4gc2VjdG9yIGdlbmVyYWxseSBjb250YWlucyB1bnN0YWJsZSBzdGF0ZXMgd2hpY2ggYXJlIGxpZ2h0ZXIgdGhhbiBkYXJrIG1hdHRlci4gVGhlc2Ugc3RhdGVzIHByb3ZpZGUgRE0gd2l0aCBhbiBlZmZpY2llbnQgYW5uaWhpbGF0aW9uIGNoYW5uZWwuIEFzIGEgcmVzdWx0LCB0aGUgRE0gcmVsaWMgYWJ1bmRhbmNlIGFuZCB0aGUgZGlyZWN0IGRldGVjdGlvbiBsaW1pdHMgYXJlIGNvbnRyb2xsZWQgYnkgZGlmZmVyZW50IHBhcmFtZXRlcnMsIGFuZCB0aGUgdHdvIGNhbiBlYXNpbHkgYmUgcmVjb25jaWxlZC4gVGhpcyBzaW1wbGUgc2V0dXAgcmVhbGl6ZXMgdGhlIGlkZWEgb2YgYHNlY2x1ZGVkJyBkYXJrIG1hdHRlciBuYXR1cmFsbHkuPC9kZXNjcmlwdGlvbj4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9Ik90aGVyIj45IHBhZ2VzPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KPC9yZXNvdXJjZT4=",
+  "url": "https://arxiv.org/abs/1611.09675",
+  "contentUrl": null,
+  "metadataVersion": 0,
+  "schemaVersion": "http://datacite.org/schema/kernel-4",
+  "source": "mds",
+  "isActive": true,
+  "state": "findable",
+  "reason": null,
+  "viewCount": 0,
+  "viewsOverTime": [],
+  "downloadCount": 0,
+  "downloadsOverTime": [],
+  "referenceCount": 0,
+  "citationCount": 0,
+  "citationsOverTime": [],
+  "partCount": 0,
+  "partOfCount": 0,
+  "versionCount": 0,
+  "versionOfCount": 0,
+  "created": "2022-03-06T01:01:18.000Z",
+  "registered": "2022-03-06T01:01:19.000Z",
+  "published": "2016",
+  "updated": "2022-03-06T01:01:19.000Z"
+ },
+ {
+  "doi": "10.48550/arxiv.1308.2679",
+  "prefix": "10.48550",
+  "suffix": "arxiv.1308.2679",
+  "identifiers": [
+   {
+    "identifier": "1308.2679",
+    "identifierType": "arXiv"
+   }
+  ],
+  "alternateIdentifiers": [
+   {
+    "alternateIdentifierType": "arXiv",
+    "alternateIdentifier": "1308.2679"
+   }
+  ],
+  "creators": [
+   {
+    "name": "DiFranzo, Anthony",
+    "nameType": "Personal",
+    "givenName": "Anthony",
+    "familyName": "DiFranzo",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Nagao, Keiko I.",
+    "nameType": "Personal",
+    "givenName": "Keiko I.",
+    "familyName": "Nagao",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Rajaraman, Arvind",
+    "nameType": "Personal",
+    "givenName": "Arvind",
+    "familyName": "Rajaraman",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Tait, Tim M. P.",
+    "nameType": "Personal",
+    "givenName": "Tim M. P.",
+    "familyName": "Tait",
+    "affiliation": [],
+    "nameIdentifiers": []
+   }
+  ],
+  "titles": [
+   {
+    "title": "Simplified Models for Dark Matter Interacting with Quarks"
+   }
+  ],
+  "publisher": "arXiv",
+  "container": {},
+  "publicationYear": 2013,
+  "subjects": [
+   {
+    "lang": "en",
+    "subject": "High Energy Physics - Phenomenology (hep-ph)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   }
+  ],
+  "contributors": [],
+  "dates": [
+   {
+    "date": "2013-08-12T20:00:11Z",
+    "dateType": "Submitted",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2013-08-14T00:00:15Z",
+    "dateType": "Updated",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2013-12-30T22:23:09Z",
+    "dateType": "Submitted",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2015-06-16T16:18:10Z",
+    "dateType": "Updated",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2013-08",
+    "dateType": "Available",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2013",
+    "dateType": "Issued"
+   }
+  ],
+  "language": null,
+  "types": {
+   "ris": "RPRT",
+   "bibtex": "article",
+   "citeproc": "article-journal",
+   "schemaOrg": "ScholarlyArticle",
+   "resourceType": "Article",
+   "resourceTypeGeneral": "Text"
+  },
+  "relatedIdentifiers": [
+   {
+    "relationType": "IsVersionOf",
+    "relatedIdentifier": "10.1007/jhep11(2013)014",
+    "relatedIdentifierType": "DOI"
+   }
+  ],
+  "relatedItems": [],
+  "sizes": [],
+  "formats": [],
+  "version": "2",
+  "rightsList": [
+   {
+    "rights": "arXiv.org perpetual, non-exclusive license",
+    "rightsUri": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+   }
+  ],
+  "descriptions": [
+   {
+    "description": "We investigate simplified models in which dark matter particles, taken to be either Dirac or Majorana fermions, couple to quarks via colored mediators. We determine bounds from colliders and direct detection experiments, and show how the interplay of the two leads to a complementary view of this class of dark matter models. Forecasts for future searches in light of the current constraints are presented.",
+    "descriptionType": "Abstract"
+   },
+   {
+    "description": "12 pages, 13 figures (39 images) Fixed erroneous calculation and updated plots",
+    "descriptionType": "Other"
+   }
+  ],
+  "geoLocations": [],
+  "fundingReferences": [],
+  "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjMvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC40ODU1MC9BUlhJVi4xMzA4LjI2Nzk8L2lkZW50aWZpZXI+CiAgPGFsdGVybmF0ZUlkZW50aWZpZXJzPgogICAgPGFsdGVybmF0ZUlkZW50aWZpZXIgYWx0ZXJuYXRlSWRlbnRpZmllclR5cGU9ImFyWGl2Ij4xMzA4LjI2Nzk8L2FsdGVybmF0ZUlkZW50aWZpZXI+CiAgPC9hbHRlcm5hdGVJZGVudGlmaWVycz4KICA8Y3JlYXRvcnM+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+RGlGcmFuem8sIEFudGhvbnk8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkFudGhvbnk8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+RGlGcmFuem88L2ZhbWlseU5hbWU+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+TmFnYW8sIEtlaWtvIEkuPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5LZWlrbyBJLjwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5OYWdhbzwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5SYWphcmFtYW4sIEFydmluZDwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+QXJ2aW5kPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPlJhamFyYW1hbjwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5UYWl0LCBUaW0gTS4gUC48L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPlRpbSBNLiBQLjwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5UYWl0PC9mYW1pbHlOYW1lPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZT5TaW1wbGlmaWVkIE1vZGVscyBmb3IgRGFyayBNYXR0ZXIgSW50ZXJhY3Rpbmcgd2l0aCBRdWFya3M8L3RpdGxlPgogIDwvdGl0bGVzPgogIDxwdWJsaXNoZXI+YXJYaXY8L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMTM8L3B1YmxpY2F0aW9uWWVhcj4KICA8c3ViamVjdHM+CiAgICA8c3ViamVjdCB4bWw6bGFuZz0iZW4iIHN1YmplY3RTY2hlbWU9ImFyWGl2Ij5IaWdoIEVuZXJneSBQaHlzaWNzIC0gUGhlbm9tZW5vbG9neSAoaGVwLXBoKTwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9IkZpZWxkcyBvZiBTY2llbmNlIGFuZCBUZWNobm9sb2d5IChGT1MpIj5GT1M6IFBoeXNpY2FsIHNjaWVuY2VzPC9zdWJqZWN0PgogIDwvc3ViamVjdHM+CiAgPGRhdGVzPgogICAgPGRhdGUgZGF0ZVR5cGU9IlN1Ym1pdHRlZCIgZGF0ZUluZm9ybWF0aW9uPSJ2MSI+MjAxMy0wOC0xMlQyMDowMDoxMVo8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iVXBkYXRlZCIgZGF0ZUluZm9ybWF0aW9uPSJ2MSI+MjAxMy0wOC0xNFQwMDowMDoxNVo8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iU3VibWl0dGVkIiBkYXRlSW5mb3JtYXRpb249InYyIj4yMDEzLTEyLTMwVDIyOjIzOjA5WjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJVcGRhdGVkIiBkYXRlSW5mb3JtYXRpb249InYyIj4yMDE1LTA2LTE2VDE2OjE4OjEwWjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJBdmFpbGFibGUiIGRhdGVJbmZvcm1hdGlvbj0idjEiPjIwMTMtMDg8L2RhdGU+CiAgPC9kYXRlcz4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IlRleHQiPkFydGljbGU8L3Jlc291cmNlVHlwZT4KICA8cmVsYXRlZElkZW50aWZpZXJzPgogICAgPHJlbGF0ZWRJZGVudGlmaWVyIHJlbGF0ZWRJZGVudGlmaWVyVHlwZT0iRE9JIiByZWxhdGlvblR5cGU9IklzVmVyc2lvbk9mIj4xMC4xMDA3L0pIRVAxMSgyMDEzKTAxNDwvcmVsYXRlZElkZW50aWZpZXI+CiAgPC9yZWxhdGVkSWRlbnRpZmllcnM+CiAgPHZlcnNpb24+MjwvdmVyc2lvbj4KICA8cmlnaHRzTGlzdD4KICAgIDxyaWdodHMgcmlnaHRzVVJJPSJodHRwOi8vYXJ4aXYub3JnL2xpY2Vuc2VzL25vbmV4Y2x1c2l2ZS1kaXN0cmliLzEuMC8iPmFyWGl2Lm9yZyBwZXJwZXR1YWwsIG5vbi1leGNsdXNpdmUgbGljZW5zZTwvcmlnaHRzPgogIDwvcmlnaHRzTGlzdD4KICA8ZGVzY3JpcHRpb25zPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiPldlIGludmVzdGlnYXRlIHNpbXBsaWZpZWQgbW9kZWxzIGluIHdoaWNoIGRhcmsgbWF0dGVyIHBhcnRpY2xlcywgdGFrZW4gdG8gYmUgZWl0aGVyIERpcmFjIG9yIE1ham9yYW5hIGZlcm1pb25zLCBjb3VwbGUgdG8gcXVhcmtzIHZpYSBjb2xvcmVkIG1lZGlhdG9ycy4gV2UgZGV0ZXJtaW5lIGJvdW5kcyBmcm9tIGNvbGxpZGVycyBhbmQgZGlyZWN0IGRldGVjdGlvbiBleHBlcmltZW50cywgYW5kIHNob3cgaG93IHRoZSBpbnRlcnBsYXkgb2YgdGhlIHR3byBsZWFkcyB0byBhIGNvbXBsZW1lbnRhcnkgdmlldyBvZiB0aGlzIGNsYXNzIG9mIGRhcmsgbWF0dGVyIG1vZGVscy4gRm9yZWNhc3RzIGZvciBmdXR1cmUgc2VhcmNoZXMgaW4gbGlnaHQgb2YgdGhlIGN1cnJlbnQgY29uc3RyYWludHMgYXJlIHByZXNlbnRlZC48L2Rlc2NyaXB0aW9uPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iT3RoZXIiPjEyIHBhZ2VzLCAxMyBmaWd1cmVzICgzOSBpbWFnZXMpIEZpeGVkIGVycm9uZW91cyBjYWxjdWxhdGlvbiBhbmQgdXBkYXRlZCBwbG90czwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CjwvcmVzb3VyY2U+",
+  "url": "https://arxiv.org/abs/1308.2679",
+  "contentUrl": null,
+  "metadataVersion": 0,
+  "schemaVersion": "http://datacite.org/schema/kernel-4",
+  "source": "mds",
+  "isActive": true,
+  "state": "findable",
+  "reason": null,
+  "viewCount": 0,
+  "viewsOverTime": [],
+  "downloadCount": 0,
+  "downloadsOverTime": [],
+  "referenceCount": 0,
+  "citationCount": 0,
+  "citationsOverTime": [],
+  "partCount": 0,
+  "partOfCount": 0,
+  "versionCount": 0,
+  "versionOfCount": 0,
+  "created": "2022-03-10T19:26:21.000Z",
+  "registered": "2022-03-10T19:26:22.000Z",
+  "published": "2013",
+  "updated": "2022-03-10T19:26:22.000Z"
+ },
+ {
+  "doi": "10.48550/arxiv.1610.08683",
+  "prefix": "10.48550",
+  "suffix": "arxiv.1610.08683",
+  "identifiers": [
+   {
+    "identifier": "1610.08683",
+    "identifierType": "arXiv"
+   }
+  ],
+  "alternateIdentifiers": [
+   {
+    "alternateIdentifierType": "arXiv",
+    "alternateIdentifier": "1610.08683"
+   }
+  ],
+  "creators": [
+   {
+    "name": "Yaguna, Carlos E.",
+    "nameType": "Personal",
+    "givenName": "Carlos E.",
+    "familyName": "Yaguna",
+    "affiliation": [],
+    "nameIdentifiers": []
+   }
+  ],
+  "titles": [
+   {
+    "title": "Isospin-violating dark matter in the light of recent data"
+   }
+  ],
+  "publisher": "arXiv",
+  "container": {},
+  "publicationYear": 2016,
+  "subjects": [
+   {
+    "lang": "en",
+    "subject": "High Energy Physics - Phenomenology (hep-ph)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   }
+  ],
+  "contributors": [],
+  "dates": [
+   {
+    "date": "2016-10-27T09:52:28Z",
+    "dateType": "Submitted",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2017-03-22T13:35:16Z",
+    "dateType": "Updated",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2016-10",
+    "dateType": "Available",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2016",
+    "dateType": "Issued"
+   }
+  ],
+  "language": null,
+  "types": {
+   "ris": "RPRT",
+   "bibtex": "article",
+   "citeproc": "article-journal",
+   "schemaOrg": "ScholarlyArticle",
+   "resourceType": "Article",
+   "resourceTypeGeneral": "Text"
+  },
+  "relatedIdentifiers": [
+   {
+    "relationType": "IsVersionOf",
+    "relatedIdentifier": "10.1103/physrevd.95.055015",
+    "relatedIdentifierType": "DOI"
+   }
+  ],
+  "relatedItems": [],
+  "sizes": [],
+  "formats": [],
+  "version": "1",
+  "rightsList": [
+   {
+    "rights": "arXiv.org perpetual, non-exclusive license",
+    "rightsUri": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+   }
+  ],
+  "descriptions": [
+   {
+    "description": "In scenarios where the dark matter interacts differently with protons and neutrons (isospin-violating dark matter), the interpretation of the experimental limits on the dark matter spin-independent cross section may be significantly modified. On the one hand, the direct detection constraints are shifted depending on the target nucleus, possibly changing the hierarchy among different experiments. On the other hand, the relative strength between the bounds from neutrino detectors and those from direct detection experiments is altered, allowing the former to be more competitive. In this paper, the status of isospin-violating dark matter is assessed in the light of recent data, and the prospects for its detection in the near future are analyzed. We find, for example, that there are regions in the parameter space where IceCube currently provides the most stringent limits on the spin-independent cross section, or others where the expected sensitivity of DEAP-3600 is well above the LUX exclusion limit. Our results highlight the complementarity among different targets in direct detection experiments, and between direct detection and neutrino searches in the quest for a dark matter signal.",
+    "descriptionType": "Abstract"
+   },
+   {
+    "description": "20 pages, 9 figures",
+    "descriptionType": "Other"
+   }
+  ],
+  "geoLocations": [],
+  "fundingReferences": [],
+  "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjMvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC40ODU1MC9BUlhJVi4xNjEwLjA4NjgzPC9pZGVudGlmaWVyPgogIDxhbHRlcm5hdGVJZGVudGlmaWVycz4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJhclhpdiI+MTYxMC4wODY4MzwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICA8L2FsdGVybmF0ZUlkZW50aWZpZXJzPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5ZYWd1bmEsIENhcmxvcyBFLjwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+Q2FybG9zIEUuPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPllhZ3VuYTwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGU+SXNvc3Bpbi12aW9sYXRpbmcgZGFyayBtYXR0ZXIgaW4gdGhlIGxpZ2h0IG9mIHJlY2VudCBkYXRhPC90aXRsZT4KICA8L3RpdGxlcz4KICA8cHVibGlzaGVyPmFyWGl2PC9wdWJsaXNoZXI+CiAgPHB1YmxpY2F0aW9uWWVhcj4yMDE2PC9wdWJsaWNhdGlvblllYXI+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3QgeG1sOmxhbmc9ImVuIiBzdWJqZWN0U2NoZW1lPSJhclhpdiI+SGlnaCBFbmVyZ3kgUGh5c2ljcyAtIFBoZW5vbWVub2xvZ3kgKGhlcC1waCk8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJGaWVsZHMgb2YgU2NpZW5jZSBhbmQgVGVjaG5vbG9neSAoRk9TKSI+Rk9TOiBQaHlzaWNhbCBzY2llbmNlczwvc3ViamVjdD4KICA8L3N1YmplY3RzPgogIDxkYXRlcz4KICAgIDxkYXRlIGRhdGVUeXBlPSJTdWJtaXR0ZWQiIGRhdGVJbmZvcm1hdGlvbj0idjEiPjIwMTYtMTAtMjdUMDk6NTI6MjhaPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlVwZGF0ZWQiIGRhdGVJbmZvcm1hdGlvbj0idjEiPjIwMTctMDMtMjJUMTM6MzU6MTZaPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IkF2YWlsYWJsZSIgZGF0ZUluZm9ybWF0aW9uPSJ2MSI+MjAxNi0xMDwvZGF0ZT4KICA8L2RhdGVzPgogIDxyZXNvdXJjZVR5cGUgcmVzb3VyY2VUeXBlR2VuZXJhbD0iVGV4dCI+QXJ0aWNsZTwvcmVzb3VyY2VUeXBlPgogIDxyZWxhdGVkSWRlbnRpZmllcnM+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJET0kiIHJlbGF0aW9uVHlwZT0iSXNWZXJzaW9uT2YiPjEwLjExMDMvUGh5c1JldkQuOTUuMDU1MDE1PC9yZWxhdGVkSWRlbnRpZmllcj4KICA8L3JlbGF0ZWRJZGVudGlmaWVycz4KICA8dmVyc2lvbj4xPC92ZXJzaW9uPgogIDxyaWdodHNMaXN0PgogICAgPHJpZ2h0cyByaWdodHNVUkk9Imh0dHA6Ly9hcnhpdi5vcmcvbGljZW5zZXMvbm9uZXhjbHVzaXZlLWRpc3RyaWIvMS4wLyI+YXJYaXYub3JnIHBlcnBldHVhbCwgbm9uLWV4Y2x1c2l2ZSBsaWNlbnNlPC9yaWdodHM+CiAgPC9yaWdodHNMaXN0PgogIDxkZXNjcmlwdGlvbnM+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+SW4gc2NlbmFyaW9zIHdoZXJlIHRoZSBkYXJrIG1hdHRlciBpbnRlcmFjdHMgZGlmZmVyZW50bHkgd2l0aCBwcm90b25zIGFuZCBuZXV0cm9ucyAoaXNvc3Bpbi12aW9sYXRpbmcgZGFyayBtYXR0ZXIpLCB0aGUgaW50ZXJwcmV0YXRpb24gb2YgdGhlIGV4cGVyaW1lbnRhbCBsaW1pdHMgb24gdGhlIGRhcmsgbWF0dGVyIHNwaW4taW5kZXBlbmRlbnQgY3Jvc3Mgc2VjdGlvbiBtYXkgYmUgc2lnbmlmaWNhbnRseSBtb2RpZmllZC4gT24gdGhlIG9uZSBoYW5kLCB0aGUgZGlyZWN0IGRldGVjdGlvbiBjb25zdHJhaW50cyBhcmUgc2hpZnRlZCBkZXBlbmRpbmcgb24gdGhlIHRhcmdldCBudWNsZXVzLCBwb3NzaWJseSBjaGFuZ2luZyB0aGUgaGllcmFyY2h5IGFtb25nIGRpZmZlcmVudCBleHBlcmltZW50cy4gT24gdGhlIG90aGVyIGhhbmQsIHRoZSByZWxhdGl2ZSBzdHJlbmd0aCBiZXR3ZWVuIHRoZSBib3VuZHMgZnJvbSBuZXV0cmlubyBkZXRlY3RvcnMgYW5kIHRob3NlIGZyb20gZGlyZWN0IGRldGVjdGlvbiBleHBlcmltZW50cyBpcyBhbHRlcmVkLCBhbGxvd2luZyB0aGUgZm9ybWVyIHRvIGJlIG1vcmUgY29tcGV0aXRpdmUuIEluIHRoaXMgcGFwZXIsIHRoZSBzdGF0dXMgb2YgaXNvc3Bpbi12aW9sYXRpbmcgZGFyayBtYXR0ZXIgaXMgYXNzZXNzZWQgaW4gdGhlIGxpZ2h0IG9mIHJlY2VudCBkYXRhLCBhbmQgdGhlIHByb3NwZWN0cyBmb3IgaXRzIGRldGVjdGlvbiBpbiB0aGUgbmVhciBmdXR1cmUgYXJlIGFuYWx5emVkLiBXZSBmaW5kLCBmb3IgZXhhbXBsZSwgdGhhdCB0aGVyZSBhcmUgcmVnaW9ucyBpbiB0aGUgcGFyYW1ldGVyIHNwYWNlIHdoZXJlIEljZUN1YmUgY3VycmVudGx5IHByb3ZpZGVzIHRoZSBtb3N0IHN0cmluZ2VudCBsaW1pdHMgb24gdGhlIHNwaW4taW5kZXBlbmRlbnQgY3Jvc3Mgc2VjdGlvbiwgb3Igb3RoZXJzIHdoZXJlIHRoZSBleHBlY3RlZCBzZW5zaXRpdml0eSBvZiBERUFQLTM2MDAgaXMgd2VsbCBhYm92ZSB0aGUgTFVYIGV4Y2x1c2lvbiBsaW1pdC4gT3VyIHJlc3VsdHMgaGlnaGxpZ2h0IHRoZSBjb21wbGVtZW50YXJpdHkgYW1vbmcgZGlmZmVyZW50IHRhcmdldHMgaW4gZGlyZWN0IGRldGVjdGlvbiBleHBlcmltZW50cywgYW5kIGJldHdlZW4gZGlyZWN0IGRldGVjdGlvbiBhbmQgbmV1dHJpbm8gc2VhcmNoZXMgaW4gdGhlIHF1ZXN0IGZvciBhIGRhcmsgbWF0dGVyIHNpZ25hbC48L2Rlc2NyaXB0aW9uPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iT3RoZXIiPjIwIHBhZ2VzLCA5IGZpZ3VyZXM8L2Rlc2NyaXB0aW9uPgogIDwvZGVzY3JpcHRpb25zPgo8L3Jlc291cmNlPg==",
+  "url": "https://arxiv.org/abs/1610.08683",
+  "contentUrl": null,
+  "metadataVersion": 0,
+  "schemaVersion": "http://datacite.org/schema/kernel-4",
+  "source": "mds",
+  "isActive": true,
+  "state": "findable",
+  "reason": null,
+  "viewCount": 0,
+  "viewsOverTime": [],
+  "downloadCount": 0,
+  "downloadsOverTime": [],
+  "referenceCount": 0,
+  "citationCount": 0,
+  "citationsOverTime": [],
+  "partCount": 0,
+  "partOfCount": 0,
+  "versionCount": 0,
+  "versionOfCount": 0,
+  "created": "2022-03-05T22:50:02.000Z",
+  "registered": "2022-03-05T22:50:03.000Z",
+  "published": "2016",
+  "updated": "2022-03-05T22:50:03.000Z"
+ },
+ {
+  "doi": "10.48550/arxiv.1008.1591",
+  "prefix": "10.48550",
+  "suffix": "arxiv.1008.1591",
+  "identifiers": [
+   {
+    "identifier": "1008.1591",
+    "identifierType": "arXiv"
+   }
+  ],
+  "alternateIdentifiers": [
+   {
+    "alternateIdentifierType": "arXiv",
+    "alternateIdentifier": "1008.1591"
+   }
+  ],
+  "creators": [
+   {
+    "name": "Fan, JiJi",
+    "nameType": "Personal",
+    "givenName": "JiJi",
+    "familyName": "Fan",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Reece, Matthew",
+    "nameType": "Personal",
+    "givenName": "Matthew",
+    "familyName": "Reece",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Wang, Lian-Tao",
+    "nameType": "Personal",
+    "givenName": "Lian-Tao",
+    "familyName": "Wang",
+    "affiliation": [],
+    "nameIdentifiers": []
+   }
+  ],
+  "titles": [
+   {
+    "title": "Non-relativistic effective theory of dark matter direct detection"
+   }
+  ],
+  "publisher": "arXiv",
+  "container": {},
+  "publicationYear": 2010,
+  "subjects": [
+   {
+    "lang": "en",
+    "subject": "High Energy Physics - Phenomenology (hep-ph)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   }
+  ],
+  "contributors": [],
+  "dates": [
+   {
+    "date": "2010-08-09T20:20:05Z",
+    "dateType": "Submitted",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2010-12-06T15:19:51Z",
+    "dateType": "Updated",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2010-12-10T02:53:36Z",
+    "dateType": "Submitted",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2010-12-13T01:00:33Z",
+    "dateType": "Updated",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2010-08",
+    "dateType": "Available",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2010",
+    "dateType": "Issued"
+   }
+  ],
+  "language": null,
+  "types": {
+   "ris": "RPRT",
+   "bibtex": "article",
+   "citeproc": "article-journal",
+   "schemaOrg": "ScholarlyArticle",
+   "resourceType": "Article",
+   "resourceTypeGeneral": "Text"
+  },
+  "relatedIdentifiers": [
+   {
+    "relationType": "IsVersionOf",
+    "relatedIdentifier": "10.1088/1475-7516/2010/11/042",
+    "relatedIdentifierType": "DOI"
+   }
+  ],
+  "relatedItems": [],
+  "sizes": [],
+  "formats": [],
+  "version": "2",
+  "rightsList": [
+   {
+    "rights": "arXiv.org perpetual, non-exclusive license",
+    "rightsUri": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+   }
+  ],
+  "descriptions": [
+   {
+    "description": "Dark matter direct detection searches for signals coming from dark matter scattering against nuclei at a very low recoil energy scale ~ 10 keV. In this paper, a simple non-relativistic effective theory is constructed to describe interactions between dark matter and nuclei without referring to any underlying high energy models. It contains the minimal set of operators that will be tested by direct detection. The effective theory approach highlights the set of distinguishable recoil spectra that could arise from different theoretical models. If dark matter is discovered in the near future in direct detection experiments, a measurement of the shape of the recoil spectrum will provide valuable information on the underlying dynamics. We bound the coefficients of the operators in our non-relativistic effective theory by the null results of current dark matter direct detection experiments. We also discuss the mapping between the non-relativistic effective theory and field theory models or operators, including aspects of the matching of quark and gluon operators to nuclear form factors.",
+    "descriptionType": "Abstract"
+   },
+   {
+    "description": "35 pages, 3 figures, Appendix C.3 revised, acknowledgments and references added",
+    "descriptionType": "Other"
+   }
+  ],
+  "geoLocations": [],
+  "fundingReferences": [],
+  "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjMvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC40ODU1MC9BUlhJVi4xMDA4LjE1OTE8L2lkZW50aWZpZXI+CiAgPGFsdGVybmF0ZUlkZW50aWZpZXJzPgogICAgPGFsdGVybmF0ZUlkZW50aWZpZXIgYWx0ZXJuYXRlSWRlbnRpZmllclR5cGU9ImFyWGl2Ij4xMDA4LjE1OTE8L2FsdGVybmF0ZUlkZW50aWZpZXI+CiAgPC9hbHRlcm5hdGVJZGVudGlmaWVycz4KICA8Y3JlYXRvcnM+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+RmFuLCBKaUppPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5KaUppPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkZhbjwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5SZWVjZSwgTWF0dGhldzwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+TWF0dGhldzwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5SZWVjZTwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5XYW5nLCBMaWFuLVRhbzwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+TGlhbi1UYW88L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+V2FuZzwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGU+Tm9uLXJlbGF0aXZpc3RpYyBlZmZlY3RpdmUgdGhlb3J5IG9mIGRhcmsgbWF0dGVyIGRpcmVjdCBkZXRlY3Rpb248L3RpdGxlPgogIDwvdGl0bGVzPgogIDxwdWJsaXNoZXI+YXJYaXY8L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMTA8L3B1YmxpY2F0aW9uWWVhcj4KICA8c3ViamVjdHM+CiAgICA8c3ViamVjdCB4bWw6bGFuZz0iZW4iIHN1YmplY3RTY2hlbWU9ImFyWGl2Ij5IaWdoIEVuZXJneSBQaHlzaWNzIC0gUGhlbm9tZW5vbG9neSAoaGVwLXBoKTwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9IkZpZWxkcyBvZiBTY2llbmNlIGFuZCBUZWNobm9sb2d5IChGT1MpIj5GT1M6IFBoeXNpY2FsIHNjaWVuY2VzPC9zdWJqZWN0PgogIDwvc3ViamVjdHM+CiAgPGRhdGVzPgogICAgPGRhdGUgZGF0ZVR5cGU9IlN1Ym1pdHRlZCIgZGF0ZUluZm9ybWF0aW9uPSJ2MSI+MjAxMC0wOC0wOVQyMDoyMDowNVo8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iVXBkYXRlZCIgZGF0ZUluZm9ybWF0aW9uPSJ2MSI+MjAxMC0xMi0wNlQxNToxOTo1MVo8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iU3VibWl0dGVkIiBkYXRlSW5mb3JtYXRpb249InYyIj4yMDEwLTEyLTEwVDAyOjUzOjM2WjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJVcGRhdGVkIiBkYXRlSW5mb3JtYXRpb249InYyIj4yMDEwLTEyLTEzVDAxOjAwOjMzWjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJBdmFpbGFibGUiIGRhdGVJbmZvcm1hdGlvbj0idjEiPjIwMTAtMDg8L2RhdGU+CiAgPC9kYXRlcz4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IlRleHQiPkFydGljbGU8L3Jlc291cmNlVHlwZT4KICA8cmVsYXRlZElkZW50aWZpZXJzPgogICAgPHJlbGF0ZWRJZGVudGlmaWVyIHJlbGF0ZWRJZGVudGlmaWVyVHlwZT0iRE9JIiByZWxhdGlvblR5cGU9IklzVmVyc2lvbk9mIj4xMC4xMDg4LzE0NzUtNzUxNi8yMDEwLzExLzA0MjwvcmVsYXRlZElkZW50aWZpZXI+CiAgPC9yZWxhdGVkSWRlbnRpZmllcnM+CiAgPHZlcnNpb24+MjwvdmVyc2lvbj4KICA8cmlnaHRzTGlzdD4KICAgIDxyaWdodHMgcmlnaHRzVVJJPSJodHRwOi8vYXJ4aXYub3JnL2xpY2Vuc2VzL25vbmV4Y2x1c2l2ZS1kaXN0cmliLzEuMC8iPmFyWGl2Lm9yZyBwZXJwZXR1YWwsIG5vbi1leGNsdXNpdmUgbGljZW5zZTwvcmlnaHRzPgogIDwvcmlnaHRzTGlzdD4KICA8ZGVzY3JpcHRpb25zPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiPkRhcmsgbWF0dGVyIGRpcmVjdCBkZXRlY3Rpb24gc2VhcmNoZXMgZm9yIHNpZ25hbHMgY29taW5nIGZyb20gZGFyayBtYXR0ZXIgc2NhdHRlcmluZyBhZ2FpbnN0IG51Y2xlaSBhdCBhIHZlcnkgbG93IHJlY29pbCBlbmVyZ3kgc2NhbGUgfiAxMCBrZVYuIEluIHRoaXMgcGFwZXIsIGEgc2ltcGxlIG5vbi1yZWxhdGl2aXN0aWMgZWZmZWN0aXZlIHRoZW9yeSBpcyBjb25zdHJ1Y3RlZCB0byBkZXNjcmliZSBpbnRlcmFjdGlvbnMgYmV0d2VlbiBkYXJrIG1hdHRlciBhbmQgbnVjbGVpIHdpdGhvdXQgcmVmZXJyaW5nIHRvIGFueSB1bmRlcmx5aW5nIGhpZ2ggZW5lcmd5IG1vZGVscy4gSXQgY29udGFpbnMgdGhlIG1pbmltYWwgc2V0IG9mIG9wZXJhdG9ycyB0aGF0IHdpbGwgYmUgdGVzdGVkIGJ5IGRpcmVjdCBkZXRlY3Rpb24uIFRoZSBlZmZlY3RpdmUgdGhlb3J5IGFwcHJvYWNoIGhpZ2hsaWdodHMgdGhlIHNldCBvZiBkaXN0aW5ndWlzaGFibGUgcmVjb2lsIHNwZWN0cmEgdGhhdCBjb3VsZCBhcmlzZSBmcm9tIGRpZmZlcmVudCB0aGVvcmV0aWNhbCBtb2RlbHMuIElmIGRhcmsgbWF0dGVyIGlzIGRpc2NvdmVyZWQgaW4gdGhlIG5lYXIgZnV0dXJlIGluIGRpcmVjdCBkZXRlY3Rpb24gZXhwZXJpbWVudHMsIGEgbWVhc3VyZW1lbnQgb2YgdGhlIHNoYXBlIG9mIHRoZSByZWNvaWwgc3BlY3RydW0gd2lsbCBwcm92aWRlIHZhbHVhYmxlIGluZm9ybWF0aW9uIG9uIHRoZSB1bmRlcmx5aW5nIGR5bmFtaWNzLiBXZSBib3VuZCB0aGUgY29lZmZpY2llbnRzIG9mIHRoZSBvcGVyYXRvcnMgaW4gb3VyIG5vbi1yZWxhdGl2aXN0aWMgZWZmZWN0aXZlIHRoZW9yeSBieSB0aGUgbnVsbCByZXN1bHRzIG9mIGN1cnJlbnQgZGFyayBtYXR0ZXIgZGlyZWN0IGRldGVjdGlvbiBleHBlcmltZW50cy4gV2UgYWxzbyBkaXNjdXNzIHRoZSBtYXBwaW5nIGJldHdlZW4gdGhlIG5vbi1yZWxhdGl2aXN0aWMgZWZmZWN0aXZlIHRoZW9yeSBhbmQgZmllbGQgdGhlb3J5IG1vZGVscyBvciBvcGVyYXRvcnMsIGluY2x1ZGluZyBhc3BlY3RzIG9mIHRoZSBtYXRjaGluZyBvZiBxdWFyayBhbmQgZ2x1b24gb3BlcmF0b3JzIHRvIG51Y2xlYXIgZm9ybSBmYWN0b3JzLjwvZGVzY3JpcHRpb24+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJPdGhlciI+MzUgcGFnZXMsIDMgZmlndXJlcywgQXBwZW5kaXggQy4zIHJldmlzZWQsIGFja25vd2xlZGdtZW50cyBhbmQgcmVmZXJlbmNlcyBhZGRlZDwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CjwvcmVzb3VyY2U+",
+  "url": "https://arxiv.org/abs/1008.1591",
+  "contentUrl": null,
+  "metadataVersion": 0,
+  "schemaVersion": "http://datacite.org/schema/kernel-4",
+  "source": "mds",
+  "isActive": true,
+  "state": "findable",
+  "reason": null,
+  "viewCount": 0,
+  "viewsOverTime": [],
+  "downloadCount": 0,
+  "downloadsOverTime": [],
+  "referenceCount": 0,
+  "citationCount": 0,
+  "citationsOverTime": [],
+  "partCount": 0,
+  "partOfCount": 0,
+  "versionCount": 0,
+  "versionOfCount": 0,
+  "created": "2022-03-14T03:09:08.000Z",
+  "registered": "2022-03-14T03:09:09.000Z",
+  "published": "2010",
+  "updated": "2022-03-14T03:09:09.000Z"
+ },
+ {
+  "doi": "10.48550/arxiv.1711.09912",
+  "prefix": "10.48550",
+  "suffix": "arxiv.1711.09912",
+  "identifiers": [
+   {
+    "identifier": "1711.09912",
+    "identifierType": "arXiv"
+   }
+  ],
+  "alternateIdentifiers": [
+   {
+    "alternateIdentifierType": "arXiv",
+    "alternateIdentifier": "1711.09912"
+   }
+  ],
+  "creators": [
+   {
+    "name": "Ellis, John",
+    "nameType": "Personal",
+    "givenName": "John",
+    "familyName": "Ellis",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Fowlie, Andrew",
+    "nameType": "Personal",
+    "givenName": "Andrew",
+    "familyName": "Fowlie",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Marzola, Luca",
+    "nameType": "Personal",
+    "givenName": "Luca",
+    "familyName": "Marzola",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Raidal, Martti",
+    "nameType": "Personal",
+    "givenName": "Martti",
+    "familyName": "Raidal",
+    "affiliation": [],
+    "nameIdentifiers": []
+   }
+  ],
+  "titles": [
+   {
+    "title": "Statistical Analyses of Higgs- and Z-Portal Dark Matter Models"
+   }
+  ],
+  "publisher": "arXiv",
+  "container": {},
+  "publicationYear": 2017,
+  "subjects": [
+   {
+    "lang": "en",
+    "subject": "High Energy Physics - Phenomenology (hep-ph)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   }
+  ],
+  "contributors": [],
+  "dates": [
+   {
+    "date": "2017-11-27T19:00:03Z",
+    "dateType": "Submitted",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2017-11-29T01:00:33Z",
+    "dateType": "Updated",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2017-12-06T22:37:18Z",
+    "dateType": "Submitted",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2017-12-08T01:02:54Z",
+    "dateType": "Updated",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2018-06-12T03:58:02Z",
+    "dateType": "Submitted",
+    "dateInformation": "v3"
+   },
+   {
+    "date": "2018-06-20T13:32:45Z",
+    "dateType": "Updated",
+    "dateInformation": "v3"
+   },
+   {
+    "date": "2017-11",
+    "dateType": "Available",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2017",
+    "dateType": "Issued"
+   }
+  ],
+  "language": null,
+  "types": {
+   "ris": "RPRT",
+   "bibtex": "article",
+   "citeproc": "article-journal",
+   "schemaOrg": "ScholarlyArticle",
+   "resourceType": "Article",
+   "resourceTypeGeneral": "Text"
+  },
+  "relatedIdentifiers": [
+   {
+    "relationType": "IsVersionOf",
+    "relatedIdentifier": "10.1103/physrevd.97.115014",
+    "relatedIdentifierType": "DOI"
+   }
+  ],
+  "relatedItems": [],
+  "sizes": [],
+  "formats": [],
+  "version": "3",
+  "rightsList": [
+   {
+    "rights": "arXiv.org perpetual, non-exclusive license",
+    "rightsUri": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+   }
+  ],
+  "descriptions": [
+   {
+    "description": "We perform frequentist and Bayesian statistical analyses of Higgs- and Z-portal models of dark matter particles with spin 0, 1/2 and 1. Our analyses incorporate data from direct detection and indirect detection experiments, as well as LHC searches for monojet and monophoton events, and we also analyze the potential impacts of future direct detection experiments. We find acceptable regions of the parameter spaces for Higgs-portal models with real scalar, neutral vector, Majorana or Dirac fermion dark matter particles, and Z-portal models with Majorana or Dirac fermion dark matter particles. In many of these cases, there are interesting prospects for discovering dark matter particles in Higgs or Z decays, as well as dark matter particles weighing $\\gtrsim 100$ GeV. Negative results from planned direct detection experiments would still allow acceptable regions for Higgs- and Z-portal models with Majorana or Dirac fermion dark matter particles.",
+    "descriptionType": "Abstract"
+   },
+   {
+    "description": "9 figures, 8 tables, 34 pages. v3: closely matches published version",
+    "descriptionType": "Other"
+   }
+  ],
+  "geoLocations": [],
+  "fundingReferences": [],
+  "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjMvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC40ODU1MC9BUlhJVi4xNzExLjA5OTEyPC9pZGVudGlmaWVyPgogIDxhbHRlcm5hdGVJZGVudGlmaWVycz4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJhclhpdiI+MTcxMS4wOTkxMjwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICA8L2FsdGVybmF0ZUlkZW50aWZpZXJzPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5FbGxpcywgSm9objwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+Sm9objwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5FbGxpczwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5Gb3dsaWUsIEFuZHJldzwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+QW5kcmV3PC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkZvd2xpZTwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5NYXJ6b2xhLCBMdWNhPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5MdWNhPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPk1hcnpvbGE8L2ZhbWlseU5hbWU+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+UmFpZGFsLCBNYXJ0dGk8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPk1hcnR0aTwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5SYWlkYWw8L2ZhbWlseU5hbWU+CiAgICA8L2NyZWF0b3I+CiAgPC9jcmVhdG9ycz4KICA8dGl0bGVzPgogICAgPHRpdGxlPlN0YXRpc3RpY2FsIEFuYWx5c2VzIG9mIEhpZ2dzLSBhbmQgWi1Qb3J0YWwgRGFyayBNYXR0ZXIgTW9kZWxzPC90aXRsZT4KICA8L3RpdGxlcz4KICA8cHVibGlzaGVyPmFyWGl2PC9wdWJsaXNoZXI+CiAgPHB1YmxpY2F0aW9uWWVhcj4yMDE3PC9wdWJsaWNhdGlvblllYXI+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3QgeG1sOmxhbmc9ImVuIiBzdWJqZWN0U2NoZW1lPSJhclhpdiI+SGlnaCBFbmVyZ3kgUGh5c2ljcyAtIFBoZW5vbWVub2xvZ3kgKGhlcC1waCk8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJGaWVsZHMgb2YgU2NpZW5jZSBhbmQgVGVjaG5vbG9neSAoRk9TKSI+Rk9TOiBQaHlzaWNhbCBzY2llbmNlczwvc3ViamVjdD4KICA8L3N1YmplY3RzPgogIDxkYXRlcz4KICAgIDxkYXRlIGRhdGVUeXBlPSJTdWJtaXR0ZWQiIGRhdGVJbmZvcm1hdGlvbj0idjEiPjIwMTctMTEtMjdUMTk6MDA6MDNaPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlVwZGF0ZWQiIGRhdGVJbmZvcm1hdGlvbj0idjEiPjIwMTctMTEtMjlUMDE6MDA6MzNaPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlN1Ym1pdHRlZCIgZGF0ZUluZm9ybWF0aW9uPSJ2MiI+MjAxNy0xMi0wNlQyMjozNzoxOFo8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iVXBkYXRlZCIgZGF0ZUluZm9ybWF0aW9uPSJ2MiI+MjAxNy0xMi0wOFQwMTowMjo1NFo8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iU3VibWl0dGVkIiBkYXRlSW5mb3JtYXRpb249InYzIj4yMDE4LTA2LTEyVDAzOjU4OjAyWjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJVcGRhdGVkIiBkYXRlSW5mb3JtYXRpb249InYzIj4yMDE4LTA2LTIwVDEzOjMyOjQ1WjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJBdmFpbGFibGUiIGRhdGVJbmZvcm1hdGlvbj0idjEiPjIwMTctMTE8L2RhdGU+CiAgPC9kYXRlcz4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IlRleHQiPkFydGljbGU8L3Jlc291cmNlVHlwZT4KICA8cmVsYXRlZElkZW50aWZpZXJzPgogICAgPHJlbGF0ZWRJZGVudGlmaWVyIHJlbGF0ZWRJZGVudGlmaWVyVHlwZT0iRE9JIiByZWxhdGlvblR5cGU9IklzVmVyc2lvbk9mIj4xMC4xMTAzL1BoeXNSZXZELjk3LjExNTAxNDwvcmVsYXRlZElkZW50aWZpZXI+CiAgPC9yZWxhdGVkSWRlbnRpZmllcnM+CiAgPHZlcnNpb24+MzwvdmVyc2lvbj4KICA8cmlnaHRzTGlzdD4KICAgIDxyaWdodHMgcmlnaHRzVVJJPSJodHRwOi8vYXJ4aXYub3JnL2xpY2Vuc2VzL25vbmV4Y2x1c2l2ZS1kaXN0cmliLzEuMC8iPmFyWGl2Lm9yZyBwZXJwZXR1YWwsIG5vbi1leGNsdXNpdmUgbGljZW5zZTwvcmlnaHRzPgogIDwvcmlnaHRzTGlzdD4KICA8ZGVzY3JpcHRpb25zPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiPldlIHBlcmZvcm0gZnJlcXVlbnRpc3QgYW5kIEJheWVzaWFuIHN0YXRpc3RpY2FsIGFuYWx5c2VzIG9mIEhpZ2dzLSBhbmQgWi1wb3J0YWwgbW9kZWxzIG9mIGRhcmsgbWF0dGVyIHBhcnRpY2xlcyB3aXRoIHNwaW4gMCwgMS8yIGFuZCAxLiBPdXIgYW5hbHlzZXMgaW5jb3Jwb3JhdGUgZGF0YSBmcm9tIGRpcmVjdCBkZXRlY3Rpb24gYW5kIGluZGlyZWN0IGRldGVjdGlvbiBleHBlcmltZW50cywgYXMgd2VsbCBhcyBMSEMgc2VhcmNoZXMgZm9yIG1vbm9qZXQgYW5kIG1vbm9waG90b24gZXZlbnRzLCBhbmQgd2UgYWxzbyBhbmFseXplIHRoZSBwb3RlbnRpYWwgaW1wYWN0cyBvZiBmdXR1cmUgZGlyZWN0IGRldGVjdGlvbiBleHBlcmltZW50cy4gV2UgZmluZCBhY2NlcHRhYmxlIHJlZ2lvbnMgb2YgdGhlIHBhcmFtZXRlciBzcGFjZXMgZm9yIEhpZ2dzLXBvcnRhbCBtb2RlbHMgd2l0aCByZWFsIHNjYWxhciwgbmV1dHJhbCB2ZWN0b3IsIE1ham9yYW5hIG9yIERpcmFjIGZlcm1pb24gZGFyayBtYXR0ZXIgcGFydGljbGVzLCBhbmQgWi1wb3J0YWwgbW9kZWxzIHdpdGggTWFqb3JhbmEgb3IgRGlyYWMgZmVybWlvbiBkYXJrIG1hdHRlciBwYXJ0aWNsZXMuIEluIG1hbnkgb2YgdGhlc2UgY2FzZXMsIHRoZXJlIGFyZSBpbnRlcmVzdGluZyBwcm9zcGVjdHMgZm9yIGRpc2NvdmVyaW5nIGRhcmsgbWF0dGVyIHBhcnRpY2xlcyBpbiBIaWdncyBvciBaIGRlY2F5cywgYXMgd2VsbCBhcyBkYXJrIG1hdHRlciBwYXJ0aWNsZXMgd2VpZ2hpbmcgJFxndHJzaW0gMTAwJCBHZVYuIE5lZ2F0aXZlIHJlc3VsdHMgZnJvbSBwbGFubmVkIGRpcmVjdCBkZXRlY3Rpb24gZXhwZXJpbWVudHMgd291bGQgc3RpbGwgYWxsb3cgYWNjZXB0YWJsZSByZWdpb25zIGZvciBIaWdncy0gYW5kIFotcG9ydGFsIG1vZGVscyB3aXRoIE1ham9yYW5hIG9yIERpcmFjIGZlcm1pb24gZGFyayBtYXR0ZXIgcGFydGljbGVzLjwvZGVzY3JpcHRpb24+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJPdGhlciI+OSBmaWd1cmVzLCA4IHRhYmxlcywgMzQgcGFnZXMuIHYzOiBjbG9zZWx5IG1hdGNoZXMgcHVibGlzaGVkIHZlcnNpb248L2Rlc2NyaXB0aW9uPgogIDwvZGVzY3JpcHRpb25zPgo8L3Jlc291cmNlPg==",
+  "url": "https://arxiv.org/abs/1711.09912",
+  "contentUrl": null,
+  "metadataVersion": 0,
+  "schemaVersion": "http://datacite.org/schema/kernel-4",
+  "source": "mds",
+  "isActive": true,
+  "state": "findable",
+  "reason": null,
+  "viewCount": 0,
+  "viewsOverTime": [],
+  "downloadCount": 0,
+  "downloadsOverTime": [],
+  "referenceCount": 0,
+  "citationCount": 0,
+  "citationsOverTime": [],
+  "partCount": 0,
+  "partOfCount": 0,
+  "versionCount": 0,
+  "versionOfCount": 0,
+  "created": "2022-03-04T01:51:43.000Z",
+  "registered": "2022-03-04T01:51:44.000Z",
+  "published": "2017",
+  "updated": "2022-03-04T01:51:44.000Z"
+ },
+ {
+  "doi": "10.48550/arxiv.2105.08101",
+  "prefix": "10.48550",
+  "suffix": "arxiv.2105.08101",
+  "identifiers": [
+   {
+    "identifier": "2105.08101",
+    "identifierType": "arXiv"
+   }
+  ],
+  "alternateIdentifiers": [
+   {
+    "alternateIdentifierType": "arXiv",
+    "alternateIdentifier": "2105.08101"
+   }
+  ],
+  "creators": [
+   {
+    "name": "Chen, Muping",
+    "nameType": "Personal",
+    "givenName": "Muping",
+    "familyName": "Chen",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Gelmini, Graciela B.",
+    "nameType": "Personal",
+    "givenName": "Graciela B.",
+    "familyName": "Gelmini",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Takhistov, Volodymyr",
+    "nameType": "Personal",
+    "givenName": "Volodymyr",
+    "familyName": "Takhistov",
+    "affiliation": [],
+    "nameIdentifiers": []
+   }
+  ],
+  "titles": [
+   {
+    "title": "Halo-Independent Analysis of Direct Dark Matter Detection Through Electron Scattering"
+   }
+  ],
+  "publisher": "arXiv",
+  "container": {},
+  "publicationYear": 2021,
+  "subjects": [
+   {
+    "lang": "en",
+    "subject": "High Energy Physics - Phenomenology (hep-ph)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "lang": "en",
+    "subject": "Cosmology and Nongalactic Astrophysics (astro-ph.CO)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   }
+  ],
+  "contributors": [],
+  "dates": [
+   {
+    "date": "2021-05-17T18:19:48Z",
+    "dateType": "Submitted",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2022-01-05T14:41:29Z",
+    "dateType": "Updated",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2022-03-23T00:15:12Z",
+    "dateType": "Submitted",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2022-03-24T00:09:29Z",
+    "dateType": "Updated",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2021-05",
+    "dateType": "Available",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2021",
+    "dateType": "Issued"
+   }
+  ],
+  "language": null,
+  "types": {
+   "ris": "RPRT",
+   "bibtex": "article",
+   "citeproc": "article-journal",
+   "schemaOrg": "ScholarlyArticle",
+   "resourceType": "Article",
+   "resourceTypeGeneral": "Text"
+  },
+  "relatedIdentifiers": [
+   {
+    "relationType": "IsVersionOf",
+    "relatedIdentifier": "10.1088/1475-7516/2021/12/048",
+    "relatedIdentifierType": "DOI"
+   }
+  ],
+  "relatedItems": [],
+  "sizes": [],
+  "formats": [],
+  "version": "2",
+  "rightsList": [
+   {
+    "rights": "arXiv.org perpetual, non-exclusive license",
+    "rightsUri": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+   }
+  ],
+  "descriptions": [
+   {
+    "description": "Sub-GeV mass dark matter particles whose collisions with nuclei would not deposit sufficient energy to be detected, could instead be revealed through their interaction with electrons. Analyses of data from direct detection experiments usually require assuming a local dark matter halo velocity distribution. In the halo-independent analysis method, properties of this distribution are instead inferred from direct dark matter detection data, which allows then to compare different data without making any assumption on the uncertain local dark halo. This method has so far been developed for and applied to dark matter scattering off nuclei. Here we demonstrate how this analysis can be applied to scattering off electrons.",
+    "descriptionType": "Abstract"
+   },
+   {
+    "description": "45 pages, 10 figures; matches published version",
+    "descriptionType": "Other"
+   }
+  ],
+  "geoLocations": [],
+  "fundingReferences": [],
+  "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjMvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC40ODU1MC9BUlhJVi4yMTA1LjA4MTAxPC9pZGVudGlmaWVyPgogIDxhbHRlcm5hdGVJZGVudGlmaWVycz4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJhclhpdiI+MjEwNS4wODEwMTwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICA8L2FsdGVybmF0ZUlkZW50aWZpZXJzPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5DaGVuLCBNdXBpbmc8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPk11cGluZzwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5DaGVuPC9mYW1pbHlOYW1lPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkdlbG1pbmksIEdyYWNpZWxhIEIuPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5HcmFjaWVsYSBCLjwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5HZWxtaW5pPC9mYW1pbHlOYW1lPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPlRha2hpc3RvdiwgVm9sb2R5bXlyPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5Wb2xvZHlteXI8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+VGFraGlzdG92PC9mYW1pbHlOYW1lPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZT5IYWxvLUluZGVwZW5kZW50IEFuYWx5c2lzIG9mIERpcmVjdCBEYXJrIE1hdHRlciBEZXRlY3Rpb24gVGhyb3VnaCBFbGVjdHJvbiBTY2F0dGVyaW5nPC90aXRsZT4KICA8L3RpdGxlcz4KICA8cHVibGlzaGVyPmFyWGl2PC9wdWJsaXNoZXI+CiAgPHB1YmxpY2F0aW9uWWVhcj4yMDIxPC9wdWJsaWNhdGlvblllYXI+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3QgeG1sOmxhbmc9ImVuIiBzdWJqZWN0U2NoZW1lPSJhclhpdiI+SGlnaCBFbmVyZ3kgUGh5c2ljcyAtIFBoZW5vbWVub2xvZ3kgKGhlcC1waCk8L3N1YmplY3Q+CiAgICA8c3ViamVjdCB4bWw6bGFuZz0iZW4iIHN1YmplY3RTY2hlbWU9ImFyWGl2Ij5Db3Ntb2xvZ3kgYW5kIE5vbmdhbGFjdGljIEFzdHJvcGh5c2ljcyAoYXN0cm8tcGguQ08pPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iRmllbGRzIG9mIFNjaWVuY2UgYW5kIFRlY2hub2xvZ3kgKEZPUykiPkZPUzogUGh5c2ljYWwgc2NpZW5jZXM8L3N1YmplY3Q+CiAgPC9zdWJqZWN0cz4KICA8ZGF0ZXM+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iU3VibWl0dGVkIiBkYXRlSW5mb3JtYXRpb249InYxIj4yMDIxLTA1LTE3VDE4OjE5OjQ4WjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJVcGRhdGVkIiBkYXRlSW5mb3JtYXRpb249InYxIj4yMDIyLTAxLTA1VDE0OjQxOjI5WjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJTdWJtaXR0ZWQiIGRhdGVJbmZvcm1hdGlvbj0idjIiPjIwMjItMDMtMjNUMDA6MTU6MTJaPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlVwZGF0ZWQiIGRhdGVJbmZvcm1hdGlvbj0idjIiPjIwMjItMDMtMjRUMDA6MDk6MjlaPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IkF2YWlsYWJsZSIgZGF0ZUluZm9ybWF0aW9uPSJ2MSI+MjAyMS0wNTwvZGF0ZT4KICA8L2RhdGVzPgogIDxyZXNvdXJjZVR5cGUgcmVzb3VyY2VUeXBlR2VuZXJhbD0iVGV4dCI+QXJ0aWNsZTwvcmVzb3VyY2VUeXBlPgogIDxyZWxhdGVkSWRlbnRpZmllcnM+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJET0kiIHJlbGF0aW9uVHlwZT0iSXNWZXJzaW9uT2YiPjEwLjEwODgvMTQ3NS03NTE2LzIwMjEvMTIvMDQ4PC9yZWxhdGVkSWRlbnRpZmllcj4KICA8L3JlbGF0ZWRJZGVudGlmaWVycz4KICA8dmVyc2lvbj4yPC92ZXJzaW9uPgogIDxyaWdodHNMaXN0PgogICAgPHJpZ2h0cyByaWdodHNVUkk9Imh0dHA6Ly9hcnhpdi5vcmcvbGljZW5zZXMvbm9uZXhjbHVzaXZlLWRpc3RyaWIvMS4wLyI+YXJYaXYub3JnIHBlcnBldHVhbCwgbm9uLWV4Y2x1c2l2ZSBsaWNlbnNlPC9yaWdodHM+CiAgPC9yaWdodHNMaXN0PgogIDxkZXNjcmlwdGlvbnM+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+U3ViLUdlViBtYXNzIGRhcmsgbWF0dGVyIHBhcnRpY2xlcyB3aG9zZSBjb2xsaXNpb25zIHdpdGggbnVjbGVpIHdvdWxkIG5vdCBkZXBvc2l0IHN1ZmZpY2llbnQgZW5lcmd5IHRvIGJlIGRldGVjdGVkLCBjb3VsZCBpbnN0ZWFkIGJlIHJldmVhbGVkIHRocm91Z2ggdGhlaXIgaW50ZXJhY3Rpb24gd2l0aCBlbGVjdHJvbnMuIEFuYWx5c2VzIG9mIGRhdGEgZnJvbSBkaXJlY3QgZGV0ZWN0aW9uIGV4cGVyaW1lbnRzIHVzdWFsbHkgcmVxdWlyZSBhc3N1bWluZyBhIGxvY2FsIGRhcmsgbWF0dGVyIGhhbG8gdmVsb2NpdHkgZGlzdHJpYnV0aW9uLiBJbiB0aGUgaGFsby1pbmRlcGVuZGVudCBhbmFseXNpcyBtZXRob2QsIHByb3BlcnRpZXMgb2YgdGhpcyBkaXN0cmlidXRpb24gYXJlIGluc3RlYWQgaW5mZXJyZWQgZnJvbSBkaXJlY3QgZGFyayBtYXR0ZXIgZGV0ZWN0aW9uIGRhdGEsIHdoaWNoIGFsbG93cyB0aGVuIHRvIGNvbXBhcmUgZGlmZmVyZW50IGRhdGEgd2l0aG91dCBtYWtpbmcgYW55IGFzc3VtcHRpb24gb24gdGhlIHVuY2VydGFpbiBsb2NhbCBkYXJrIGhhbG8uIFRoaXMgbWV0aG9kIGhhcyBzbyBmYXIgYmVlbiBkZXZlbG9wZWQgZm9yIGFuZCBhcHBsaWVkIHRvIGRhcmsgbWF0dGVyIHNjYXR0ZXJpbmcgb2ZmIG51Y2xlaS4gSGVyZSB3ZSBkZW1vbnN0cmF0ZSBob3cgdGhpcyBhbmFseXNpcyBjYW4gYmUgYXBwbGllZCB0byBzY2F0dGVyaW5nIG9mZiBlbGVjdHJvbnMuPC9kZXNjcmlwdGlvbj4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9Ik90aGVyIj40NSBwYWdlcywgMTAgZmlndXJlczsgbWF0Y2hlcyBwdWJsaXNoZWQgdmVyc2lvbjwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CjwvcmVzb3VyY2U+",
+  "url": "https://arxiv.org/abs/2105.08101",
+  "contentUrl": null,
+  "metadataVersion": 1,
+  "schemaVersion": "http://datacite.org/schema/kernel-4",
+  "source": "mds",
+  "isActive": true,
+  "state": "findable",
+  "reason": null,
+  "viewCount": 0,
+  "viewsOverTime": [],
+  "downloadCount": 0,
+  "downloadsOverTime": [],
+  "referenceCount": 0,
+  "citationCount": 0,
+  "citationsOverTime": [],
+  "partCount": 0,
+  "partOfCount": 0,
+  "versionCount": 0,
+  "versionOfCount": 0,
+  "created": "2022-02-22T00:38:56.000Z",
+  "registered": "2022-02-22T00:38:57.000Z",
+  "published": "2021",
+  "updated": "2022-03-24T01:45:53.000Z"
+ },
+ {
+  "doi": "10.48550/arxiv.1902.10256",
+  "prefix": "10.48550",
+  "suffix": "arxiv.1902.10256",
+  "identifiers": [
+   {
+    "identifier": "1902.10256",
+    "identifierType": "arXiv"
+   }
+  ],
+  "alternateIdentifiers": [
+   {
+    "alternateIdentifierType": "arXiv",
+    "alternateIdentifier": "1902.10256"
+   }
+  ],
+  "creators": [
+   {
+    "name": "Yaguna, Carlos E.",
+    "nameType": "Personal",
+    "givenName": "Carlos E.",
+    "familyName": "Yaguna",
+    "affiliation": [],
+    "nameIdentifiers": []
+   }
+  ],
+  "titles": [
+   {
+    "title": "New Constraints on Xenonphobic Dark Matter from DEAP-3600"
+   }
+  ],
+  "publisher": "arXiv",
+  "container": {},
+  "publicationYear": 2019,
+  "subjects": [
+   {
+    "lang": "en",
+    "subject": "High Energy Physics - Phenomenology (hep-ph)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   }
+  ],
+  "contributors": [],
+  "dates": [
+   {
+    "date": "2019-02-26T22:49:22Z",
+    "dateType": "Submitted",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2019-02-28T01:04:17Z",
+    "dateType": "Updated",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2019-04-29T16:36:43Z",
+    "dateType": "Submitted",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2019-04-30T00:35:46Z",
+    "dateType": "Updated",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2019-02",
+    "dateType": "Available",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2019",
+    "dateType": "Issued"
+   }
+  ],
+  "language": null,
+  "types": {
+   "ris": "RPRT",
+   "bibtex": "article",
+   "citeproc": "article-journal",
+   "schemaOrg": "ScholarlyArticle",
+   "resourceType": "Article",
+   "resourceTypeGeneral": "Text"
+  },
+  "relatedIdentifiers": [
+   {
+    "relationType": "IsVersionOf",
+    "relatedIdentifier": "10.1088/1475-7516/2019/04/041",
+    "relatedIdentifierType": "DOI"
+   }
+  ],
+  "relatedItems": [],
+  "sizes": [],
+  "formats": [],
+  "version": "2",
+  "rightsList": [
+   {
+    "rights": "arXiv.org perpetual, non-exclusive license",
+    "rightsUri": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+   }
+  ],
+  "descriptions": [
+   {
+    "description": "The first-year results from DEAP-3600, a single-phase liquid argon direct-detection dark matter experiment, were recently reported. At first sight, they seem to provide no new constraints, as the limit lies well within the region already excluded by three different xenon experiments: LUX, PandaX-II, and XENON1T. We point out, however, that this conclusion is not necessarily true, for it is based on the untested assumption that the dark matter particle couples equally to protons and neutrons. For the more general case of isosping-violating dark matter, we find that there are regions in the parameter space where DEAP-3600 actually provides the most stringent limits on the dark matter-proton spin-independent cross section. Such regions correspond to the so-called Xenonphobic dark matter scenario, for which the neutron-to-proton coupling ratio is close to $-0.7$. Our results seem to signal the beginning of a new era in which the complementarity among different direct detection targets will play a crucial role in the determination of the fundamental properties of the dark matter particle.",
+    "descriptionType": "Abstract"
+   },
+   {
+    "description": "10 pages. V2: matches published version",
+    "descriptionType": "Other"
+   }
+  ],
+  "geoLocations": [],
+  "fundingReferences": [],
+  "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjMvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC40ODU1MC9BUlhJVi4xOTAyLjEwMjU2PC9pZGVudGlmaWVyPgogIDxhbHRlcm5hdGVJZGVudGlmaWVycz4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJhclhpdiI+MTkwMi4xMDI1NjwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICA8L2FsdGVybmF0ZUlkZW50aWZpZXJzPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5ZYWd1bmEsIENhcmxvcyBFLjwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+Q2FybG9zIEUuPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPllhZ3VuYTwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGU+TmV3IENvbnN0cmFpbnRzIG9uIFhlbm9ucGhvYmljIERhcmsgTWF0dGVyIGZyb20gREVBUC0zNjAwPC90aXRsZT4KICA8L3RpdGxlcz4KICA8cHVibGlzaGVyPmFyWGl2PC9wdWJsaXNoZXI+CiAgPHB1YmxpY2F0aW9uWWVhcj4yMDE5PC9wdWJsaWNhdGlvblllYXI+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3QgeG1sOmxhbmc9ImVuIiBzdWJqZWN0U2NoZW1lPSJhclhpdiI+SGlnaCBFbmVyZ3kgUGh5c2ljcyAtIFBoZW5vbWVub2xvZ3kgKGhlcC1waCk8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJGaWVsZHMgb2YgU2NpZW5jZSBhbmQgVGVjaG5vbG9neSAoRk9TKSI+Rk9TOiBQaHlzaWNhbCBzY2llbmNlczwvc3ViamVjdD4KICA8L3N1YmplY3RzPgogIDxkYXRlcz4KICAgIDxkYXRlIGRhdGVUeXBlPSJTdWJtaXR0ZWQiIGRhdGVJbmZvcm1hdGlvbj0idjEiPjIwMTktMDItMjZUMjI6NDk6MjJaPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlVwZGF0ZWQiIGRhdGVJbmZvcm1hdGlvbj0idjEiPjIwMTktMDItMjhUMDE6MDQ6MTdaPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlN1Ym1pdHRlZCIgZGF0ZUluZm9ybWF0aW9uPSJ2MiI+MjAxOS0wNC0yOVQxNjozNjo0M1o8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iVXBkYXRlZCIgZGF0ZUluZm9ybWF0aW9uPSJ2MiI+MjAxOS0wNC0zMFQwMDozNTo0Nlo8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iQXZhaWxhYmxlIiBkYXRlSW5mb3JtYXRpb249InYxIj4yMDE5LTAyPC9kYXRlPgogIDwvZGF0ZXM+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJUZXh0Ij5BcnRpY2xlPC9yZXNvdXJjZVR5cGU+CiAgPHJlbGF0ZWRJZGVudGlmaWVycz4KICAgIDxyZWxhdGVkSWRlbnRpZmllciByZWxhdGVkSWRlbnRpZmllclR5cGU9IkRPSSIgcmVsYXRpb25UeXBlPSJJc1ZlcnNpb25PZiI+MTAuMTA4OC8xNDc1LTc1MTYvMjAxOS8wNC8wNDE8L3JlbGF0ZWRJZGVudGlmaWVyPgogIDwvcmVsYXRlZElkZW50aWZpZXJzPgogIDx2ZXJzaW9uPjI8L3ZlcnNpb24+CiAgPHJpZ2h0c0xpc3Q+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaHR0cDovL2FyeGl2Lm9yZy9saWNlbnNlcy9ub25leGNsdXNpdmUtZGlzdHJpYi8xLjAvIj5hclhpdi5vcmcgcGVycGV0dWFsLCBub24tZXhjbHVzaXZlIGxpY2Vuc2U8L3JpZ2h0cz4KICA8L3JpZ2h0c0xpc3Q+CiAgPGRlc2NyaXB0aW9ucz4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9IkFic3RyYWN0Ij5UaGUgZmlyc3QteWVhciByZXN1bHRzIGZyb20gREVBUC0zNjAwLCBhIHNpbmdsZS1waGFzZSBsaXF1aWQgYXJnb24gZGlyZWN0LWRldGVjdGlvbiBkYXJrIG1hdHRlciBleHBlcmltZW50LCB3ZXJlIHJlY2VudGx5IHJlcG9ydGVkLiBBdCBmaXJzdCBzaWdodCwgdGhleSBzZWVtIHRvIHByb3ZpZGUgbm8gbmV3IGNvbnN0cmFpbnRzLCBhcyB0aGUgbGltaXQgbGllcyB3ZWxsIHdpdGhpbiB0aGUgcmVnaW9uIGFscmVhZHkgZXhjbHVkZWQgYnkgdGhyZWUgZGlmZmVyZW50IHhlbm9uIGV4cGVyaW1lbnRzOiBMVVgsIFBhbmRhWC1JSSwgYW5kIFhFTk9OMVQuIFdlIHBvaW50IG91dCwgaG93ZXZlciwgdGhhdCB0aGlzIGNvbmNsdXNpb24gaXMgbm90IG5lY2Vzc2FyaWx5IHRydWUsIGZvciBpdCBpcyBiYXNlZCBvbiB0aGUgdW50ZXN0ZWQgYXNzdW1wdGlvbiB0aGF0IHRoZSBkYXJrIG1hdHRlciBwYXJ0aWNsZSBjb3VwbGVzIGVxdWFsbHkgdG8gcHJvdG9ucyBhbmQgbmV1dHJvbnMuIEZvciB0aGUgbW9yZSBnZW5lcmFsIGNhc2Ugb2YgaXNvc3BpbmctdmlvbGF0aW5nIGRhcmsgbWF0dGVyLCB3ZSBmaW5kIHRoYXQgdGhlcmUgYXJlIHJlZ2lvbnMgaW4gdGhlIHBhcmFtZXRlciBzcGFjZSB3aGVyZSBERUFQLTM2MDAgYWN0dWFsbHkgcHJvdmlkZXMgdGhlIG1vc3Qgc3RyaW5nZW50IGxpbWl0cyBvbiB0aGUgZGFyayBtYXR0ZXItcHJvdG9uIHNwaW4taW5kZXBlbmRlbnQgY3Jvc3Mgc2VjdGlvbi4gU3VjaCByZWdpb25zIGNvcnJlc3BvbmQgdG8gdGhlIHNvLWNhbGxlZCBYZW5vbnBob2JpYyBkYXJrIG1hdHRlciBzY2VuYXJpbywgZm9yIHdoaWNoIHRoZSBuZXV0cm9uLXRvLXByb3RvbiBjb3VwbGluZyByYXRpbyBpcyBjbG9zZSB0byAkLTAuNyQuIE91ciByZXN1bHRzIHNlZW0gdG8gc2lnbmFsIHRoZSBiZWdpbm5pbmcgb2YgYSBuZXcgZXJhIGluIHdoaWNoIHRoZSBjb21wbGVtZW50YXJpdHkgYW1vbmcgZGlmZmVyZW50IGRpcmVjdCBkZXRlY3Rpb24gdGFyZ2V0cyB3aWxsIHBsYXkgYSBjcnVjaWFsIHJvbGUgaW4gdGhlIGRldGVybWluYXRpb24gb2YgdGhlIGZ1bmRhbWVudGFsIHByb3BlcnRpZXMgb2YgdGhlIGRhcmsgbWF0dGVyIHBhcnRpY2xlLjwvZGVzY3JpcHRpb24+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJPdGhlciI+MTAgcGFnZXMuIFYyOiBtYXRjaGVzIHB1Ymxpc2hlZCB2ZXJzaW9uPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KPC9yZXNvdXJjZT4=",
+  "url": "https://arxiv.org/abs/1902.10256",
+  "contentUrl": null,
+  "metadataVersion": 0,
+  "schemaVersion": "http://datacite.org/schema/kernel-4",
+  "source": "mds",
+  "isActive": true,
+  "state": "findable",
+  "reason": null,
+  "viewCount": 0,
+  "viewsOverTime": [],
+  "downloadCount": 0,
+  "downloadsOverTime": [],
+  "referenceCount": 0,
+  "citationCount": 0,
+  "citationsOverTime": [],
+  "partCount": 0,
+  "partOfCount": 0,
+  "versionCount": 0,
+  "versionOfCount": 0,
+  "created": "2022-03-01T10:52:53.000Z",
+  "registered": "2022-03-01T10:52:54.000Z",
+  "published": "2019",
+  "updated": "2022-03-01T10:52:54.000Z"
+ },
+ {
+  "doi": "10.48550/arxiv.2007.14605",
+  "prefix": "10.48550",
+  "suffix": "arxiv.2007.14605",
+  "identifiers": [
+   {
+    "identifier": "2007.14605",
+    "identifierType": "arXiv"
+   }
+  ],
+  "alternateIdentifiers": [
+   {
+    "alternateIdentifierType": "arXiv",
+    "alternateIdentifier": "2007.14605"
+   }
+  ],
+  "creators": [
+   {
+    "name": "Seto, Osamu",
+    "nameType": "Personal",
+    "givenName": "Osamu",
+    "familyName": "Seto",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Shimomura, Takashi",
+    "nameType": "Personal",
+    "givenName": "Takashi",
+    "familyName": "Shimomura",
+    "affiliation": [],
+    "nameIdentifiers": []
+   }
+  ],
+  "titles": [
+   {
+    "title": "Signal from sterile neutrino dark matter in extra $U(1)$ model at direct detection experiment"
+   }
+  ],
+  "publisher": "arXiv",
+  "container": {},
+  "publicationYear": 2020,
+  "subjects": [
+   {
+    "lang": "en",
+    "subject": "High Energy Physics - Phenomenology (hep-ph)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "lang": "en",
+    "subject": "Cosmology and Nongalactic Astrophysics (astro-ph.CO)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   }
+  ],
+  "contributors": [],
+  "dates": [
+   {
+    "date": "2020-07-29T05:18:25Z",
+    "dateType": "Submitted",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2020-07-30T00:10:19Z",
+    "dateType": "Updated",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2020-09-16T05:15:34Z",
+    "dateType": "Submitted",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2020-10-28T13:59:34Z",
+    "dateType": "Updated",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2020-11-12T08:13:32Z",
+    "dateType": "Submitted",
+    "dateInformation": "v3"
+   },
+   {
+    "date": "2020-11-13T01:13:01Z",
+    "dateType": "Updated",
+    "dateInformation": "v3"
+   },
+   {
+    "date": "2020-07",
+    "dateType": "Available",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2020",
+    "dateType": "Issued"
+   }
+  ],
+  "language": null,
+  "types": {
+   "ris": "RPRT",
+   "bibtex": "article",
+   "citeproc": "article-journal",
+   "schemaOrg": "ScholarlyArticle",
+   "resourceType": "Article",
+   "resourceTypeGeneral": "Text"
+  },
+  "relatedIdentifiers": [
+   {
+    "relationType": "IsVersionOf",
+    "relatedIdentifier": "10.1016/j.physletb.2020.135880",
+    "relatedIdentifierType": "DOI"
+   }
+  ],
+  "relatedItems": [],
+  "sizes": [],
+  "formats": [],
+  "version": "3",
+  "rightsList": [
+   {
+    "rights": "arXiv.org perpetual, non-exclusive license",
+    "rightsUri": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+   }
+  ],
+  "descriptions": [
+   {
+    "description": "We examine the possibility that direct dark matter detection experiments find decay products from sterile neutrino dark mater in $U(1)_{B-L}$ and $U(1)_R$ models. This is possible if the sterile neutrino interacts with a light gauge boson and decays into a neutrino and the light gauge boson with a certain lifetime. This decay produces energetic neutrinos scattering off nuclei with a large enough recoil energy in direct dark matter detection experiments. We stress that direct dark matter detection experiments can explore not only WIMP but also sterile neutrino dark matter.",
+    "descriptionType": "Abstract"
+   },
+   {
+    "description": "12 pages, 3 figures: figures replaced, published in Physics Letters B",
+    "descriptionType": "Other"
+   }
+  ],
+  "geoLocations": [],
+  "fundingReferences": [],
+  "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjMvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC40ODU1MC9BUlhJVi4yMDA3LjE0NjA1PC9pZGVudGlmaWVyPgogIDxhbHRlcm5hdGVJZGVudGlmaWVycz4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJhclhpdiI+MjAwNy4xNDYwNTwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICA8L2FsdGVybmF0ZUlkZW50aWZpZXJzPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5TZXRvLCBPc2FtdTwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+T3NhbXU8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+U2V0bzwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5TaGltb211cmEsIFRha2FzaGk8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPlRha2FzaGk8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+U2hpbW9tdXJhPC9mYW1pbHlOYW1lPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZT5TaWduYWwgZnJvbSBzdGVyaWxlIG5ldXRyaW5vIGRhcmsgbWF0dGVyIGluIGV4dHJhICRVKDEpJCBtb2RlbCBhdCBkaXJlY3QgZGV0ZWN0aW9uIGV4cGVyaW1lbnQ8L3RpdGxlPgogIDwvdGl0bGVzPgogIDxwdWJsaXNoZXI+YXJYaXY8L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMjA8L3B1YmxpY2F0aW9uWWVhcj4KICA8c3ViamVjdHM+CiAgICA8c3ViamVjdCB4bWw6bGFuZz0iZW4iIHN1YmplY3RTY2hlbWU9ImFyWGl2Ij5IaWdoIEVuZXJneSBQaHlzaWNzIC0gUGhlbm9tZW5vbG9neSAoaGVwLXBoKTwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHhtbDpsYW5nPSJlbiIgc3ViamVjdFNjaGVtZT0iYXJYaXYiPkNvc21vbG9neSBhbmQgTm9uZ2FsYWN0aWMgQXN0cm9waHlzaWNzIChhc3Ryby1waC5DTyk8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJGaWVsZHMgb2YgU2NpZW5jZSBhbmQgVGVjaG5vbG9neSAoRk9TKSI+Rk9TOiBQaHlzaWNhbCBzY2llbmNlczwvc3ViamVjdD4KICA8L3N1YmplY3RzPgogIDxkYXRlcz4KICAgIDxkYXRlIGRhdGVUeXBlPSJTdWJtaXR0ZWQiIGRhdGVJbmZvcm1hdGlvbj0idjEiPjIwMjAtMDctMjlUMDU6MTg6MjVaPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlVwZGF0ZWQiIGRhdGVJbmZvcm1hdGlvbj0idjEiPjIwMjAtMDctMzBUMDA6MTA6MTlaPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlN1Ym1pdHRlZCIgZGF0ZUluZm9ybWF0aW9uPSJ2MiI+MjAyMC0wOS0xNlQwNToxNTozNFo8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iVXBkYXRlZCIgZGF0ZUluZm9ybWF0aW9uPSJ2MiI+MjAyMC0xMC0yOFQxMzo1OTozNFo8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iU3VibWl0dGVkIiBkYXRlSW5mb3JtYXRpb249InYzIj4yMDIwLTExLTEyVDA4OjEzOjMyWjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJVcGRhdGVkIiBkYXRlSW5mb3JtYXRpb249InYzIj4yMDIwLTExLTEzVDAxOjEzOjAxWjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJBdmFpbGFibGUiIGRhdGVJbmZvcm1hdGlvbj0idjEiPjIwMjAtMDc8L2RhdGU+CiAgPC9kYXRlcz4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IlRleHQiPkFydGljbGU8L3Jlc291cmNlVHlwZT4KICA8cmVsYXRlZElkZW50aWZpZXJzPgogICAgPHJlbGF0ZWRJZGVudGlmaWVyIHJlbGF0ZWRJZGVudGlmaWVyVHlwZT0iRE9JIiByZWxhdGlvblR5cGU9IklzVmVyc2lvbk9mIj4xMC4xMDE2L2oucGh5c2xldGIuMjAyMC4xMzU4ODA8L3JlbGF0ZWRJZGVudGlmaWVyPgogIDwvcmVsYXRlZElkZW50aWZpZXJzPgogIDx2ZXJzaW9uPjM8L3ZlcnNpb24+CiAgPHJpZ2h0c0xpc3Q+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaHR0cDovL2FyeGl2Lm9yZy9saWNlbnNlcy9ub25leGNsdXNpdmUtZGlzdHJpYi8xLjAvIj5hclhpdi5vcmcgcGVycGV0dWFsLCBub24tZXhjbHVzaXZlIGxpY2Vuc2U8L3JpZ2h0cz4KICA8L3JpZ2h0c0xpc3Q+CiAgPGRlc2NyaXB0aW9ucz4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9IkFic3RyYWN0Ij5XZSBleGFtaW5lIHRoZSBwb3NzaWJpbGl0eSB0aGF0IGRpcmVjdCBkYXJrIG1hdHRlciBkZXRlY3Rpb24gZXhwZXJpbWVudHMgZmluZCBkZWNheSBwcm9kdWN0cyBmcm9tIHN0ZXJpbGUgbmV1dHJpbm8gZGFyayBtYXRlciBpbiAkVSgxKV97Qi1MfSQgYW5kICRVKDEpX1IkIG1vZGVscy4gVGhpcyBpcyBwb3NzaWJsZSBpZiB0aGUgc3RlcmlsZSBuZXV0cmlubyBpbnRlcmFjdHMgd2l0aCBhIGxpZ2h0IGdhdWdlIGJvc29uIGFuZCBkZWNheXMgaW50byBhIG5ldXRyaW5vIGFuZCB0aGUgbGlnaHQgZ2F1Z2UgYm9zb24gd2l0aCBhIGNlcnRhaW4gbGlmZXRpbWUuIFRoaXMgZGVjYXkgcHJvZHVjZXMgZW5lcmdldGljIG5ldXRyaW5vcyBzY2F0dGVyaW5nIG9mZiBudWNsZWkgd2l0aCBhIGxhcmdlIGVub3VnaCByZWNvaWwgZW5lcmd5IGluIGRpcmVjdCBkYXJrIG1hdHRlciBkZXRlY3Rpb24gZXhwZXJpbWVudHMuIFdlIHN0cmVzcyB0aGF0IGRpcmVjdCBkYXJrIG1hdHRlciBkZXRlY3Rpb24gZXhwZXJpbWVudHMgY2FuIGV4cGxvcmUgbm90IG9ubHkgV0lNUCBidXQgYWxzbyBzdGVyaWxlIG5ldXRyaW5vIGRhcmsgbWF0dGVyLjwvZGVzY3JpcHRpb24+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJPdGhlciI+MTIgcGFnZXMsIDMgZmlndXJlczogZmlndXJlcyByZXBsYWNlZCwgcHVibGlzaGVkIGluIFBoeXNpY3MgTGV0dGVycyBCPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KPC9yZXNvdXJjZT4=",
+  "url": "https://arxiv.org/abs/2007.14605",
+  "contentUrl": null,
+  "metadataVersion": 0,
+  "schemaVersion": "http://datacite.org/schema/kernel-4",
+  "source": "mds",
+  "isActive": true,
+  "state": "findable",
+  "reason": null,
+  "viewCount": 0,
+  "viewsOverTime": [],
+  "downloadCount": 0,
+  "downloadsOverTime": [],
+  "referenceCount": 0,
+  "citationCount": 0,
+  "citationsOverTime": [],
+  "partCount": 0,
+  "partOfCount": 0,
+  "versionCount": 0,
+  "versionOfCount": 0,
+  "created": "2022-02-25T06:02:26.000Z",
+  "registered": "2022-02-25T06:02:27.000Z",
+  "published": "2020",
+  "updated": "2022-02-25T06:02:27.000Z"
+ },
+ {
+  "doi": "10.48550/arxiv.1112.0524",
+  "prefix": "10.48550",
+  "suffix": "arxiv.1112.0524",
+  "identifiers": [
+   {
+    "identifier": "1112.0524",
+    "identifierType": "arXiv"
+   }
+  ],
+  "alternateIdentifiers": [
+   {
+    "alternateIdentifierType": "arXiv",
+    "alternateIdentifier": "1112.0524"
+   }
+  ],
+  "creators": [
+   {
+    "name": "Green, Anne M.",
+    "nameType": "Personal",
+    "givenName": "Anne M.",
+    "familyName": "Green",
+    "affiliation": [],
+    "nameIdentifiers": []
+   }
+  ],
+  "titles": [
+   {
+    "title": "Astrophysical uncertainties on direct detection experiments"
+   }
+  ],
+  "publisher": "arXiv",
+  "container": {},
+  "publicationYear": 2011,
+  "subjects": [
+   {
+    "lang": "en",
+    "subject": "Cosmology and Nongalactic Astrophysics (astro-ph.CO)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "lang": "en",
+    "subject": "High Energy Physics - Phenomenology (hep-ph)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   }
+  ],
+  "contributors": [],
+  "dates": [
+   {
+    "date": "2011-12-02T18:01:39Z",
+    "dateType": "Submitted",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2011-12-05T01:03:37Z",
+    "dateType": "Updated",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2012-01-10T12:06:08Z",
+    "dateType": "Submitted",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2012-02-14T01:03:45Z",
+    "dateType": "Updated",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2011-12",
+    "dateType": "Available",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2011",
+    "dateType": "Issued"
+   }
+  ],
+  "language": null,
+  "types": {
+   "ris": "RPRT",
+   "bibtex": "article",
+   "citeproc": "article-journal",
+   "schemaOrg": "ScholarlyArticle",
+   "resourceType": "Article",
+   "resourceTypeGeneral": "Text"
+  },
+  "relatedIdentifiers": [
+   {
+    "relationType": "IsVersionOf",
+    "relatedIdentifier": "10.1142/s0217732312300042",
+    "relatedIdentifierType": "DOI"
+   }
+  ],
+  "relatedItems": [],
+  "sizes": [],
+  "formats": [],
+  "version": "2",
+  "rightsList": [
+   {
+    "rights": "arXiv.org perpetual, non-exclusive license",
+    "rightsUri": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+   }
+  ],
+  "descriptions": [
+   {
+    "description": "Direct detection experiments are poised to detect dark matter in the form of weakly interacting massive particles (WIMPs). The signals expected in these experiments depend on the ultra-local WIMP density and velocity distribution. Firstly we review methods for modelling the dark matter distribution. We then discuss observational determinations of the local dark matter density, circular speed and escape speed and the results of numerical simulations of Milky Way-like dark matter halos. In each case we highlight the uncertainties and assumptions made. We then overview the resulting uncertainties in the signals expected in direct detection experiments, specifically the energy, time and direction dependence of the event rate. Finally we conclude by discussing techniques for handling the astrophysical uncertainties when interpreting data from direct detection experiments.",
+    "descriptionType": "Abstract"
+   },
+   {
+    "description": "20 pages, invited review to appear in MPLA, v2: minor changes",
+    "descriptionType": "Other"
+   }
+  ],
+  "geoLocations": [],
+  "fundingReferences": [],
+  "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjMvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC40ODU1MC9BUlhJVi4xMTEyLjA1MjQ8L2lkZW50aWZpZXI+CiAgPGFsdGVybmF0ZUlkZW50aWZpZXJzPgogICAgPGFsdGVybmF0ZUlkZW50aWZpZXIgYWx0ZXJuYXRlSWRlbnRpZmllclR5cGU9ImFyWGl2Ij4xMTEyLjA1MjQ8L2FsdGVybmF0ZUlkZW50aWZpZXI+CiAgPC9hbHRlcm5hdGVJZGVudGlmaWVycz4KICA8Y3JlYXRvcnM+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+R3JlZW4sIEFubmUgTS48L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkFubmUgTS48L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+R3JlZW48L2ZhbWlseU5hbWU+CiAgICA8L2NyZWF0b3I+CiAgPC9jcmVhdG9ycz4KICA8dGl0bGVzPgogICAgPHRpdGxlPkFzdHJvcGh5c2ljYWwgdW5jZXJ0YWludGllcyBvbiBkaXJlY3QgZGV0ZWN0aW9uIGV4cGVyaW1lbnRzPC90aXRsZT4KICA8L3RpdGxlcz4KICA8cHVibGlzaGVyPmFyWGl2PC9wdWJsaXNoZXI+CiAgPHB1YmxpY2F0aW9uWWVhcj4yMDExPC9wdWJsaWNhdGlvblllYXI+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3QgeG1sOmxhbmc9ImVuIiBzdWJqZWN0U2NoZW1lPSJhclhpdiI+Q29zbW9sb2d5IGFuZCBOb25nYWxhY3RpYyBBc3Ryb3BoeXNpY3MgKGFzdHJvLXBoLkNPKTwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHhtbDpsYW5nPSJlbiIgc3ViamVjdFNjaGVtZT0iYXJYaXYiPkhpZ2ggRW5lcmd5IFBoeXNpY3MgLSBQaGVub21lbm9sb2d5IChoZXAtcGgpPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iRmllbGRzIG9mIFNjaWVuY2UgYW5kIFRlY2hub2xvZ3kgKEZPUykiPkZPUzogUGh5c2ljYWwgc2NpZW5jZXM8L3N1YmplY3Q+CiAgPC9zdWJqZWN0cz4KICA8ZGF0ZXM+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iU3VibWl0dGVkIiBkYXRlSW5mb3JtYXRpb249InYxIj4yMDExLTEyLTAyVDE4OjAxOjM5WjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJVcGRhdGVkIiBkYXRlSW5mb3JtYXRpb249InYxIj4yMDExLTEyLTA1VDAxOjAzOjM3WjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJTdWJtaXR0ZWQiIGRhdGVJbmZvcm1hdGlvbj0idjIiPjIwMTItMDEtMTBUMTI6MDY6MDhaPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlVwZGF0ZWQiIGRhdGVJbmZvcm1hdGlvbj0idjIiPjIwMTItMDItMTRUMDE6MDM6NDVaPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IkF2YWlsYWJsZSIgZGF0ZUluZm9ybWF0aW9uPSJ2MSI+MjAxMS0xMjwvZGF0ZT4KICA8L2RhdGVzPgogIDxyZXNvdXJjZVR5cGUgcmVzb3VyY2VUeXBlR2VuZXJhbD0iVGV4dCI+QXJ0aWNsZTwvcmVzb3VyY2VUeXBlPgogIDxyZWxhdGVkSWRlbnRpZmllcnM+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJET0kiIHJlbGF0aW9uVHlwZT0iSXNWZXJzaW9uT2YiPjEwLjExNDIvUzAyMTc3MzIzMTIzMDAwNDI8L3JlbGF0ZWRJZGVudGlmaWVyPgogIDwvcmVsYXRlZElkZW50aWZpZXJzPgogIDx2ZXJzaW9uPjI8L3ZlcnNpb24+CiAgPHJpZ2h0c0xpc3Q+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaHR0cDovL2FyeGl2Lm9yZy9saWNlbnNlcy9ub25leGNsdXNpdmUtZGlzdHJpYi8xLjAvIj5hclhpdi5vcmcgcGVycGV0dWFsLCBub24tZXhjbHVzaXZlIGxpY2Vuc2U8L3JpZ2h0cz4KICA8L3JpZ2h0c0xpc3Q+CiAgPGRlc2NyaXB0aW9ucz4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9IkFic3RyYWN0Ij5EaXJlY3QgZGV0ZWN0aW9uIGV4cGVyaW1lbnRzIGFyZSBwb2lzZWQgdG8gZGV0ZWN0IGRhcmsgbWF0dGVyIGluIHRoZSBmb3JtIG9mIHdlYWtseSBpbnRlcmFjdGluZyBtYXNzaXZlIHBhcnRpY2xlcyAoV0lNUHMpLiBUaGUgc2lnbmFscyBleHBlY3RlZCBpbiB0aGVzZSBleHBlcmltZW50cyBkZXBlbmQgb24gdGhlIHVsdHJhLWxvY2FsIFdJTVAgZGVuc2l0eSBhbmQgdmVsb2NpdHkgZGlzdHJpYnV0aW9uLiBGaXJzdGx5IHdlIHJldmlldyBtZXRob2RzIGZvciBtb2RlbGxpbmcgdGhlIGRhcmsgbWF0dGVyIGRpc3RyaWJ1dGlvbi4gV2UgdGhlbiBkaXNjdXNzIG9ic2VydmF0aW9uYWwgZGV0ZXJtaW5hdGlvbnMgb2YgdGhlIGxvY2FsIGRhcmsgbWF0dGVyIGRlbnNpdHksIGNpcmN1bGFyIHNwZWVkIGFuZCBlc2NhcGUgc3BlZWQgYW5kIHRoZSByZXN1bHRzIG9mIG51bWVyaWNhbCBzaW11bGF0aW9ucyBvZiBNaWxreSBXYXktbGlrZSBkYXJrIG1hdHRlciBoYWxvcy4gSW4gZWFjaCBjYXNlIHdlIGhpZ2hsaWdodCB0aGUgdW5jZXJ0YWludGllcyBhbmQgYXNzdW1wdGlvbnMgbWFkZS4gV2UgdGhlbiBvdmVydmlldyB0aGUgcmVzdWx0aW5nIHVuY2VydGFpbnRpZXMgaW4gdGhlIHNpZ25hbHMgZXhwZWN0ZWQgaW4gZGlyZWN0IGRldGVjdGlvbiBleHBlcmltZW50cywgc3BlY2lmaWNhbGx5IHRoZSBlbmVyZ3ksIHRpbWUgYW5kIGRpcmVjdGlvbiBkZXBlbmRlbmNlIG9mIHRoZSBldmVudCByYXRlLiBGaW5hbGx5IHdlIGNvbmNsdWRlIGJ5IGRpc2N1c3NpbmcgdGVjaG5pcXVlcyBmb3IgaGFuZGxpbmcgdGhlIGFzdHJvcGh5c2ljYWwgdW5jZXJ0YWludGllcyB3aGVuIGludGVycHJldGluZyBkYXRhIGZyb20gZGlyZWN0IGRldGVjdGlvbiBleHBlcmltZW50cy48L2Rlc2NyaXB0aW9uPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iT3RoZXIiPjIwIHBhZ2VzLCBpbnZpdGVkIHJldmlldyB0byBhcHBlYXIgaW4gTVBMQSwgdjI6IG1pbm9yIGNoYW5nZXM8L2Rlc2NyaXB0aW9uPgogIDwvZGVzY3JpcHRpb25zPgo8L3Jlc291cmNlPg==",
+  "url": "https://arxiv.org/abs/1112.0524",
+  "contentUrl": null,
+  "metadataVersion": 0,
+  "schemaVersion": "http://datacite.org/schema/kernel-4",
+  "source": "mds",
+  "isActive": true,
+  "state": "findable",
+  "reason": null,
+  "viewCount": 0,
+  "viewsOverTime": [],
+  "downloadCount": 0,
+  "downloadsOverTime": [],
+  "referenceCount": 0,
+  "citationCount": 0,
+  "citationsOverTime": [],
+  "partCount": 0,
+  "partOfCount": 0,
+  "versionCount": 0,
+  "versionOfCount": 0,
+  "created": "2022-03-12T23:48:56.000Z",
+  "registered": "2022-03-12T23:48:56.000Z",
+  "published": "2011",
+  "updated": "2022-03-12T23:48:57.000Z"
+ },
+ {
+  "doi": "10.48550/arxiv.1901.02781",
+  "prefix": "10.48550",
+  "suffix": "arxiv.1901.02781",
+  "identifiers": [
+   {
+    "identifier": "1901.02781",
+    "identifierType": "arXiv"
+   }
+  ],
+  "alternateIdentifiers": [
+   {
+    "alternateIdentifierType": "arXiv",
+    "alternateIdentifier": "1901.02781"
+   }
+  ],
+  "creators": [
+   {
+    "name": "Throm, Maxwell",
+    "nameType": "Personal",
+    "givenName": "Maxwell",
+    "familyName": "Throm",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Thornberry, Reagan",
+    "nameType": "Personal",
+    "givenName": "Reagan",
+    "familyName": "Thornberry",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Killough, John",
+    "nameType": "Personal",
+    "givenName": "John",
+    "familyName": "Killough",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Sun, Brian",
+    "nameType": "Personal",
+    "givenName": "Brian",
+    "familyName": "Sun",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Abdulla, Gentill",
+    "nameType": "Personal",
+    "givenName": "Gentill",
+    "familyName": "Abdulla",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Allen, Roland E.",
+    "nameType": "Personal",
+    "givenName": "Roland E.",
+    "familyName": "Allen",
+    "affiliation": [],
+    "nameIdentifiers": []
+   }
+  ],
+  "titles": [
+   {
+    "title": "Two natural scenarios for dark matter particles coexisting with supersymmetry"
+   }
+  ],
+  "publisher": "arXiv",
+  "container": {},
+  "publicationYear": 2019,
+  "subjects": [
+   {
+    "lang": "en",
+    "subject": "High Energy Physics - Phenomenology (hep-ph)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   }
+  ],
+  "contributors": [],
+  "dates": [
+   {
+    "date": "2019-01-04T22:26:22Z",
+    "dateType": "Submitted",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2019-02-20T14:46:48Z",
+    "dateType": "Updated",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2019-01",
+    "dateType": "Available",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2019",
+    "dateType": "Issued"
+   }
+  ],
+  "language": null,
+  "types": {
+   "ris": "RPRT",
+   "bibtex": "article",
+   "citeproc": "article-journal",
+   "schemaOrg": "ScholarlyArticle",
+   "resourceType": "Article",
+   "resourceTypeGeneral": "Text"
+  },
+  "relatedIdentifiers": [
+   {
+    "relationType": "IsVersionOf",
+    "relatedIdentifier": "10.1142/s0217732319300015",
+    "relatedIdentifierType": "DOI"
+   }
+  ],
+  "relatedItems": [],
+  "sizes": [],
+  "formats": [],
+  "version": "1",
+  "rightsList": [
+   {
+    "rights": "arXiv.org perpetual, non-exclusive license",
+    "rightsUri": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+   }
+  ],
+  "descriptions": [
+   {
+    "description": "We describe two natural scenarios in which both dark matter WIMPs (weakly interacting massive particles) and a variety of supersymmetric partners should be discovered in the foreseeable future. In the first scenario, the WIMPs are neutralinos, but they are only one component of the dark matter, which is dominantly composed of other relic particles such as axions. (This is the multicomponent model of Baer, Barger, Sengupta, and Tata.) In the second scenario, the WIMPs result from an extended Higgs sector and may be the only dark matter component. In either scenario, both the dark matter WIMP and a plethora of other neutral and charged particles await discovery at many experimental facilities. The new particles in the second scenario have far weaker cross-sections for direct and indirect detection via their gauge interactions, which are either momentum-dependent or second-order. However, as we point out here, they should have much stronger interactions via the Higgs. We estimate that their interactions with fermions will then be comparable to (although not equal to) those of neutralinos with a corresponding Higgs interaction. It follows that these newly proposed dark matter particles should be within reach of emerging and proposed facilities for direct, indirect, and collider-based detection.",
+    "descriptionType": "Abstract"
+   },
+   {
+    "description": "7 pages, to be published in Modern Physics Letters A",
+    "descriptionType": "Other"
+   }
+  ],
+  "geoLocations": [],
+  "fundingReferences": [],
+  "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjMvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC40ODU1MC9BUlhJVi4xOTAxLjAyNzgxPC9pZGVudGlmaWVyPgogIDxhbHRlcm5hdGVJZGVudGlmaWVycz4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJhclhpdiI+MTkwMS4wMjc4MTwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICA8L2FsdGVybmF0ZUlkZW50aWZpZXJzPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5UaHJvbSwgTWF4d2VsbDwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+TWF4d2VsbDwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5UaHJvbTwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5UaG9ybmJlcnJ5LCBSZWFnYW48L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPlJlYWdhbjwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5UaG9ybmJlcnJ5PC9mYW1pbHlOYW1lPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPktpbGxvdWdoLCBKb2huPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5Kb2huPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPktpbGxvdWdoPC9mYW1pbHlOYW1lPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPlN1biwgQnJpYW48L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkJyaWFuPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPlN1bjwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5BYmR1bGxhLCBHZW50aWxsPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5HZW50aWxsPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkFiZHVsbGE8L2ZhbWlseU5hbWU+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+QWxsZW4sIFJvbGFuZCBFLjwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+Um9sYW5kIEUuPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkFsbGVuPC9mYW1pbHlOYW1lPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZT5Ud28gbmF0dXJhbCBzY2VuYXJpb3MgZm9yIGRhcmsgbWF0dGVyIHBhcnRpY2xlcyBjb2V4aXN0aW5nIHdpdGggc3VwZXJzeW1tZXRyeTwvdGl0bGU+CiAgPC90aXRsZXM+CiAgPHB1Ymxpc2hlcj5hclhpdjwvcHVibGlzaGVyPgogIDxwdWJsaWNhdGlvblllYXI+MjAxOTwvcHVibGljYXRpb25ZZWFyPgogIDxzdWJqZWN0cz4KICAgIDxzdWJqZWN0IHhtbDpsYW5nPSJlbiIgc3ViamVjdFNjaGVtZT0iYXJYaXYiPkhpZ2ggRW5lcmd5IFBoeXNpY3MgLSBQaGVub21lbm9sb2d5IChoZXAtcGgpPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iRmllbGRzIG9mIFNjaWVuY2UgYW5kIFRlY2hub2xvZ3kgKEZPUykiPkZPUzogUGh5c2ljYWwgc2NpZW5jZXM8L3N1YmplY3Q+CiAgPC9zdWJqZWN0cz4KICA8ZGF0ZXM+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iU3VibWl0dGVkIiBkYXRlSW5mb3JtYXRpb249InYxIj4yMDE5LTAxLTA0VDIyOjI2OjIyWjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJVcGRhdGVkIiBkYXRlSW5mb3JtYXRpb249InYxIj4yMDE5LTAyLTIwVDE0OjQ2OjQ4WjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJBdmFpbGFibGUiIGRhdGVJbmZvcm1hdGlvbj0idjEiPjIwMTktMDE8L2RhdGU+CiAgPC9kYXRlcz4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IlRleHQiPkFydGljbGU8L3Jlc291cmNlVHlwZT4KICA8cmVsYXRlZElkZW50aWZpZXJzPgogICAgPHJlbGF0ZWRJZGVudGlmaWVyIHJlbGF0ZWRJZGVudGlmaWVyVHlwZT0iRE9JIiByZWxhdGlvblR5cGU9IklzVmVyc2lvbk9mIj4xMC4xMTQyL1MwMjE3NzMyMzE5MzAwMDE1PC9yZWxhdGVkSWRlbnRpZmllcj4KICA8L3JlbGF0ZWRJZGVudGlmaWVycz4KICA8dmVyc2lvbj4xPC92ZXJzaW9uPgogIDxyaWdodHNMaXN0PgogICAgPHJpZ2h0cyByaWdodHNVUkk9Imh0dHA6Ly9hcnhpdi5vcmcvbGljZW5zZXMvbm9uZXhjbHVzaXZlLWRpc3RyaWIvMS4wLyI+YXJYaXYub3JnIHBlcnBldHVhbCwgbm9uLWV4Y2x1c2l2ZSBsaWNlbnNlPC9yaWdodHM+CiAgPC9yaWdodHNMaXN0PgogIDxkZXNjcmlwdGlvbnM+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+V2UgZGVzY3JpYmUgdHdvIG5hdHVyYWwgc2NlbmFyaW9zIGluIHdoaWNoIGJvdGggZGFyayBtYXR0ZXIgV0lNUHMgKHdlYWtseSBpbnRlcmFjdGluZyBtYXNzaXZlIHBhcnRpY2xlcykgYW5kIGEgdmFyaWV0eSBvZiBzdXBlcnN5bW1ldHJpYyBwYXJ0bmVycyBzaG91bGQgYmUgZGlzY292ZXJlZCBpbiB0aGUgZm9yZXNlZWFibGUgZnV0dXJlLiBJbiB0aGUgZmlyc3Qgc2NlbmFyaW8sIHRoZSBXSU1QcyBhcmUgbmV1dHJhbGlub3MsIGJ1dCB0aGV5IGFyZSBvbmx5IG9uZSBjb21wb25lbnQgb2YgdGhlIGRhcmsgbWF0dGVyLCB3aGljaCBpcyBkb21pbmFudGx5IGNvbXBvc2VkIG9mIG90aGVyIHJlbGljIHBhcnRpY2xlcyBzdWNoIGFzIGF4aW9ucy4gKFRoaXMgaXMgdGhlIG11bHRpY29tcG9uZW50IG1vZGVsIG9mIEJhZXIsIEJhcmdlciwgU2VuZ3VwdGEsIGFuZCBUYXRhLikgSW4gdGhlIHNlY29uZCBzY2VuYXJpbywgdGhlIFdJTVBzIHJlc3VsdCBmcm9tIGFuIGV4dGVuZGVkIEhpZ2dzIHNlY3RvciBhbmQgbWF5IGJlIHRoZSBvbmx5IGRhcmsgbWF0dGVyIGNvbXBvbmVudC4gSW4gZWl0aGVyIHNjZW5hcmlvLCBib3RoIHRoZSBkYXJrIG1hdHRlciBXSU1QIGFuZCBhIHBsZXRob3JhIG9mIG90aGVyIG5ldXRyYWwgYW5kIGNoYXJnZWQgcGFydGljbGVzIGF3YWl0IGRpc2NvdmVyeSBhdCBtYW55IGV4cGVyaW1lbnRhbCBmYWNpbGl0aWVzLiBUaGUgbmV3IHBhcnRpY2xlcyBpbiB0aGUgc2Vjb25kIHNjZW5hcmlvIGhhdmUgZmFyIHdlYWtlciBjcm9zcy1zZWN0aW9ucyBmb3IgZGlyZWN0IGFuZCBpbmRpcmVjdCBkZXRlY3Rpb24gdmlhIHRoZWlyIGdhdWdlIGludGVyYWN0aW9ucywgd2hpY2ggYXJlIGVpdGhlciBtb21lbnR1bS1kZXBlbmRlbnQgb3Igc2Vjb25kLW9yZGVyLiBIb3dldmVyLCBhcyB3ZSBwb2ludCBvdXQgaGVyZSwgdGhleSBzaG91bGQgaGF2ZSBtdWNoIHN0cm9uZ2VyIGludGVyYWN0aW9ucyB2aWEgdGhlIEhpZ2dzLiBXZSBlc3RpbWF0ZSB0aGF0IHRoZWlyIGludGVyYWN0aW9ucyB3aXRoIGZlcm1pb25zIHdpbGwgdGhlbiBiZSBjb21wYXJhYmxlIHRvIChhbHRob3VnaCBub3QgZXF1YWwgdG8pIHRob3NlIG9mIG5ldXRyYWxpbm9zIHdpdGggYSBjb3JyZXNwb25kaW5nIEhpZ2dzIGludGVyYWN0aW9uLiBJdCBmb2xsb3dzIHRoYXQgdGhlc2UgbmV3bHkgcHJvcG9zZWQgZGFyayBtYXR0ZXIgcGFydGljbGVzIHNob3VsZCBiZSB3aXRoaW4gcmVhY2ggb2YgZW1lcmdpbmcgYW5kIHByb3Bvc2VkIGZhY2lsaXRpZXMgZm9yIGRpcmVjdCwgaW5kaXJlY3QsIGFuZCBjb2xsaWRlci1iYXNlZCBkZXRlY3Rpb24uPC9kZXNjcmlwdGlvbj4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9Ik90aGVyIj43IHBhZ2VzLCB0byBiZSBwdWJsaXNoZWQgaW4gTW9kZXJuIFBoeXNpY3MgTGV0dGVycyBBPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KPC9yZXNvdXJjZT4=",
+  "url": "https://arxiv.org/abs/1901.02781",
+  "contentUrl": null,
+  "metadataVersion": 0,
+  "schemaVersion": "http://datacite.org/schema/kernel-4",
+  "source": "mds",
+  "isActive": true,
+  "state": "findable",
+  "reason": null,
+  "viewCount": 0,
+  "viewsOverTime": [],
+  "downloadCount": 0,
+  "downloadsOverTime": [],
+  "referenceCount": 0,
+  "citationCount": 0,
+  "citationsOverTime": [],
+  "partCount": 0,
+  "partOfCount": 0,
+  "versionCount": 0,
+  "versionOfCount": 0,
+  "created": "2022-03-01T03:44:26.000Z",
+  "registered": "2022-03-01T03:44:27.000Z",
+  "published": "2019",
+  "updated": "2022-03-01T03:44:27.000Z"
+ },
+ {
+  "doi": "10.48550/arxiv.1705.00028",
+  "prefix": "10.48550",
+  "suffix": "arxiv.1705.00028",
+  "identifiers": [
+   {
+    "identifier": "1705.00028",
+    "identifierType": "arXiv"
+   }
+  ],
+  "alternateIdentifiers": [
+   {
+    "alternateIdentifierType": "arXiv",
+    "alternateIdentifier": "1705.00028"
+   }
+  ],
+  "creators": [
+   {
+    "name": "Davoudiasl, Hooman",
+    "nameType": "Personal",
+    "givenName": "Hooman",
+    "familyName": "Davoudiasl",
+    "affiliation": [],
+    "nameIdentifiers": []
+   }
+  ],
+  "titles": [
+   {
+    "title": "Dark matter repulsion could thwart direct detection"
+   }
+  ],
+  "publisher": "arXiv",
+  "container": {},
+  "publicationYear": 2017,
+  "subjects": [
+   {
+    "lang": "en",
+    "subject": "High Energy Physics - Phenomenology (hep-ph)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "lang": "en",
+    "subject": "Cosmology and Nongalactic Astrophysics (astro-ph.CO)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   }
+  ],
+  "contributors": [],
+  "dates": [
+   {
+    "date": "2017-04-28T18:27:48Z",
+    "dateType": "Submitted",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2017-11-29T14:34:10Z",
+    "dateType": "Updated",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2018-01-27T18:54:28Z",
+    "dateType": "Submitted",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2018-02-07T14:32:20Z",
+    "dateType": "Updated",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2017-05",
+    "dateType": "Available",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2017",
+    "dateType": "Issued"
+   }
+  ],
+  "language": null,
+  "types": {
+   "ris": "RPRT",
+   "bibtex": "article",
+   "citeproc": "article-journal",
+   "schemaOrg": "ScholarlyArticle",
+   "resourceType": "Article",
+   "resourceTypeGeneral": "Text"
+  },
+  "relatedIdentifiers": [
+   {
+    "relationType": "IsVersionOf",
+    "relatedIdentifier": "10.1103/physrevd.96.095019",
+    "relatedIdentifierType": "DOI"
+   }
+  ],
+  "relatedItems": [],
+  "sizes": [],
+  "formats": [],
+  "version": "2",
+  "rightsList": [
+   {
+    "rights": "arXiv.org perpetual, non-exclusive license",
+    "rightsUri": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+   }
+  ],
+  "descriptions": [
+   {
+    "description": "We consider a feeble repulsive interaction between ordinary matter and dark matter, with a range similar to or larger than the size of the Earth. Dark matter can thus be repelled from the Earth, leading to null results in direct detection experiments, regardless of the strength of the short-distance interactions of dark matter with atoms. Generically, such a repulsive force would not allow trapping of dark matter inside astronomical bodies. In this scenario, accelerator-based experiments may furnish the only robust signals of asymmetric dark matter models, which typically lack indirect signals from self-annihilation. Some of the variants of our hypothesis are also briefly discussed.",
+    "descriptionType": "Abstract"
+   },
+   {
+    "description": "Revtex 4, 6 pages, version published in PRD",
+    "descriptionType": "Other"
+   }
+  ],
+  "geoLocations": [],
+  "fundingReferences": [],
+  "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjMvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC40ODU1MC9BUlhJVi4xNzA1LjAwMDI4PC9pZGVudGlmaWVyPgogIDxhbHRlcm5hdGVJZGVudGlmaWVycz4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJhclhpdiI+MTcwNS4wMDAyODwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICA8L2FsdGVybmF0ZUlkZW50aWZpZXJzPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5EYXZvdWRpYXNsLCBIb29tYW48L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkhvb21hbjwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5EYXZvdWRpYXNsPC9mYW1pbHlOYW1lPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZT5EYXJrIG1hdHRlciByZXB1bHNpb24gY291bGQgdGh3YXJ0IGRpcmVjdCBkZXRlY3Rpb248L3RpdGxlPgogIDwvdGl0bGVzPgogIDxwdWJsaXNoZXI+YXJYaXY8L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMTc8L3B1YmxpY2F0aW9uWWVhcj4KICA8c3ViamVjdHM+CiAgICA8c3ViamVjdCB4bWw6bGFuZz0iZW4iIHN1YmplY3RTY2hlbWU9ImFyWGl2Ij5IaWdoIEVuZXJneSBQaHlzaWNzIC0gUGhlbm9tZW5vbG9neSAoaGVwLXBoKTwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHhtbDpsYW5nPSJlbiIgc3ViamVjdFNjaGVtZT0iYXJYaXYiPkNvc21vbG9neSBhbmQgTm9uZ2FsYWN0aWMgQXN0cm9waHlzaWNzIChhc3Ryby1waC5DTyk8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJGaWVsZHMgb2YgU2NpZW5jZSBhbmQgVGVjaG5vbG9neSAoRk9TKSI+Rk9TOiBQaHlzaWNhbCBzY2llbmNlczwvc3ViamVjdD4KICA8L3N1YmplY3RzPgogIDxkYXRlcz4KICAgIDxkYXRlIGRhdGVUeXBlPSJTdWJtaXR0ZWQiIGRhdGVJbmZvcm1hdGlvbj0idjEiPjIwMTctMDQtMjhUMTg6Mjc6NDhaPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlVwZGF0ZWQiIGRhdGVJbmZvcm1hdGlvbj0idjEiPjIwMTctMTEtMjlUMTQ6MzQ6MTBaPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlN1Ym1pdHRlZCIgZGF0ZUluZm9ybWF0aW9uPSJ2MiI+MjAxOC0wMS0yN1QxODo1NDoyOFo8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iVXBkYXRlZCIgZGF0ZUluZm9ybWF0aW9uPSJ2MiI+MjAxOC0wMi0wN1QxNDozMjoyMFo8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iQXZhaWxhYmxlIiBkYXRlSW5mb3JtYXRpb249InYxIj4yMDE3LTA1PC9kYXRlPgogIDwvZGF0ZXM+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJUZXh0Ij5BcnRpY2xlPC9yZXNvdXJjZVR5cGU+CiAgPHJlbGF0ZWRJZGVudGlmaWVycz4KICAgIDxyZWxhdGVkSWRlbnRpZmllciByZWxhdGVkSWRlbnRpZmllclR5cGU9IkRPSSIgcmVsYXRpb25UeXBlPSJJc1ZlcnNpb25PZiI+MTAuMTEwMy9QaHlzUmV2RC45Ni4wOTUwMTk8L3JlbGF0ZWRJZGVudGlmaWVyPgogIDwvcmVsYXRlZElkZW50aWZpZXJzPgogIDx2ZXJzaW9uPjI8L3ZlcnNpb24+CiAgPHJpZ2h0c0xpc3Q+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaHR0cDovL2FyeGl2Lm9yZy9saWNlbnNlcy9ub25leGNsdXNpdmUtZGlzdHJpYi8xLjAvIj5hclhpdi5vcmcgcGVycGV0dWFsLCBub24tZXhjbHVzaXZlIGxpY2Vuc2U8L3JpZ2h0cz4KICA8L3JpZ2h0c0xpc3Q+CiAgPGRlc2NyaXB0aW9ucz4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9IkFic3RyYWN0Ij5XZSBjb25zaWRlciBhIGZlZWJsZSByZXB1bHNpdmUgaW50ZXJhY3Rpb24gYmV0d2VlbiBvcmRpbmFyeSBtYXR0ZXIgYW5kIGRhcmsgbWF0dGVyLCB3aXRoIGEgcmFuZ2Ugc2ltaWxhciB0byBvciBsYXJnZXIgdGhhbiB0aGUgc2l6ZSBvZiB0aGUgRWFydGguIERhcmsgbWF0dGVyIGNhbiB0aHVzIGJlIHJlcGVsbGVkIGZyb20gdGhlIEVhcnRoLCBsZWFkaW5nIHRvIG51bGwgcmVzdWx0cyBpbiBkaXJlY3QgZGV0ZWN0aW9uIGV4cGVyaW1lbnRzLCByZWdhcmRsZXNzIG9mIHRoZSBzdHJlbmd0aCBvZiB0aGUgc2hvcnQtZGlzdGFuY2UgaW50ZXJhY3Rpb25zIG9mIGRhcmsgbWF0dGVyIHdpdGggYXRvbXMuIEdlbmVyaWNhbGx5LCBzdWNoIGEgcmVwdWxzaXZlIGZvcmNlIHdvdWxkIG5vdCBhbGxvdyB0cmFwcGluZyBvZiBkYXJrIG1hdHRlciBpbnNpZGUgYXN0cm9ub21pY2FsIGJvZGllcy4gSW4gdGhpcyBzY2VuYXJpbywgYWNjZWxlcmF0b3ItYmFzZWQgZXhwZXJpbWVudHMgbWF5IGZ1cm5pc2ggdGhlIG9ubHkgcm9idXN0IHNpZ25hbHMgb2YgYXN5bW1ldHJpYyBkYXJrIG1hdHRlciBtb2RlbHMsIHdoaWNoIHR5cGljYWxseSBsYWNrIGluZGlyZWN0IHNpZ25hbHMgZnJvbSBzZWxmLWFubmloaWxhdGlvbi4gU29tZSBvZiB0aGUgdmFyaWFudHMgb2Ygb3VyIGh5cG90aGVzaXMgYXJlIGFsc28gYnJpZWZseSBkaXNjdXNzZWQuPC9kZXNjcmlwdGlvbj4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9Ik90aGVyIj5SZXZ0ZXggNCwgNiBwYWdlcywgdmVyc2lvbiBwdWJsaXNoZWQgaW4gUFJEPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KPC9yZXNvdXJjZT4=",
+  "url": "https://arxiv.org/abs/1705.00028",
+  "contentUrl": null,
+  "metadataVersion": 0,
+  "schemaVersion": "http://datacite.org/schema/kernel-4",
+  "source": "mds",
+  "isActive": true,
+  "state": "findable",
+  "reason": null,
+  "viewCount": 0,
+  "viewsOverTime": [],
+  "downloadCount": 0,
+  "downloadsOverTime": [],
+  "referenceCount": 0,
+  "citationCount": 0,
+  "citationsOverTime": [],
+  "partCount": 0,
+  "partOfCount": 0,
+  "versionCount": 0,
+  "versionOfCount": 0,
+  "created": "2022-03-05T02:51:55.000Z",
+  "registered": "2022-03-05T02:51:56.000Z",
+  "published": "2017",
+  "updated": "2022-03-05T02:51:56.000Z"
+ },
+ {
+  "doi": "10.48550/arxiv.1307.8120",
+  "prefix": "10.48550",
+  "suffix": "arxiv.1307.8120",
+  "identifiers": [
+   {
+    "identifier": "1307.8120",
+    "identifierType": "arXiv"
+   }
+  ],
+  "alternateIdentifiers": [
+   {
+    "alternateIdentifierType": "arXiv",
+    "alternateIdentifier": "1307.8120"
+   }
+  ],
+  "creators": [
+   {
+    "name": "Chang, Spencer",
+    "nameType": "Personal",
+    "givenName": "Spencer",
+    "familyName": "Chang",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Edezhath, Ralph",
+    "nameType": "Personal",
+    "givenName": "Ralph",
+    "familyName": "Edezhath",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Hutchinson, Jeffrey",
+    "nameType": "Personal",
+    "givenName": "Jeffrey",
+    "familyName": "Hutchinson",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Luty, Markus",
+    "nameType": "Personal",
+    "givenName": "Markus",
+    "familyName": "Luty",
+    "affiliation": [],
+    "nameIdentifiers": []
+   }
+  ],
+  "titles": [
+   {
+    "title": "Effective WIMPs"
+   }
+  ],
+  "publisher": "arXiv",
+  "container": {},
+  "publicationYear": 2013,
+  "subjects": [
+   {
+    "lang": "en",
+    "subject": "High Energy Physics - Phenomenology (hep-ph)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "lang": "en",
+    "subject": "High Energy Astrophysical Phenomena (astro-ph.HE)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "lang": "en",
+    "subject": "High Energy Physics - Experiment (hep-ex)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   }
+  ],
+  "contributors": [],
+  "dates": [
+   {
+    "date": "2013-07-30T20:00:03Z",
+    "dateType": "Submitted",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2014-01-22T14:29:41Z",
+    "dateType": "Updated",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2013-07",
+    "dateType": "Available",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2013",
+    "dateType": "Issued"
+   }
+  ],
+  "language": null,
+  "types": {
+   "ris": "RPRT",
+   "bibtex": "article",
+   "citeproc": "article-journal",
+   "schemaOrg": "ScholarlyArticle",
+   "resourceType": "Article",
+   "resourceTypeGeneral": "Text"
+  },
+  "relatedIdentifiers": [
+   {
+    "relationType": "IsVersionOf",
+    "relatedIdentifier": "10.1103/physrevd.89.015011",
+    "relatedIdentifierType": "DOI"
+   }
+  ],
+  "relatedItems": [],
+  "sizes": [],
+  "formats": [],
+  "version": "1",
+  "rightsList": [
+   {
+    "rights": "arXiv.org perpetual, non-exclusive license",
+    "rightsUri": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+   }
+  ],
+  "descriptions": [
+   {
+    "description": "The 'WIMP miracle' for the relic abundance of thermal dark matter motivates weak scale dark matter with renormalizable couplings to standard model particles. We study minimal models with such couplings that explain dark matter as a thermal relic. The models contain a singlet dark matter particle with cubic renormalizable couplings between standard model particles and 'partner' particles with the same gauge quantum numbers as the standard model particle. The dark matter has spin 0, 1/2, or 1, and may or may not be its own antiparticle. Each model has 3 parameters: the masses of the dark matter and standard model partners, and the cubic coupling. Requiring the correct relic abundance gives a 2-dimensional parameter space where collider and direct detection constraints can be directly compared. We focus on the case of dark matter interactions with colored particles. We find that collider and direct detection searches are remarkably complementary for these models. Direct detection limits for the cases where the dark matter is not its own antiparticle require dark matter masses to be in the multi-TeV range, where they are extremely difficult to probe in collider experiments. The models where dark matter is its own antiparticle are strongly constrained by collider searches for monojet and jets + MET signals. These models are constrained by direct detection mainly near the limit where the dark matter and partner masses are nearly degenerate, where collider searches become more difficult.",
+    "descriptionType": "Abstract"
+   },
+   {
+    "description": "37 pages, 11 figures",
+    "descriptionType": "Other"
+   }
+  ],
+  "geoLocations": [],
+  "fundingReferences": [],
+  "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjMvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC40ODU1MC9BUlhJVi4xMzA3LjgxMjA8L2lkZW50aWZpZXI+CiAgPGFsdGVybmF0ZUlkZW50aWZpZXJzPgogICAgPGFsdGVybmF0ZUlkZW50aWZpZXIgYWx0ZXJuYXRlSWRlbnRpZmllclR5cGU9ImFyWGl2Ij4xMzA3LjgxMjA8L2FsdGVybmF0ZUlkZW50aWZpZXI+CiAgPC9hbHRlcm5hdGVJZGVudGlmaWVycz4KICA8Y3JlYXRvcnM+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+Q2hhbmcsIFNwZW5jZXI8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPlNwZW5jZXI8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+Q2hhbmc8L2ZhbWlseU5hbWU+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+RWRlemhhdGgsIFJhbHBoPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5SYWxwaDwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5FZGV6aGF0aDwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5IdXRjaGluc29uLCBKZWZmcmV5PC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5KZWZmcmV5PC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkh1dGNoaW5zb248L2ZhbWlseU5hbWU+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+THV0eSwgTWFya3VzPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5NYXJrdXM8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+THV0eTwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGU+RWZmZWN0aXZlIFdJTVBzPC90aXRsZT4KICA8L3RpdGxlcz4KICA8cHVibGlzaGVyPmFyWGl2PC9wdWJsaXNoZXI+CiAgPHB1YmxpY2F0aW9uWWVhcj4yMDEzPC9wdWJsaWNhdGlvblllYXI+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3QgeG1sOmxhbmc9ImVuIiBzdWJqZWN0U2NoZW1lPSJhclhpdiI+SGlnaCBFbmVyZ3kgUGh5c2ljcyAtIFBoZW5vbWVub2xvZ3kgKGhlcC1waCk8L3N1YmplY3Q+CiAgICA8c3ViamVjdCB4bWw6bGFuZz0iZW4iIHN1YmplY3RTY2hlbWU9ImFyWGl2Ij5IaWdoIEVuZXJneSBBc3Ryb3BoeXNpY2FsIFBoZW5vbWVuYSAoYXN0cm8tcGguSEUpPC9zdWJqZWN0PgogICAgPHN1YmplY3QgeG1sOmxhbmc9ImVuIiBzdWJqZWN0U2NoZW1lPSJhclhpdiI+SGlnaCBFbmVyZ3kgUGh5c2ljcyAtIEV4cGVyaW1lbnQgKGhlcC1leCk8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJGaWVsZHMgb2YgU2NpZW5jZSBhbmQgVGVjaG5vbG9neSAoRk9TKSI+Rk9TOiBQaHlzaWNhbCBzY2llbmNlczwvc3ViamVjdD4KICA8L3N1YmplY3RzPgogIDxkYXRlcz4KICAgIDxkYXRlIGRhdGVUeXBlPSJTdWJtaXR0ZWQiIGRhdGVJbmZvcm1hdGlvbj0idjEiPjIwMTMtMDctMzBUMjA6MDA6MDNaPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlVwZGF0ZWQiIGRhdGVJbmZvcm1hdGlvbj0idjEiPjIwMTQtMDEtMjJUMTQ6Mjk6NDFaPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IkF2YWlsYWJsZSIgZGF0ZUluZm9ybWF0aW9uPSJ2MSI+MjAxMy0wNzwvZGF0ZT4KICA8L2RhdGVzPgogIDxyZXNvdXJjZVR5cGUgcmVzb3VyY2VUeXBlR2VuZXJhbD0iVGV4dCI+QXJ0aWNsZTwvcmVzb3VyY2VUeXBlPgogIDxyZWxhdGVkSWRlbnRpZmllcnM+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJET0kiIHJlbGF0aW9uVHlwZT0iSXNWZXJzaW9uT2YiPjEwLjExMDMvUGh5c1JldkQuODkuMDE1MDExPC9yZWxhdGVkSWRlbnRpZmllcj4KICA8L3JlbGF0ZWRJZGVudGlmaWVycz4KICA8dmVyc2lvbj4xPC92ZXJzaW9uPgogIDxyaWdodHNMaXN0PgogICAgPHJpZ2h0cyByaWdodHNVUkk9Imh0dHA6Ly9hcnhpdi5vcmcvbGljZW5zZXMvbm9uZXhjbHVzaXZlLWRpc3RyaWIvMS4wLyI+YXJYaXYub3JnIHBlcnBldHVhbCwgbm9uLWV4Y2x1c2l2ZSBsaWNlbnNlPC9yaWdodHM+CiAgPC9yaWdodHNMaXN0PgogIDxkZXNjcmlwdGlvbnM+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+VGhlICdXSU1QIG1pcmFjbGUnIGZvciB0aGUgcmVsaWMgYWJ1bmRhbmNlIG9mIHRoZXJtYWwgZGFyayBtYXR0ZXIgbW90aXZhdGVzIHdlYWsgc2NhbGUgZGFyayBtYXR0ZXIgd2l0aCByZW5vcm1hbGl6YWJsZSBjb3VwbGluZ3MgdG8gc3RhbmRhcmQgbW9kZWwgcGFydGljbGVzLiBXZSBzdHVkeSBtaW5pbWFsIG1vZGVscyB3aXRoIHN1Y2ggY291cGxpbmdzIHRoYXQgZXhwbGFpbiBkYXJrIG1hdHRlciBhcyBhIHRoZXJtYWwgcmVsaWMuIFRoZSBtb2RlbHMgY29udGFpbiBhIHNpbmdsZXQgZGFyayBtYXR0ZXIgcGFydGljbGUgd2l0aCBjdWJpYyByZW5vcm1hbGl6YWJsZSBjb3VwbGluZ3MgYmV0d2VlbiBzdGFuZGFyZCBtb2RlbCBwYXJ0aWNsZXMgYW5kICdwYXJ0bmVyJyBwYXJ0aWNsZXMgd2l0aCB0aGUgc2FtZSBnYXVnZSBxdWFudHVtIG51bWJlcnMgYXMgdGhlIHN0YW5kYXJkIG1vZGVsIHBhcnRpY2xlLiBUaGUgZGFyayBtYXR0ZXIgaGFzIHNwaW4gMCwgMS8yLCBvciAxLCBhbmQgbWF5IG9yIG1heSBub3QgYmUgaXRzIG93biBhbnRpcGFydGljbGUuIEVhY2ggbW9kZWwgaGFzIDMgcGFyYW1ldGVyczogdGhlIG1hc3NlcyBvZiB0aGUgZGFyayBtYXR0ZXIgYW5kIHN0YW5kYXJkIG1vZGVsIHBhcnRuZXJzLCBhbmQgdGhlIGN1YmljIGNvdXBsaW5nLiBSZXF1aXJpbmcgdGhlIGNvcnJlY3QgcmVsaWMgYWJ1bmRhbmNlIGdpdmVzIGEgMi1kaW1lbnNpb25hbCBwYXJhbWV0ZXIgc3BhY2Ugd2hlcmUgY29sbGlkZXIgYW5kIGRpcmVjdCBkZXRlY3Rpb24gY29uc3RyYWludHMgY2FuIGJlIGRpcmVjdGx5IGNvbXBhcmVkLiBXZSBmb2N1cyBvbiB0aGUgY2FzZSBvZiBkYXJrIG1hdHRlciBpbnRlcmFjdGlvbnMgd2l0aCBjb2xvcmVkIHBhcnRpY2xlcy4gV2UgZmluZCB0aGF0IGNvbGxpZGVyIGFuZCBkaXJlY3QgZGV0ZWN0aW9uIHNlYXJjaGVzIGFyZSByZW1hcmthYmx5IGNvbXBsZW1lbnRhcnkgZm9yIHRoZXNlIG1vZGVscy4gRGlyZWN0IGRldGVjdGlvbiBsaW1pdHMgZm9yIHRoZSBjYXNlcyB3aGVyZSB0aGUgZGFyayBtYXR0ZXIgaXMgbm90IGl0cyBvd24gYW50aXBhcnRpY2xlIHJlcXVpcmUgZGFyayBtYXR0ZXIgbWFzc2VzIHRvIGJlIGluIHRoZSBtdWx0aS1UZVYgcmFuZ2UsIHdoZXJlIHRoZXkgYXJlIGV4dHJlbWVseSBkaWZmaWN1bHQgdG8gcHJvYmUgaW4gY29sbGlkZXIgZXhwZXJpbWVudHMuIFRoZSBtb2RlbHMgd2hlcmUgZGFyayBtYXR0ZXIgaXMgaXRzIG93biBhbnRpcGFydGljbGUgYXJlIHN0cm9uZ2x5IGNvbnN0cmFpbmVkIGJ5IGNvbGxpZGVyIHNlYXJjaGVzIGZvciBtb25vamV0IGFuZCBqZXRzICsgTUVUIHNpZ25hbHMuIFRoZXNlIG1vZGVscyBhcmUgY29uc3RyYWluZWQgYnkgZGlyZWN0IGRldGVjdGlvbiBtYWlubHkgbmVhciB0aGUgbGltaXQgd2hlcmUgdGhlIGRhcmsgbWF0dGVyIGFuZCBwYXJ0bmVyIG1hc3NlcyBhcmUgbmVhcmx5IGRlZ2VuZXJhdGUsIHdoZXJlIGNvbGxpZGVyIHNlYXJjaGVzIGJlY29tZSBtb3JlIGRpZmZpY3VsdC48L2Rlc2NyaXB0aW9uPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iT3RoZXIiPjM3IHBhZ2VzLCAxMSBmaWd1cmVzPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KPC9yZXNvdXJjZT4=",
+  "url": "https://arxiv.org/abs/1307.8120",
+  "contentUrl": null,
+  "metadataVersion": 0,
+  "schemaVersion": "http://datacite.org/schema/kernel-4",
+  "source": "mds",
+  "isActive": true,
+  "state": "findable",
+  "reason": null,
+  "viewCount": 0,
+  "viewsOverTime": [],
+  "downloadCount": 0,
+  "downloadsOverTime": [],
+  "referenceCount": 0,
+  "citationCount": 0,
+  "citationsOverTime": [],
+  "partCount": 0,
+  "partOfCount": 0,
+  "versionCount": 0,
+  "versionOfCount": 0,
+  "created": "2022-03-10T19:18:39.000Z",
+  "registered": "2022-03-10T19:18:40.000Z",
+  "published": "2013",
+  "updated": "2022-03-10T19:18:40.000Z"
+ },
+ {
+  "doi": "10.48550/arxiv.1207.6308",
+  "prefix": "10.48550",
+  "suffix": "arxiv.1207.6308",
+  "identifiers": [
+   {
+    "identifier": "1207.6308",
+    "identifierType": "arXiv"
+   }
+  ],
+  "alternateIdentifiers": [
+   {
+    "alternateIdentifierType": "arXiv",
+    "alternateIdentifier": "1207.6308"
+   }
+  ],
+  "creators": [
+   {
+    "name": "Guo, Gang",
+    "nameType": "Personal",
+    "givenName": "Gang",
+    "familyName": "Guo",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "He, Xiao-Gang",
+    "nameType": "Personal",
+    "givenName": "Xiao-Gang",
+    "familyName": "He",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Li, Guan-Nan",
+    "nameType": "Personal",
+    "givenName": "Guan-Nan",
+    "familyName": "Li",
+    "affiliation": [],
+    "nameIdentifiers": []
+   }
+  ],
+  "titles": [
+   {
+    "title": "Radiative Two Loop Inverse Seesaw and Dark Matter"
+   }
+  ],
+  "publisher": "arXiv",
+  "container": {},
+  "publicationYear": 2012,
+  "subjects": [
+   {
+    "lang": "en",
+    "subject": "High Energy Physics - Phenomenology (hep-ph)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "lang": "en",
+    "subject": "Cosmology and Nongalactic Astrophysics (astro-ph.CO)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "lang": "en",
+    "subject": "High Energy Physics - Experiment (hep-ex)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   }
+  ],
+  "contributors": [],
+  "dates": [
+   {
+    "date": "2012-07-26T15:55:13Z",
+    "dateType": "Submitted",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2012-07-27T00:04:50Z",
+    "dateType": "Updated",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2012-08-03T05:18:08Z",
+    "dateType": "Submitted",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2012-08-06T00:01:11Z",
+    "dateType": "Updated",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2012-09-06T04:43:11Z",
+    "dateType": "Submitted",
+    "dateInformation": "v3"
+   },
+   {
+    "date": "2015-06-05T17:14:57Z",
+    "dateType": "Updated",
+    "dateInformation": "v3"
+   },
+   {
+    "date": "2012-07",
+    "dateType": "Available",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2012",
+    "dateType": "Issued"
+   }
+  ],
+  "language": null,
+  "types": {
+   "ris": "RPRT",
+   "bibtex": "article",
+   "citeproc": "article-journal",
+   "schemaOrg": "ScholarlyArticle",
+   "resourceType": "Article",
+   "resourceTypeGeneral": "Text"
+  },
+  "relatedIdentifiers": [
+   {
+    "relationType": "IsVersionOf",
+    "relatedIdentifier": "10.1007/jhep10(2012)044",
+    "relatedIdentifierType": "DOI"
+   }
+  ],
+  "relatedItems": [],
+  "sizes": [],
+  "formats": [],
+  "version": "3",
+  "rightsList": [
+   {
+    "rights": "arXiv.org perpetual, non-exclusive license",
+    "rightsUri": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+   }
+  ],
+  "descriptions": [
+   {
+    "description": "Seesaw mechanism provides a natural explanation of light neutrino masses through suppression of heavy seesaw scale. In inverse seesaw models the seesaw scale can be much lower than that in the usual seesaw models. If terms inducing seesaw masses are further induced by loop corrections, the seesaw scale can be lowered to be in the range probed by experiments at the LHC without fine tuning. In this paper we construct models in which inverse seesaw neutrino masses are generated at two loop level. These models also naturally have dark matter candidates. Although the recent data from Xenon100 put stringent constraint on the models, they can be consistent with data on neutrino masses, mixing, dark matter relic density and direct detection. These models also have some interesting experimental signatures for collider and flavor physics.",
+    "descriptionType": "Abstract"
+   },
+   {
+    "description": "RevTex 14 pages 3 figures. Several references added",
+    "descriptionType": "Other"
+   }
+  ],
+  "geoLocations": [],
+  "fundingReferences": [],
+  "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjMvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC40ODU1MC9BUlhJVi4xMjA3LjYzMDg8L2lkZW50aWZpZXI+CiAgPGFsdGVybmF0ZUlkZW50aWZpZXJzPgogICAgPGFsdGVybmF0ZUlkZW50aWZpZXIgYWx0ZXJuYXRlSWRlbnRpZmllclR5cGU9ImFyWGl2Ij4xMjA3LjYzMDg8L2FsdGVybmF0ZUlkZW50aWZpZXI+CiAgPC9hbHRlcm5hdGVJZGVudGlmaWVycz4KICA8Y3JlYXRvcnM+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+R3VvLCBHYW5nPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5HYW5nPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkd1bzwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5IZSwgWGlhby1HYW5nPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5YaWFvLUdhbmc8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+SGU8L2ZhbWlseU5hbWU+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+TGksIEd1YW4tTmFuPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5HdWFuLU5hbjwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5MaTwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGU+UmFkaWF0aXZlIFR3byBMb29wIEludmVyc2UgU2Vlc2F3IGFuZCBEYXJrIE1hdHRlcjwvdGl0bGU+CiAgPC90aXRsZXM+CiAgPHB1Ymxpc2hlcj5hclhpdjwvcHVibGlzaGVyPgogIDxwdWJsaWNhdGlvblllYXI+MjAxMjwvcHVibGljYXRpb25ZZWFyPgogIDxzdWJqZWN0cz4KICAgIDxzdWJqZWN0IHhtbDpsYW5nPSJlbiIgc3ViamVjdFNjaGVtZT0iYXJYaXYiPkhpZ2ggRW5lcmd5IFBoeXNpY3MgLSBQaGVub21lbm9sb2d5IChoZXAtcGgpPC9zdWJqZWN0PgogICAgPHN1YmplY3QgeG1sOmxhbmc9ImVuIiBzdWJqZWN0U2NoZW1lPSJhclhpdiI+Q29zbW9sb2d5IGFuZCBOb25nYWxhY3RpYyBBc3Ryb3BoeXNpY3MgKGFzdHJvLXBoLkNPKTwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHhtbDpsYW5nPSJlbiIgc3ViamVjdFNjaGVtZT0iYXJYaXYiPkhpZ2ggRW5lcmd5IFBoeXNpY3MgLSBFeHBlcmltZW50IChoZXAtZXgpPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iRmllbGRzIG9mIFNjaWVuY2UgYW5kIFRlY2hub2xvZ3kgKEZPUykiPkZPUzogUGh5c2ljYWwgc2NpZW5jZXM8L3N1YmplY3Q+CiAgPC9zdWJqZWN0cz4KICA8ZGF0ZXM+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iU3VibWl0dGVkIiBkYXRlSW5mb3JtYXRpb249InYxIj4yMDEyLTA3LTI2VDE1OjU1OjEzWjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJVcGRhdGVkIiBkYXRlSW5mb3JtYXRpb249InYxIj4yMDEyLTA3LTI3VDAwOjA0OjUwWjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJTdWJtaXR0ZWQiIGRhdGVJbmZvcm1hdGlvbj0idjIiPjIwMTItMDgtMDNUMDU6MTg6MDhaPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlVwZGF0ZWQiIGRhdGVJbmZvcm1hdGlvbj0idjIiPjIwMTItMDgtMDZUMDA6MDE6MTFaPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlN1Ym1pdHRlZCIgZGF0ZUluZm9ybWF0aW9uPSJ2MyI+MjAxMi0wOS0wNlQwNDo0MzoxMVo8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iVXBkYXRlZCIgZGF0ZUluZm9ybWF0aW9uPSJ2MyI+MjAxNS0wNi0wNVQxNzoxNDo1N1o8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iQXZhaWxhYmxlIiBkYXRlSW5mb3JtYXRpb249InYxIj4yMDEyLTA3PC9kYXRlPgogIDwvZGF0ZXM+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJUZXh0Ij5BcnRpY2xlPC9yZXNvdXJjZVR5cGU+CiAgPHJlbGF0ZWRJZGVudGlmaWVycz4KICAgIDxyZWxhdGVkSWRlbnRpZmllciByZWxhdGVkSWRlbnRpZmllclR5cGU9IkRPSSIgcmVsYXRpb25UeXBlPSJJc1ZlcnNpb25PZiI+MTAuMTAwNy9KSEVQMTAoMjAxMikwNDQ8L3JlbGF0ZWRJZGVudGlmaWVyPgogIDwvcmVsYXRlZElkZW50aWZpZXJzPgogIDx2ZXJzaW9uPjM8L3ZlcnNpb24+CiAgPHJpZ2h0c0xpc3Q+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaHR0cDovL2FyeGl2Lm9yZy9saWNlbnNlcy9ub25leGNsdXNpdmUtZGlzdHJpYi8xLjAvIj5hclhpdi5vcmcgcGVycGV0dWFsLCBub24tZXhjbHVzaXZlIGxpY2Vuc2U8L3JpZ2h0cz4KICA8L3JpZ2h0c0xpc3Q+CiAgPGRlc2NyaXB0aW9ucz4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9IkFic3RyYWN0Ij5TZWVzYXcgbWVjaGFuaXNtIHByb3ZpZGVzIGEgbmF0dXJhbCBleHBsYW5hdGlvbiBvZiBsaWdodCBuZXV0cmlubyBtYXNzZXMgdGhyb3VnaCBzdXBwcmVzc2lvbiBvZiBoZWF2eSBzZWVzYXcgc2NhbGUuIEluIGludmVyc2Ugc2Vlc2F3IG1vZGVscyB0aGUgc2Vlc2F3IHNjYWxlIGNhbiBiZSBtdWNoIGxvd2VyIHRoYW4gdGhhdCBpbiB0aGUgdXN1YWwgc2Vlc2F3IG1vZGVscy4gSWYgdGVybXMgaW5kdWNpbmcgc2Vlc2F3IG1hc3NlcyBhcmUgZnVydGhlciBpbmR1Y2VkIGJ5IGxvb3AgY29ycmVjdGlvbnMsIHRoZSBzZWVzYXcgc2NhbGUgY2FuIGJlIGxvd2VyZWQgdG8gYmUgaW4gdGhlIHJhbmdlIHByb2JlZCBieSBleHBlcmltZW50cyBhdCB0aGUgTEhDIHdpdGhvdXQgZmluZSB0dW5pbmcuIEluIHRoaXMgcGFwZXIgd2UgY29uc3RydWN0IG1vZGVscyBpbiB3aGljaCBpbnZlcnNlIHNlZXNhdyBuZXV0cmlubyBtYXNzZXMgYXJlIGdlbmVyYXRlZCBhdCB0d28gbG9vcCBsZXZlbC4gVGhlc2UgbW9kZWxzIGFsc28gbmF0dXJhbGx5IGhhdmUgZGFyayBtYXR0ZXIgY2FuZGlkYXRlcy4gQWx0aG91Z2ggdGhlIHJlY2VudCBkYXRhIGZyb20gWGVub24xMDAgcHV0IHN0cmluZ2VudCBjb25zdHJhaW50IG9uIHRoZSBtb2RlbHMsIHRoZXkgY2FuIGJlIGNvbnNpc3RlbnQgd2l0aCBkYXRhIG9uIG5ldXRyaW5vIG1hc3NlcywgbWl4aW5nLCBkYXJrIG1hdHRlciByZWxpYyBkZW5zaXR5IGFuZCBkaXJlY3QgZGV0ZWN0aW9uLiBUaGVzZSBtb2RlbHMgYWxzbyBoYXZlIHNvbWUgaW50ZXJlc3RpbmcgZXhwZXJpbWVudGFsIHNpZ25hdHVyZXMgZm9yIGNvbGxpZGVyIGFuZCBmbGF2b3IgcGh5c2ljcy48L2Rlc2NyaXB0aW9uPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iT3RoZXIiPlJldlRleCAxNCBwYWdlcyAzIGZpZ3VyZXMuIFNldmVyYWwgcmVmZXJlbmNlcyBhZGRlZDwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CjwvcmVzb3VyY2U+",
+  "url": "https://arxiv.org/abs/1207.6308",
+  "contentUrl": null,
+  "metadataVersion": 0,
+  "schemaVersion": "http://datacite.org/schema/kernel-4",
+  "source": "mds",
+  "isActive": true,
+  "state": "findable",
+  "reason": null,
+  "viewCount": 0,
+  "viewsOverTime": [],
+  "downloadCount": 0,
+  "downloadsOverTime": [],
+  "referenceCount": 0,
+  "citationCount": 0,
+  "citationsOverTime": [],
+  "partCount": 0,
+  "partOfCount": 0,
+  "versionCount": 0,
+  "versionOfCount": 0,
+  "created": "2022-03-11T23:08:28.000Z",
+  "registered": "2022-03-11T23:08:28.000Z",
+  "published": "2012",
+  "updated": "2022-03-11T23:08:28.000Z"
+ },
+ {
+  "doi": "10.48550/arxiv.1707.00426",
+  "prefix": "10.48550",
+  "suffix": "arxiv.1707.00426",
+  "identifiers": [
+   {
+    "identifier": "1707.00426",
+    "identifierType": "arXiv"
+   }
+  ],
+  "alternateIdentifiers": [
+   {
+    "alternateIdentifierType": "arXiv",
+    "alternateIdentifier": "1707.00426"
+   }
+  ],
+  "creators": [
+   {
+    "name": "Arbey, A.",
+    "nameType": "Personal",
+    "givenName": "A.",
+    "familyName": "Arbey",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Boudaud, M.",
+    "nameType": "Personal",
+    "givenName": "M.",
+    "familyName": "Boudaud",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Mahmoudi, F.",
+    "nameType": "Personal",
+    "givenName": "F.",
+    "familyName": "Mahmoudi",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Robbins, G.",
+    "nameType": "Personal",
+    "givenName": "G.",
+    "familyName": "Robbins",
+    "affiliation": [],
+    "nameIdentifiers": []
+   }
+  ],
+  "titles": [
+   {
+    "title": "Robustness of dark matter constraints and interplay with collider searches for New Physics"
+   }
+  ],
+  "publisher": "arXiv",
+  "container": {},
+  "publicationYear": 2017,
+  "subjects": [
+   {
+    "lang": "en",
+    "subject": "High Energy Physics - Phenomenology (hep-ph)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "lang": "en",
+    "subject": "High Energy Astrophysical Phenomena (astro-ph.HE)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   }
+  ],
+  "contributors": [],
+  "dates": [
+   {
+    "date": "2017-07-03T07:26:45Z",
+    "dateType": "Submitted",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2017-07-04T00:08:47Z",
+    "dateType": "Updated",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2017-11-29T04:58:52Z",
+    "dateType": "Submitted",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2017-11-30T01:05:03Z",
+    "dateType": "Updated",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2017-07",
+    "dateType": "Available",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2017",
+    "dateType": "Issued"
+   }
+  ],
+  "language": null,
+  "types": {
+   "ris": "RPRT",
+   "bibtex": "article",
+   "citeproc": "article-journal",
+   "schemaOrg": "ScholarlyArticle",
+   "resourceType": "Article",
+   "resourceTypeGeneral": "Text"
+  },
+  "relatedIdentifiers": [
+   {
+    "relationType": "IsVersionOf",
+    "relatedIdentifier": "10.1007/jhep11(2017)132",
+    "relatedIdentifierType": "DOI"
+   }
+  ],
+  "relatedItems": [],
+  "sizes": [],
+  "formats": [],
+  "version": "2",
+  "rightsList": [
+   {
+    "rights": "arXiv.org perpetual, non-exclusive license",
+    "rightsUri": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+   }
+  ],
+  "descriptions": [
+   {
+    "description": "We study the implications of dark matter searches, together with collider constraints, on the phenomenological MSSM with neutralino dark matter and focus on the consequences of the related uncertainties in some detail. We consider, inter alia, the latest results from AMS-02, Fermi-LAT and XENON1T. In particular, we examine the impact of the choice of the dark matter halo profile, as well as the propagation model for cosmic rays, for dark matter indirect detection and show that the constraints on the MSSM differ by one to two orders of magnitude depending on the astrophysical hypotheses. On the other hand, our limited knowledge of the local relic density in the vicinity of the Earth and the velocity of Earth in the dark matter halo leads to a factor 3 in the exclusion limits obtained by direct detection experiments. We identified the astrophysical models leading to the most conservative and the most stringent constraints and for each case studied the complementarities with the latest LHC measurements and limits from Higgs, SUSY and monojet searches. We show that combining all data from dark matter searches and colliders, a large fraction of our supersymmetric sample could be probed. Whereas the direct detection constraints are rather robust under the astrophysical assumptions, the uncertainties related to indirect detection can have an important impact on the number of the excluded points.",
+    "descriptionType": "Abstract"
+   },
+   {
+    "description": "32 pages, 26 figures. v2: update of the conservative scenario for the astrophysical uncertainties, references added",
+    "descriptionType": "Other"
+   }
+  ],
+  "geoLocations": [],
+  "fundingReferences": [],
+  "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjMvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC40ODU1MC9BUlhJVi4xNzA3LjAwNDI2PC9pZGVudGlmaWVyPgogIDxhbHRlcm5hdGVJZGVudGlmaWVycz4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJhclhpdiI+MTcwNy4wMDQyNjwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICA8L2FsdGVybmF0ZUlkZW50aWZpZXJzPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5BcmJleSwgQS48L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkEuPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPkFyYmV5PC9mYW1pbHlOYW1lPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkJvdWRhdWQsIE0uPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5NLjwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5Cb3VkYXVkPC9mYW1pbHlOYW1lPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPk1haG1vdWRpLCBGLjwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+Ri48L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+TWFobW91ZGk8L2ZhbWlseU5hbWU+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+Um9iYmlucywgRy48L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkcuPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPlJvYmJpbnM8L2ZhbWlseU5hbWU+CiAgICA8L2NyZWF0b3I+CiAgPC9jcmVhdG9ycz4KICA8dGl0bGVzPgogICAgPHRpdGxlPlJvYnVzdG5lc3Mgb2YgZGFyayBtYXR0ZXIgY29uc3RyYWludHMgYW5kIGludGVycGxheSB3aXRoIGNvbGxpZGVyIHNlYXJjaGVzIGZvciBOZXcgUGh5c2ljczwvdGl0bGU+CiAgPC90aXRsZXM+CiAgPHB1Ymxpc2hlcj5hclhpdjwvcHVibGlzaGVyPgogIDxwdWJsaWNhdGlvblllYXI+MjAxNzwvcHVibGljYXRpb25ZZWFyPgogIDxzdWJqZWN0cz4KICAgIDxzdWJqZWN0IHhtbDpsYW5nPSJlbiIgc3ViamVjdFNjaGVtZT0iYXJYaXYiPkhpZ2ggRW5lcmd5IFBoeXNpY3MgLSBQaGVub21lbm9sb2d5IChoZXAtcGgpPC9zdWJqZWN0PgogICAgPHN1YmplY3QgeG1sOmxhbmc9ImVuIiBzdWJqZWN0U2NoZW1lPSJhclhpdiI+SGlnaCBFbmVyZ3kgQXN0cm9waHlzaWNhbCBQaGVub21lbmEgKGFzdHJvLXBoLkhFKTwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9IkZpZWxkcyBvZiBTY2llbmNlIGFuZCBUZWNobm9sb2d5IChGT1MpIj5GT1M6IFBoeXNpY2FsIHNjaWVuY2VzPC9zdWJqZWN0PgogIDwvc3ViamVjdHM+CiAgPGRhdGVzPgogICAgPGRhdGUgZGF0ZVR5cGU9IlN1Ym1pdHRlZCIgZGF0ZUluZm9ybWF0aW9uPSJ2MSI+MjAxNy0wNy0wM1QwNzoyNjo0NVo8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iVXBkYXRlZCIgZGF0ZUluZm9ybWF0aW9uPSJ2MSI+MjAxNy0wNy0wNFQwMDowODo0N1o8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iU3VibWl0dGVkIiBkYXRlSW5mb3JtYXRpb249InYyIj4yMDE3LTExLTI5VDA0OjU4OjUyWjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJVcGRhdGVkIiBkYXRlSW5mb3JtYXRpb249InYyIj4yMDE3LTExLTMwVDAxOjA1OjAzWjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJBdmFpbGFibGUiIGRhdGVJbmZvcm1hdGlvbj0idjEiPjIwMTctMDc8L2RhdGU+CiAgPC9kYXRlcz4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IlRleHQiPkFydGljbGU8L3Jlc291cmNlVHlwZT4KICA8cmVsYXRlZElkZW50aWZpZXJzPgogICAgPHJlbGF0ZWRJZGVudGlmaWVyIHJlbGF0ZWRJZGVudGlmaWVyVHlwZT0iRE9JIiByZWxhdGlvblR5cGU9IklzVmVyc2lvbk9mIj4xMC4xMDA3L0pIRVAxMSgyMDE3KTEzMjwvcmVsYXRlZElkZW50aWZpZXI+CiAgPC9yZWxhdGVkSWRlbnRpZmllcnM+CiAgPHZlcnNpb24+MjwvdmVyc2lvbj4KICA8cmlnaHRzTGlzdD4KICAgIDxyaWdodHMgcmlnaHRzVVJJPSJodHRwOi8vYXJ4aXYub3JnL2xpY2Vuc2VzL25vbmV4Y2x1c2l2ZS1kaXN0cmliLzEuMC8iPmFyWGl2Lm9yZyBwZXJwZXR1YWwsIG5vbi1leGNsdXNpdmUgbGljZW5zZTwvcmlnaHRzPgogIDwvcmlnaHRzTGlzdD4KICA8ZGVzY3JpcHRpb25zPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiPldlIHN0dWR5IHRoZSBpbXBsaWNhdGlvbnMgb2YgZGFyayBtYXR0ZXIgc2VhcmNoZXMsIHRvZ2V0aGVyIHdpdGggY29sbGlkZXIgY29uc3RyYWludHMsIG9uIHRoZSBwaGVub21lbm9sb2dpY2FsIE1TU00gd2l0aCBuZXV0cmFsaW5vIGRhcmsgbWF0dGVyIGFuZCBmb2N1cyBvbiB0aGUgY29uc2VxdWVuY2VzIG9mIHRoZSByZWxhdGVkIHVuY2VydGFpbnRpZXMgaW4gc29tZSBkZXRhaWwuIFdlIGNvbnNpZGVyLCBpbnRlciBhbGlhLCB0aGUgbGF0ZXN0IHJlc3VsdHMgZnJvbSBBTVMtMDIsIEZlcm1pLUxBVCBhbmQgWEVOT04xVC4gSW4gcGFydGljdWxhciwgd2UgZXhhbWluZSB0aGUgaW1wYWN0IG9mIHRoZSBjaG9pY2Ugb2YgdGhlIGRhcmsgbWF0dGVyIGhhbG8gcHJvZmlsZSwgYXMgd2VsbCBhcyB0aGUgcHJvcGFnYXRpb24gbW9kZWwgZm9yIGNvc21pYyByYXlzLCBmb3IgZGFyayBtYXR0ZXIgaW5kaXJlY3QgZGV0ZWN0aW9uIGFuZCBzaG93IHRoYXQgdGhlIGNvbnN0cmFpbnRzIG9uIHRoZSBNU1NNIGRpZmZlciBieSBvbmUgdG8gdHdvIG9yZGVycyBvZiBtYWduaXR1ZGUgZGVwZW5kaW5nIG9uIHRoZSBhc3Ryb3BoeXNpY2FsIGh5cG90aGVzZXMuIE9uIHRoZSBvdGhlciBoYW5kLCBvdXIgbGltaXRlZCBrbm93bGVkZ2Ugb2YgdGhlIGxvY2FsIHJlbGljIGRlbnNpdHkgaW4gdGhlIHZpY2luaXR5IG9mIHRoZSBFYXJ0aCBhbmQgdGhlIHZlbG9jaXR5IG9mIEVhcnRoIGluIHRoZSBkYXJrIG1hdHRlciBoYWxvIGxlYWRzIHRvIGEgZmFjdG9yIDMgaW4gdGhlIGV4Y2x1c2lvbiBsaW1pdHMgb2J0YWluZWQgYnkgZGlyZWN0IGRldGVjdGlvbiBleHBlcmltZW50cy4gV2UgaWRlbnRpZmllZCB0aGUgYXN0cm9waHlzaWNhbCBtb2RlbHMgbGVhZGluZyB0byB0aGUgbW9zdCBjb25zZXJ2YXRpdmUgYW5kIHRoZSBtb3N0IHN0cmluZ2VudCBjb25zdHJhaW50cyBhbmQgZm9yIGVhY2ggY2FzZSBzdHVkaWVkIHRoZSBjb21wbGVtZW50YXJpdGllcyB3aXRoIHRoZSBsYXRlc3QgTEhDIG1lYXN1cmVtZW50cyBhbmQgbGltaXRzIGZyb20gSGlnZ3MsIFNVU1kgYW5kIG1vbm9qZXQgc2VhcmNoZXMuIFdlIHNob3cgdGhhdCBjb21iaW5pbmcgYWxsIGRhdGEgZnJvbSBkYXJrIG1hdHRlciBzZWFyY2hlcyBhbmQgY29sbGlkZXJzLCBhIGxhcmdlIGZyYWN0aW9uIG9mIG91ciBzdXBlcnN5bW1ldHJpYyBzYW1wbGUgY291bGQgYmUgcHJvYmVkLiBXaGVyZWFzIHRoZSBkaXJlY3QgZGV0ZWN0aW9uIGNvbnN0cmFpbnRzIGFyZSByYXRoZXIgcm9idXN0IHVuZGVyIHRoZSBhc3Ryb3BoeXNpY2FsIGFzc3VtcHRpb25zLCB0aGUgdW5jZXJ0YWludGllcyByZWxhdGVkIHRvIGluZGlyZWN0IGRldGVjdGlvbiBjYW4gaGF2ZSBhbiBpbXBvcnRhbnQgaW1wYWN0IG9uIHRoZSBudW1iZXIgb2YgdGhlIGV4Y2x1ZGVkIHBvaW50cy48L2Rlc2NyaXB0aW9uPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iT3RoZXIiPjMyIHBhZ2VzLCAyNiBmaWd1cmVzLiB2MjogdXBkYXRlIG9mIHRoZSBjb25zZXJ2YXRpdmUgc2NlbmFyaW8gZm9yIHRoZSBhc3Ryb3BoeXNpY2FsIHVuY2VydGFpbnRpZXMsIHJlZmVyZW5jZXMgYWRkZWQ8L2Rlc2NyaXB0aW9uPgogIDwvZGVzY3JpcHRpb25zPgo8L3Jlc291cmNlPg==",
+  "url": "https://arxiv.org/abs/1707.00426",
+  "contentUrl": null,
+  "metadataVersion": 0,
+  "schemaVersion": "http://datacite.org/schema/kernel-4",
+  "source": "mds",
+  "isActive": true,
+  "state": "findable",
+  "reason": null,
+  "viewCount": 0,
+  "viewsOverTime": [],
+  "downloadCount": 0,
+  "downloadsOverTime": [],
+  "referenceCount": 0,
+  "citationCount": 0,
+  "citationsOverTime": [],
+  "partCount": 0,
+  "partOfCount": 0,
+  "versionCount": 0,
+  "versionOfCount": 0,
+  "created": "2022-03-04T04:10:56.000Z",
+  "registered": "2022-03-04T04:10:57.000Z",
+  "published": "2017",
+  "updated": "2022-03-04T04:10:57.000Z"
+ },
+ {
+  "doi": "10.48550/arxiv.0910.0897",
+  "prefix": "10.48550",
+  "suffix": "arxiv.0910.0897",
+  "identifiers": [
+   {
+    "identifier": "0910.0897",
+    "identifierType": "arXiv"
+   }
+  ],
+  "alternateIdentifiers": [
+   {
+    "alternateIdentifierType": "arXiv",
+    "alternateIdentifier": "0910.0897"
+   }
+  ],
+  "creators": [
+   {
+    "name": "Yang, Shimin",
+    "nameType": "Personal",
+    "givenName": "Shimin",
+    "familyName": "Yang",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Ma, Bo-Qiang",
+    "nameType": "Personal",
+    "givenName": "Bo-Qiang",
+    "familyName": "Ma",
+    "affiliation": [],
+    "nameIdentifiers": []
+   }
+  ],
+  "titles": [
+   {
+    "title": "Lorentz violation in three-family neutrino oscillation"
+   }
+  ],
+  "publisher": "arXiv",
+  "container": {},
+  "publicationYear": 2009,
+  "subjects": [
+   {
+    "lang": "en",
+    "subject": "High Energy Physics - Phenomenology (hep-ph)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   }
+  ],
+  "contributors": [],
+  "dates": [
+   {
+    "date": "2009-10-06T00:31:53Z",
+    "dateType": "Submitted",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2009-10",
+    "dateType": "Available",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2009",
+    "dateType": "Issued"
+   }
+  ],
+  "language": null,
+  "types": {
+   "ris": "RPRT",
+   "bibtex": "article",
+   "citeproc": "article-journal",
+   "schemaOrg": "ScholarlyArticle",
+   "resourceType": "Article",
+   "resourceTypeGeneral": "Text"
+  },
+  "relatedIdentifiers": [
+   {
+    "relationType": "IsVersionOf",
+    "relatedIdentifier": "10.1142/s0217751x09046382",
+    "relatedIdentifierType": "DOI"
+   }
+  ],
+  "relatedItems": [],
+  "sizes": [],
+  "formats": [],
+  "version": "1",
+  "rightsList": [
+   {
+    "rights": "arXiv.org perpetual, non-exclusive license",
+    "rightsUri": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+   }
+  ],
+  "descriptions": [
+   {
+    "description": "We analyze the consequences of Lorentz violation (LV) to three-generation neutrino oscillation in the massless neutrino sector. We present a general formalism of three-family neutrino oscillation with neutrino flavor states being mixing states of energy eigenstates. It is also found that the mixing parts could strongly depend on neutrino energy by special choices of Lorentz violation parameters. By confronting with the existing experimental data on neutrino oscillation, the upper bounds on LV parameters are derived. Because the oscillation amplitude could vary with the neutrino energy, neutrino experiments with energy dependence may test and constrain the Lorentz violation scenario for neutrino oscillation.",
+    "descriptionType": "Abstract"
+   },
+   {
+    "description": "15 latex pages, 5 figures, final version for journal publication",
+    "descriptionType": "Other"
+   }
+  ],
+  "geoLocations": [],
+  "fundingReferences": [],
+  "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjMvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC40ODU1MC9BUlhJVi4wOTEwLjA4OTc8L2lkZW50aWZpZXI+CiAgPGFsdGVybmF0ZUlkZW50aWZpZXJzPgogICAgPGFsdGVybmF0ZUlkZW50aWZpZXIgYWx0ZXJuYXRlSWRlbnRpZmllclR5cGU9ImFyWGl2Ij4wOTEwLjA4OTc8L2FsdGVybmF0ZUlkZW50aWZpZXI+CiAgPC9hbHRlcm5hdGVJZGVudGlmaWVycz4KICA8Y3JlYXRvcnM+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+WWFuZywgU2hpbWluPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5TaGltaW48L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+WWFuZzwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5NYSwgQm8tUWlhbmc8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPkJvLVFpYW5nPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPk1hPC9mYW1pbHlOYW1lPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZT5Mb3JlbnR6IHZpb2xhdGlvbiBpbiB0aHJlZS1mYW1pbHkgbmV1dHJpbm8gb3NjaWxsYXRpb248L3RpdGxlPgogIDwvdGl0bGVzPgogIDxwdWJsaXNoZXI+YXJYaXY8L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMDk8L3B1YmxpY2F0aW9uWWVhcj4KICA8c3ViamVjdHM+CiAgICA8c3ViamVjdCB4bWw6bGFuZz0iZW4iIHN1YmplY3RTY2hlbWU9ImFyWGl2Ij5IaWdoIEVuZXJneSBQaHlzaWNzIC0gUGhlbm9tZW5vbG9neSAoaGVwLXBoKTwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9IkZpZWxkcyBvZiBTY2llbmNlIGFuZCBUZWNobm9sb2d5IChGT1MpIj5GT1M6IFBoeXNpY2FsIHNjaWVuY2VzPC9zdWJqZWN0PgogIDwvc3ViamVjdHM+CiAgPGRhdGVzPgogICAgPGRhdGUgZGF0ZVR5cGU9IlN1Ym1pdHRlZCIgZGF0ZUluZm9ybWF0aW9uPSJ2MSI+MjAwOS0xMC0wNlQwMDozMTo1M1o8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iQXZhaWxhYmxlIiBkYXRlSW5mb3JtYXRpb249InYxIj4yMDA5LTEwPC9kYXRlPgogIDwvZGF0ZXM+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJUZXh0Ij5BcnRpY2xlPC9yZXNvdXJjZVR5cGU+CiAgPHJlbGF0ZWRJZGVudGlmaWVycz4KICAgIDxyZWxhdGVkSWRlbnRpZmllciByZWxhdGVkSWRlbnRpZmllclR5cGU9IkRPSSIgcmVsYXRpb25UeXBlPSJJc1ZlcnNpb25PZiI+MTAuMTE0Mi9TMDIxNzc1MVgwOTA0NjM4MjwvcmVsYXRlZElkZW50aWZpZXI+CiAgPC9yZWxhdGVkSWRlbnRpZmllcnM+CiAgPHZlcnNpb24+MTwvdmVyc2lvbj4KICA8cmlnaHRzTGlzdD4KICAgIDxyaWdodHMgcmlnaHRzVVJJPSJodHRwOi8vYXJ4aXYub3JnL2xpY2Vuc2VzL25vbmV4Y2x1c2l2ZS1kaXN0cmliLzEuMC8iPmFyWGl2Lm9yZyBwZXJwZXR1YWwsIG5vbi1leGNsdXNpdmUgbGljZW5zZTwvcmlnaHRzPgogIDwvcmlnaHRzTGlzdD4KICA8ZGVzY3JpcHRpb25zPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iQWJzdHJhY3QiPldlIGFuYWx5emUgdGhlIGNvbnNlcXVlbmNlcyBvZiBMb3JlbnR6IHZpb2xhdGlvbiAoTFYpIHRvIHRocmVlLWdlbmVyYXRpb24gbmV1dHJpbm8gb3NjaWxsYXRpb24gaW4gdGhlIG1hc3NsZXNzIG5ldXRyaW5vIHNlY3Rvci4gV2UgcHJlc2VudCBhIGdlbmVyYWwgZm9ybWFsaXNtIG9mIHRocmVlLWZhbWlseSBuZXV0cmlubyBvc2NpbGxhdGlvbiB3aXRoIG5ldXRyaW5vIGZsYXZvciBzdGF0ZXMgYmVpbmcgbWl4aW5nIHN0YXRlcyBvZiBlbmVyZ3kgZWlnZW5zdGF0ZXMuIEl0IGlzIGFsc28gZm91bmQgdGhhdCB0aGUgbWl4aW5nIHBhcnRzIGNvdWxkIHN0cm9uZ2x5IGRlcGVuZCBvbiBuZXV0cmlubyBlbmVyZ3kgYnkgc3BlY2lhbCBjaG9pY2VzIG9mIExvcmVudHogdmlvbGF0aW9uIHBhcmFtZXRlcnMuIEJ5IGNvbmZyb250aW5nIHdpdGggdGhlIGV4aXN0aW5nIGV4cGVyaW1lbnRhbCBkYXRhIG9uIG5ldXRyaW5vIG9zY2lsbGF0aW9uLCB0aGUgdXBwZXIgYm91bmRzIG9uIExWIHBhcmFtZXRlcnMgYXJlIGRlcml2ZWQuIEJlY2F1c2UgdGhlIG9zY2lsbGF0aW9uIGFtcGxpdHVkZSBjb3VsZCB2YXJ5IHdpdGggdGhlIG5ldXRyaW5vIGVuZXJneSwgbmV1dHJpbm8gZXhwZXJpbWVudHMgd2l0aCBlbmVyZ3kgZGVwZW5kZW5jZSBtYXkgdGVzdCBhbmQgY29uc3RyYWluIHRoZSBMb3JlbnR6IHZpb2xhdGlvbiBzY2VuYXJpbyBmb3IgbmV1dHJpbm8gb3NjaWxsYXRpb24uPC9kZXNjcmlwdGlvbj4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9Ik90aGVyIj4xNSBsYXRleCBwYWdlcywgNSBmaWd1cmVzLCBmaW5hbCB2ZXJzaW9uIGZvciBqb3VybmFsIHB1YmxpY2F0aW9uPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KPC9yZXNvdXJjZT4=",
+  "url": "https://arxiv.org/abs/0910.0897",
+  "contentUrl": null,
+  "metadataVersion": 0,
+  "schemaVersion": "http://datacite.org/schema/kernel-4",
+  "source": "mds",
+  "isActive": true,
+  "state": "findable",
+  "reason": null,
+  "viewCount": 0,
+  "viewsOverTime": [],
+  "downloadCount": 0,
+  "downloadsOverTime": [],
+  "referenceCount": 0,
+  "citationCount": 0,
+  "citationsOverTime": [],
+  "partCount": 0,
+  "partOfCount": 0,
+  "versionCount": 0,
+  "versionOfCount": 0,
+  "created": "2022-03-15T16:33:39.000Z",
+  "registered": "2022-03-15T16:33:40.000Z",
+  "published": "2009",
+  "updated": "2022-03-15T16:33:40.000Z"
+ },
+ {
+  "doi": "10.48550/arxiv.1810.05826",
+  "prefix": "10.48550",
+  "suffix": "arxiv.1810.05826",
+  "identifiers": [
+   {
+    "identifier": "1810.05826",
+    "identifierType": "arXiv"
+   }
+  ],
+  "alternateIdentifiers": [
+   {
+    "alternateIdentifierType": "arXiv",
+    "alternateIdentifier": "1810.05826"
+   }
+  ],
+  "creators": [
+   {
+    "name": "Sarma, Neelakshi",
+    "nameType": "Personal",
+    "givenName": "Neelakshi",
+    "familyName": "Sarma",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Bora, Kalpana",
+    "nameType": "Personal",
+    "givenName": "Kalpana",
+    "familyName": "Bora",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Borah, Debasish",
+    "nameType": "Personal",
+    "givenName": "Debasish",
+    "familyName": "Borah",
+    "affiliation": [],
+    "nameIdentifiers": []
+   }
+  ],
+  "titles": [
+   {
+    "title": "Compatibility of $A_{4}$ Flavour Symmetric Minimal Extended Seesaw with $(3+1)$ Neutrino Data"
+   }
+  ],
+  "publisher": "arXiv",
+  "container": {},
+  "publicationYear": 2018,
+  "subjects": [
+   {
+    "lang": "en",
+    "subject": "High Energy Physics - Phenomenology (hep-ph)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   }
+  ],
+  "contributors": [],
+  "dates": [
+   {
+    "date": "2018-10-13T09:03:43Z",
+    "dateType": "Submitted",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2019-02-18T01:09:29Z",
+    "dateType": "Updated",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2018-10",
+    "dateType": "Available",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2018",
+    "dateType": "Issued"
+   }
+  ],
+  "language": null,
+  "types": {
+   "ris": "RPRT",
+   "bibtex": "article",
+   "citeproc": "article-journal",
+   "schemaOrg": "ScholarlyArticle",
+   "resourceType": "Article",
+   "resourceTypeGeneral": "Text"
+  },
+  "relatedIdentifiers": [
+   {
+    "relationType": "IsVersionOf",
+    "relatedIdentifier": "10.1140/epjc/s10052-019-6584-z",
+    "relatedIdentifierType": "DOI"
+   }
+  ],
+  "relatedItems": [],
+  "sizes": [],
+  "formats": [],
+  "version": "1",
+  "rightsList": [
+   {
+    "rights": "arXiv.org perpetual, non-exclusive license",
+    "rightsUri": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+   }
+  ],
+  "descriptions": [
+   {
+    "description": "Motivated by the recent resurrection of the evidence for an eV scale sterile neutrino from the MiniBooNE experiment, we revisit one of the most minimal seesaw model known as the minimal extended seesaw that gives rise to a $3+1$ light neutrino mass matrix. We consider the presence of $A_4$ flavour symmetry which plays a non-trivial role in generating the structure of the neutrino mass matrix. Considering a diagonal charged lepton mass matrix and generic vacuum alignments of $A_4$ triplet flavons, we classify the resulting mass matrices based on their textures. Keeping aside the disallowed texture zeros based on earlier studies of $3+1$ neutrino textures, we categorise the remaining ones based on texture zeros, $μ-τ$ symmetry in the $3\\times3$ block and hybrid textures. After pointing out the origin of such $3+1$ neutrino textures to $A_4$ vacuum alignments, we use the latest $3+1$ neutrino oscillation data and numerically analyse the texture zeros and $μ-τ$ symmetric cases. We find that a few of them are allowed from each category predicting interesting correlations between neutrino parameters. We also find that all of these allowed cases prefer normal hierarchical pattern of light neutrino masses over inverted hierarchy.",
+    "descriptionType": "Abstract"
+   },
+   {
+    "description": "46 pages, 8 figures, 21 tables",
+    "descriptionType": "Other"
+   }
+  ],
+  "geoLocations": [],
+  "fundingReferences": [],
+  "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjMvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC40ODU1MC9BUlhJVi4xODEwLjA1ODI2PC9pZGVudGlmaWVyPgogIDxhbHRlcm5hdGVJZGVudGlmaWVycz4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJhclhpdiI+MTgxMC4wNTgyNjwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICA8L2FsdGVybmF0ZUlkZW50aWZpZXJzPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5TYXJtYSwgTmVlbGFrc2hpPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5OZWVsYWtzaGk8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+U2FybWE8L2ZhbWlseU5hbWU+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+Qm9yYSwgS2FscGFuYTwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+S2FscGFuYTwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5Cb3JhPC9mYW1pbHlOYW1lPgogICAgPC9jcmVhdG9yPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkJvcmFoLCBEZWJhc2lzaDwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+RGViYXNpc2g8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+Qm9yYWg8L2ZhbWlseU5hbWU+CiAgICA8L2NyZWF0b3I+CiAgPC9jcmVhdG9ycz4KICA8dGl0bGVzPgogICAgPHRpdGxlPkNvbXBhdGliaWxpdHkgb2YgJEFfezR9JCBGbGF2b3VyIFN5bW1ldHJpYyBNaW5pbWFsIEV4dGVuZGVkIFNlZXNhdyB3aXRoICQoMysxKSQgTmV1dHJpbm8gRGF0YTwvdGl0bGU+CiAgPC90aXRsZXM+CiAgPHB1Ymxpc2hlcj5hclhpdjwvcHVibGlzaGVyPgogIDxwdWJsaWNhdGlvblllYXI+MjAxODwvcHVibGljYXRpb25ZZWFyPgogIDxzdWJqZWN0cz4KICAgIDxzdWJqZWN0IHhtbDpsYW5nPSJlbiIgc3ViamVjdFNjaGVtZT0iYXJYaXYiPkhpZ2ggRW5lcmd5IFBoeXNpY3MgLSBQaGVub21lbm9sb2d5IChoZXAtcGgpPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iRmllbGRzIG9mIFNjaWVuY2UgYW5kIFRlY2hub2xvZ3kgKEZPUykiPkZPUzogUGh5c2ljYWwgc2NpZW5jZXM8L3N1YmplY3Q+CiAgPC9zdWJqZWN0cz4KICA8ZGF0ZXM+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iU3VibWl0dGVkIiBkYXRlSW5mb3JtYXRpb249InYxIj4yMDE4LTEwLTEzVDA5OjAzOjQzWjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJVcGRhdGVkIiBkYXRlSW5mb3JtYXRpb249InYxIj4yMDE5LTAyLTE4VDAxOjA5OjI5WjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJBdmFpbGFibGUiIGRhdGVJbmZvcm1hdGlvbj0idjEiPjIwMTgtMTA8L2RhdGU+CiAgPC9kYXRlcz4KICA8cmVzb3VyY2VUeXBlIHJlc291cmNlVHlwZUdlbmVyYWw9IlRleHQiPkFydGljbGU8L3Jlc291cmNlVHlwZT4KICA8cmVsYXRlZElkZW50aWZpZXJzPgogICAgPHJlbGF0ZWRJZGVudGlmaWVyIHJlbGF0ZWRJZGVudGlmaWVyVHlwZT0iRE9JIiByZWxhdGlvblR5cGU9IklzVmVyc2lvbk9mIj4xMC4xMTQwL2VwamMvczEwMDUyLTAxOS02NTg0LXo8L3JlbGF0ZWRJZGVudGlmaWVyPgogIDwvcmVsYXRlZElkZW50aWZpZXJzPgogIDx2ZXJzaW9uPjE8L3ZlcnNpb24+CiAgPHJpZ2h0c0xpc3Q+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaHR0cDovL2FyeGl2Lm9yZy9saWNlbnNlcy9ub25leGNsdXNpdmUtZGlzdHJpYi8xLjAvIj5hclhpdi5vcmcgcGVycGV0dWFsLCBub24tZXhjbHVzaXZlIGxpY2Vuc2U8L3JpZ2h0cz4KICA8L3JpZ2h0c0xpc3Q+CiAgPGRlc2NyaXB0aW9ucz4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9IkFic3RyYWN0Ij5Nb3RpdmF0ZWQgYnkgdGhlIHJlY2VudCByZXN1cnJlY3Rpb24gb2YgdGhlIGV2aWRlbmNlIGZvciBhbiBlViBzY2FsZSBzdGVyaWxlIG5ldXRyaW5vIGZyb20gdGhlIE1pbmlCb29ORSBleHBlcmltZW50LCB3ZSByZXZpc2l0IG9uZSBvZiB0aGUgbW9zdCBtaW5pbWFsIHNlZXNhdyBtb2RlbCBrbm93biBhcyB0aGUgbWluaW1hbCBleHRlbmRlZCBzZWVzYXcgdGhhdCBnaXZlcyByaXNlIHRvIGEgJDMrMSQgbGlnaHQgbmV1dHJpbm8gbWFzcyBtYXRyaXguIFdlIGNvbnNpZGVyIHRoZSBwcmVzZW5jZSBvZiAkQV80JCBmbGF2b3VyIHN5bW1ldHJ5IHdoaWNoIHBsYXlzIGEgbm9uLXRyaXZpYWwgcm9sZSBpbiBnZW5lcmF0aW5nIHRoZSBzdHJ1Y3R1cmUgb2YgdGhlIG5ldXRyaW5vIG1hc3MgbWF0cml4LiBDb25zaWRlcmluZyBhIGRpYWdvbmFsIGNoYXJnZWQgbGVwdG9uIG1hc3MgbWF0cml4IGFuZCBnZW5lcmljIHZhY3V1bSBhbGlnbm1lbnRzIG9mICRBXzQkIHRyaXBsZXQgZmxhdm9ucywgd2UgY2xhc3NpZnkgdGhlIHJlc3VsdGluZyBtYXNzIG1hdHJpY2VzIGJhc2VkIG9uIHRoZWlyIHRleHR1cmVzLiBLZWVwaW5nIGFzaWRlIHRoZSBkaXNhbGxvd2VkIHRleHR1cmUgemVyb3MgYmFzZWQgb24gZWFybGllciBzdHVkaWVzIG9mICQzKzEkIG5ldXRyaW5vIHRleHR1cmVzLCB3ZSBjYXRlZ29yaXNlIHRoZSByZW1haW5pbmcgb25lcyBiYXNlZCBvbiB0ZXh0dXJlIHplcm9zLCAkzrwtz4QkIHN5bW1ldHJ5IGluIHRoZSAkM1x0aW1lczMkIGJsb2NrIGFuZCBoeWJyaWQgdGV4dHVyZXMuIEFmdGVyIHBvaW50aW5nIG91dCB0aGUgb3JpZ2luIG9mIHN1Y2ggJDMrMSQgbmV1dHJpbm8gdGV4dHVyZXMgdG8gJEFfNCQgdmFjdXVtIGFsaWdubWVudHMsIHdlIHVzZSB0aGUgbGF0ZXN0ICQzKzEkIG5ldXRyaW5vIG9zY2lsbGF0aW9uIGRhdGEgYW5kIG51bWVyaWNhbGx5IGFuYWx5c2UgdGhlIHRleHR1cmUgemVyb3MgYW5kICTOvC3PhCQgc3ltbWV0cmljIGNhc2VzLiBXZSBmaW5kIHRoYXQgYSBmZXcgb2YgdGhlbSBhcmUgYWxsb3dlZCBmcm9tIGVhY2ggY2F0ZWdvcnkgcHJlZGljdGluZyBpbnRlcmVzdGluZyBjb3JyZWxhdGlvbnMgYmV0d2VlbiBuZXV0cmlubyBwYXJhbWV0ZXJzLiBXZSBhbHNvIGZpbmQgdGhhdCBhbGwgb2YgdGhlc2UgYWxsb3dlZCBjYXNlcyBwcmVmZXIgbm9ybWFsIGhpZXJhcmNoaWNhbCBwYXR0ZXJuIG9mIGxpZ2h0IG5ldXRyaW5vIG1hc3NlcyBvdmVyIGludmVydGVkIGhpZXJhcmNoeS48L2Rlc2NyaXB0aW9uPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iT3RoZXIiPjQ2IHBhZ2VzLCA4IGZpZ3VyZXMsIDIxIHRhYmxlczwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CjwvcmVzb3VyY2U+",
+  "url": "https://arxiv.org/abs/1810.05826",
+  "contentUrl": null,
+  "metadataVersion": 0,
+  "schemaVersion": "http://datacite.org/schema/kernel-4",
+  "source": "mds",
+  "isActive": true,
+  "state": "findable",
+  "reason": null,
+  "viewCount": 0,
+  "viewsOverTime": [],
+  "downloadCount": 0,
+  "downloadsOverTime": [],
+  "referenceCount": 0,
+  "citationCount": 0,
+  "citationsOverTime": [],
+  "partCount": 0,
+  "partOfCount": 0,
+  "versionCount": 0,
+  "versionOfCount": 0,
+  "created": "2022-03-01T06:46:48.000Z",
+  "registered": "2022-03-01T06:46:48.000Z",
+  "published": "2018",
+  "updated": "2022-03-01T06:46:48.000Z"
+ },
+ {
+  "doi": "10.48550/arxiv.2105.08210",
+  "prefix": "10.48550",
+  "suffix": "arxiv.2105.08210",
+  "identifiers": [
+   {
+    "identifier": "2105.08210",
+    "identifierType": "arXiv"
+   }
+  ],
+  "alternateIdentifiers": [
+   {
+    "alternateIdentifierType": "arXiv",
+    "alternateIdentifier": "2105.08210"
+   }
+  ],
+  "creators": [
+   {
+    "name": "Hyodo, Yuta",
+    "nameType": "Personal",
+    "givenName": "Yuta",
+    "familyName": "Hyodo",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Kitabayashi, Teruyuki",
+    "nameType": "Personal",
+    "givenName": "Teruyuki",
+    "familyName": "Kitabayashi",
+    "affiliation": [],
+    "nameIdentifiers": []
+   }
+  ],
+  "titles": [
+   {
+    "title": "New magic textures of Majorana neutrinos and baryon asymmetry of the Universe"
+   }
+  ],
+  "publisher": "arXiv",
+  "container": {},
+  "publicationYear": 2021,
+  "subjects": [
+   {
+    "lang": "en",
+    "subject": "High Energy Physics - Phenomenology (hep-ph)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   }
+  ],
+  "contributors": [],
+  "dates": [
+   {
+    "date": "2021-05-18T00:30:59Z",
+    "dateType": "Submitted",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2021-05-19T00:07:19Z",
+    "dateType": "Updated",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2021-08-02T01:49:42Z",
+    "dateType": "Submitted",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2021-08-03T00:27:06Z",
+    "dateType": "Updated",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2021-11-08T01:37:52Z",
+    "dateType": "Submitted",
+    "dateInformation": "v3"
+   },
+   {
+    "date": "2021-11-09T01:28:51Z",
+    "dateType": "Updated",
+    "dateInformation": "v3"
+   },
+   {
+    "date": "2021-05",
+    "dateType": "Available",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2021",
+    "dateType": "Issued"
+   }
+  ],
+  "language": null,
+  "types": {
+   "ris": "GEN",
+   "bibtex": "misc",
+   "citeproc": "article",
+   "schemaOrg": "CreativeWork",
+   "resourceType": "Article",
+   "resourceTypeGeneral": "Preprint"
+  },
+  "relatedIdentifiers": [],
+  "relatedItems": [],
+  "sizes": [],
+  "formats": [],
+  "version": "3",
+  "rightsList": [
+   {
+    "rights": "Creative Commons Attribution 4.0 International",
+    "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+    "schemeUri": "https://spdx.org/licenses/",
+    "rightsIdentifier": "cc-by-4.0",
+    "rightsIdentifierScheme": "SPDX"
+   }
+  ],
+  "descriptions": [
+   {
+    "description": "The magic texture is one of the successful textures of the flavor neutrino mass matrix for Majorana neutrinos. In this paper, it turns out that two new types of magic textures are also consistent with the neutrino oscillation experiments, observation of cosmic microwave background radiation, and neutrinoless double beta decay experiments. The connection between these new magic textures and the leptogenesis scenario of the origin of the baryon asymmetry of the Universe is also discussed.",
+    "descriptionType": "Abstract"
+   },
+   {
+    "description": "36 pages, 15 figures",
+    "descriptionType": "Other"
+   }
+  ],
+  "geoLocations": [],
+  "fundingReferences": [],
+  "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjMvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC40ODU1MC9BUlhJVi4yMTA1LjA4MjEwPC9pZGVudGlmaWVyPgogIDxhbHRlcm5hdGVJZGVudGlmaWVycz4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJhclhpdiI+MjEwNS4wODIxMDwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICA8L2FsdGVybmF0ZUlkZW50aWZpZXJzPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5IeW9kbywgWXV0YTwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+WXV0YTwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5IeW9kbzwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5LaXRhYmF5YXNoaSwgVGVydXl1a2k8L2NyZWF0b3JOYW1lPgogICAgICA8Z2l2ZW5OYW1lPlRlcnV5dWtpPC9naXZlbk5hbWU+CiAgICAgIDxmYW1pbHlOYW1lPktpdGFiYXlhc2hpPC9mYW1pbHlOYW1lPgogICAgPC9jcmVhdG9yPgogIDwvY3JlYXRvcnM+CiAgPHRpdGxlcz4KICAgIDx0aXRsZT5OZXcgbWFnaWMgdGV4dHVyZXMgb2YgTWFqb3JhbmEgbmV1dHJpbm9zIGFuZCBiYXJ5b24gYXN5bW1ldHJ5IG9mIHRoZSBVbml2ZXJzZTwvdGl0bGU+CiAgPC90aXRsZXM+CiAgPHB1Ymxpc2hlcj5hclhpdjwvcHVibGlzaGVyPgogIDxwdWJsaWNhdGlvblllYXI+MjAyMTwvcHVibGljYXRpb25ZZWFyPgogIDxzdWJqZWN0cz4KICAgIDxzdWJqZWN0IHhtbDpsYW5nPSJlbiIgc3ViamVjdFNjaGVtZT0iYXJYaXYiPkhpZ2ggRW5lcmd5IFBoeXNpY3MgLSBQaGVub21lbm9sb2d5IChoZXAtcGgpPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iRmllbGRzIG9mIFNjaWVuY2UgYW5kIFRlY2hub2xvZ3kgKEZPUykiPkZPUzogUGh5c2ljYWwgc2NpZW5jZXM8L3N1YmplY3Q+CiAgPC9zdWJqZWN0cz4KICA8ZGF0ZXM+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iU3VibWl0dGVkIiBkYXRlSW5mb3JtYXRpb249InYxIj4yMDIxLTA1LTE4VDAwOjMwOjU5WjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJVcGRhdGVkIiBkYXRlSW5mb3JtYXRpb249InYxIj4yMDIxLTA1LTE5VDAwOjA3OjE5WjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJTdWJtaXR0ZWQiIGRhdGVJbmZvcm1hdGlvbj0idjIiPjIwMjEtMDgtMDJUMDE6NDk6NDJaPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlVwZGF0ZWQiIGRhdGVJbmZvcm1hdGlvbj0idjIiPjIwMjEtMDgtMDNUMDA6Mjc6MDZaPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlN1Ym1pdHRlZCIgZGF0ZUluZm9ybWF0aW9uPSJ2MyI+MjAyMS0xMS0wOFQwMTozNzo1Mlo8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iVXBkYXRlZCIgZGF0ZUluZm9ybWF0aW9uPSJ2MyI+MjAyMS0xMS0wOVQwMToyODo1MVo8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iQXZhaWxhYmxlIiBkYXRlSW5mb3JtYXRpb249InYxIj4yMDIxLTA1PC9kYXRlPgogIDwvZGF0ZXM+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJQcmVwcmludCI+QXJ0aWNsZTwvcmVzb3VyY2VUeXBlPgogIDx2ZXJzaW9uPjM8L3ZlcnNpb24+CiAgPHJpZ2h0c0xpc3Q+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaHR0cDovL2NyZWF0aXZlY29tbW9ucy5vcmcvbGljZW5zZXMvYnkvNC4wLyIgcmlnaHRzSWRlbnRpZmllclNjaGVtZT0iU1BEWCIgcmlnaHRzSWRlbnRpZmllcj0iQ0MtQlktNC4wIj5DcmVhdGl2ZSBDb21tb25zIEF0dHJpYnV0aW9uIDQuMCBJbnRlcm5hdGlvbmFsPC9yaWdodHM+CiAgPC9yaWdodHNMaXN0PgogIDxkZXNjcmlwdGlvbnM+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+VGhlIG1hZ2ljIHRleHR1cmUgaXMgb25lIG9mIHRoZSBzdWNjZXNzZnVsIHRleHR1cmVzIG9mIHRoZSBmbGF2b3IgbmV1dHJpbm8gbWFzcyBtYXRyaXggZm9yIE1ham9yYW5hIG5ldXRyaW5vcy4gSW4gdGhpcyBwYXBlciwgaXQgdHVybnMgb3V0IHRoYXQgdHdvIG5ldyB0eXBlcyBvZiBtYWdpYyB0ZXh0dXJlcyBhcmUgYWxzbyBjb25zaXN0ZW50IHdpdGggdGhlIG5ldXRyaW5vIG9zY2lsbGF0aW9uIGV4cGVyaW1lbnRzLCBvYnNlcnZhdGlvbiBvZiBjb3NtaWMgbWljcm93YXZlIGJhY2tncm91bmQgcmFkaWF0aW9uLCBhbmQgbmV1dHJpbm9sZXNzIGRvdWJsZSBiZXRhIGRlY2F5IGV4cGVyaW1lbnRzLiBUaGUgY29ubmVjdGlvbiBiZXR3ZWVuIHRoZXNlIG5ldyBtYWdpYyB0ZXh0dXJlcyBhbmQgdGhlIGxlcHRvZ2VuZXNpcyBzY2VuYXJpbyBvZiB0aGUgb3JpZ2luIG9mIHRoZSBiYXJ5b24gYXN5bW1ldHJ5IG9mIHRoZSBVbml2ZXJzZSBpcyBhbHNvIGRpc2N1c3NlZC48L2Rlc2NyaXB0aW9uPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iT3RoZXIiPjM2IHBhZ2VzLCAxNSBmaWd1cmVzPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KPC9yZXNvdXJjZT4=",
+  "url": "https://arxiv.org/abs/2105.08210",
+  "contentUrl": null,
+  "metadataVersion": 0,
+  "schemaVersion": "http://datacite.org/schema/kernel-4",
+  "source": "mds",
+  "isActive": true,
+  "state": "findable",
+  "reason": null,
+  "viewCount": 0,
+  "viewsOverTime": [],
+  "downloadCount": 0,
+  "downloadsOverTime": [],
+  "referenceCount": 0,
+  "citationCount": 0,
+  "citationsOverTime": [],
+  "partCount": 0,
+  "partOfCount": 0,
+  "versionCount": 0,
+  "versionOfCount": 0,
+  "created": "2022-02-22T10:15:39.000Z",
+  "registered": "2022-02-22T10:15:40.000Z",
+  "published": "2021",
+  "updated": "2022-02-22T10:15:40.000Z"
+ },
+ {
+  "doi": "10.48550/arxiv.hep-ph/0107082",
+  "prefix": "10.48550",
+  "suffix": "arxiv.hep-ph/0107082",
+  "identifiers": [
+   {
+    "identifier": "hep-ph/0107082",
+    "identifierType": "arXiv"
+   }
+  ],
+  "alternateIdentifiers": [
+   {
+    "alternateIdentifierType": "arXiv",
+    "alternateIdentifier": "hep-ph/0107082"
+   }
+  ],
+  "creators": [
+   {
+    "name": "Fukugita, M.",
+    "nameType": "Personal",
+    "givenName": "M.",
+    "familyName": "Fukugita",
+    "affiliation": [],
+    "nameIdentifiers": []
+   },
+   {
+    "name": "Tanimoto, M.",
+    "nameType": "Personal",
+    "givenName": "M.",
+    "familyName": "Tanimoto",
+    "affiliation": [],
+    "nameIdentifiers": []
+   }
+  ],
+  "titles": [
+   {
+    "title": "Lepton Flavour Mixing Matrix and CP Violation from Neutrino Oscillation Experiments"
+   }
+  ],
+  "publisher": "arXiv",
+  "container": {},
+  "publicationYear": 2001,
+  "subjects": [
+   {
+    "lang": "en",
+    "subject": "High Energy Physics - Phenomenology (hep-ph)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   }
+  ],
+  "contributors": [],
+  "dates": [
+   {
+    "date": "2001-07-09T05:20:54Z",
+    "dateType": "Submitted",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2014-11-17T21:40:12Z",
+    "dateType": "Updated",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2001-07",
+    "dateType": "Available",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2001",
+    "dateType": "Issued"
+   }
+  ],
+  "language": null,
+  "types": {
+   "ris": "RPRT",
+   "bibtex": "article",
+   "citeproc": "article-journal",
+   "schemaOrg": "ScholarlyArticle",
+   "resourceType": "Article",
+   "resourceTypeGeneral": "Text"
+  },
+  "relatedIdentifiers": [
+   {
+    "relationType": "IsVersionOf",
+    "relatedIdentifier": "10.1016/s0370-2693(01)00870-x",
+    "relatedIdentifierType": "DOI"
+   }
+  ],
+  "relatedItems": [],
+  "sizes": [],
+  "formats": [],
+  "version": "1",
+  "rightsList": [
+   {
+    "rights": "Assumed arXiv.org perpetual, non-exclusive license to distribute this article for submissions made before January 2004",
+    "rightsUri": "http://arxiv.org/licenses/assumed-1991-2003/"
+   }
+  ],
+  "descriptions": [
+   {
+    "description": "The measurement of the charged-current 8B solar neutrino reaction on deuterium at the Sudbury Neutrino Observatory confirms the neutrino oscillation hypothesis for the solar neutrino problem, and the result favours the solution with large neutrino mixing angles. We demonstrate that the current neutrino oscillation data (including atmospheric and reactor neutrinos) are sufficient to construct the lepton flavour mixing matrix with a reasonable accuracy. We also infer the maximum size of CP violation effects consistent with the current neutrino oscillation experiments.",
+    "descriptionType": "Abstract"
+   },
+   {
+    "description": "8 pages LaTeX file. Accepted for publication in Phys. Lett. B",
+    "descriptionType": "Other"
+   }
+  ],
+  "geoLocations": [],
+  "fundingReferences": [],
+  "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjMvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC40ODU1MC9BUlhJVi5IRVAtUEgvMDEwNzA4MjwvaWRlbnRpZmllcj4KICA8YWx0ZXJuYXRlSWRlbnRpZmllcnM+CiAgICA8YWx0ZXJuYXRlSWRlbnRpZmllciBhbHRlcm5hdGVJZGVudGlmaWVyVHlwZT0iYXJYaXYiPmhlcC1waC8wMTA3MDgyPC9hbHRlcm5hdGVJZGVudGlmaWVyPgogIDwvYWx0ZXJuYXRlSWRlbnRpZmllcnM+CiAgPGNyZWF0b3JzPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkZ1a3VnaXRhLCBNLjwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+TS48L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+RnVrdWdpdGE8L2ZhbWlseU5hbWU+CiAgICA8L2NyZWF0b3I+CiAgICA8Y3JlYXRvcj4KICAgICAgPGNyZWF0b3JOYW1lIG5hbWVUeXBlPSJQZXJzb25hbCI+VGFuaW1vdG8sIE0uPC9jcmVhdG9yTmFtZT4KICAgICAgPGdpdmVuTmFtZT5NLjwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5UYW5pbW90bzwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGU+TGVwdG9uIEZsYXZvdXIgTWl4aW5nIE1hdHJpeCBhbmQgQ1AgVmlvbGF0aW9uIGZyb20gTmV1dHJpbm8gT3NjaWxsYXRpb24gRXhwZXJpbWVudHM8L3RpdGxlPgogIDwvdGl0bGVzPgogIDxwdWJsaXNoZXI+YXJYaXY8L3B1Ymxpc2hlcj4KICA8cHVibGljYXRpb25ZZWFyPjIwMDE8L3B1YmxpY2F0aW9uWWVhcj4KICA8c3ViamVjdHM+CiAgICA8c3ViamVjdCB4bWw6bGFuZz0iZW4iIHN1YmplY3RTY2hlbWU9ImFyWGl2Ij5IaWdoIEVuZXJneSBQaHlzaWNzIC0gUGhlbm9tZW5vbG9neSAoaGVwLXBoKTwvc3ViamVjdD4KICAgIDxzdWJqZWN0IHN1YmplY3RTY2hlbWU9IkZpZWxkcyBvZiBTY2llbmNlIGFuZCBUZWNobm9sb2d5IChGT1MpIj5GT1M6IFBoeXNpY2FsIHNjaWVuY2VzPC9zdWJqZWN0PgogIDwvc3ViamVjdHM+CiAgPGRhdGVzPgogICAgPGRhdGUgZGF0ZVR5cGU9IlN1Ym1pdHRlZCIgZGF0ZUluZm9ybWF0aW9uPSJ2MSI+MjAwMS0wNy0wOVQwNToyMDo1NFo8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iVXBkYXRlZCIgZGF0ZUluZm9ybWF0aW9uPSJ2MSI+MjAxNC0xMS0xN1QyMTo0MDoxMlo8L2RhdGU+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iQXZhaWxhYmxlIiBkYXRlSW5mb3JtYXRpb249InYxIj4yMDAxLTA3PC9kYXRlPgogIDwvZGF0ZXM+CiAgPHJlc291cmNlVHlwZSByZXNvdXJjZVR5cGVHZW5lcmFsPSJUZXh0Ij5BcnRpY2xlPC9yZXNvdXJjZVR5cGU+CiAgPHJlbGF0ZWRJZGVudGlmaWVycz4KICAgIDxyZWxhdGVkSWRlbnRpZmllciByZWxhdGVkSWRlbnRpZmllclR5cGU9IkRPSSIgcmVsYXRpb25UeXBlPSJJc1ZlcnNpb25PZiI+MTAuMTAxNi9TMDM3MC0yNjkzKDAxKTAwODcwLVg8L3JlbGF0ZWRJZGVudGlmaWVyPgogIDwvcmVsYXRlZElkZW50aWZpZXJzPgogIDx2ZXJzaW9uPjE8L3ZlcnNpb24+CiAgPHJpZ2h0c0xpc3Q+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaHR0cDovL2FyeGl2Lm9yZy9saWNlbnNlcy9hc3N1bWVkLTE5OTEtMjAwMy8iPkFzc3VtZWQgYXJYaXYub3JnIHBlcnBldHVhbCwgbm9uLWV4Y2x1c2l2ZSBsaWNlbnNlIHRvIGRpc3RyaWJ1dGUgdGhpcyBhcnRpY2xlIGZvciBzdWJtaXNzaW9ucyBtYWRlIGJlZm9yZSBKYW51YXJ5IDIwMDQ8L3JpZ2h0cz4KICA8L3JpZ2h0c0xpc3Q+CiAgPGRlc2NyaXB0aW9ucz4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9IkFic3RyYWN0Ij5UaGUgbWVhc3VyZW1lbnQgb2YgdGhlIGNoYXJnZWQtY3VycmVudCA4QiBzb2xhciBuZXV0cmlubyByZWFjdGlvbiBvbiBkZXV0ZXJpdW0gYXQgdGhlIFN1ZGJ1cnkgTmV1dHJpbm8gT2JzZXJ2YXRvcnkgY29uZmlybXMgdGhlIG5ldXRyaW5vIG9zY2lsbGF0aW9uIGh5cG90aGVzaXMgZm9yIHRoZSBzb2xhciBuZXV0cmlubyBwcm9ibGVtLCBhbmQgdGhlIHJlc3VsdCBmYXZvdXJzIHRoZSBzb2x1dGlvbiB3aXRoIGxhcmdlIG5ldXRyaW5vIG1peGluZyBhbmdsZXMuIFdlIGRlbW9uc3RyYXRlIHRoYXQgdGhlIGN1cnJlbnQgbmV1dHJpbm8gb3NjaWxsYXRpb24gZGF0YSAoaW5jbHVkaW5nIGF0bW9zcGhlcmljIGFuZCByZWFjdG9yIG5ldXRyaW5vcykgYXJlIHN1ZmZpY2llbnQgdG8gY29uc3RydWN0IHRoZSBsZXB0b24gZmxhdm91ciBtaXhpbmcgbWF0cml4IHdpdGggYSByZWFzb25hYmxlIGFjY3VyYWN5LiBXZSBhbHNvIGluZmVyIHRoZSBtYXhpbXVtIHNpemUgb2YgQ1AgdmlvbGF0aW9uIGVmZmVjdHMgY29uc2lzdGVudCB3aXRoIHRoZSBjdXJyZW50IG5ldXRyaW5vIG9zY2lsbGF0aW9uIGV4cGVyaW1lbnRzLjwvZGVzY3JpcHRpb24+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJPdGhlciI+OCBwYWdlcyBMYVRlWCBmaWxlLiBBY2NlcHRlZCBmb3IgcHVibGljYXRpb24gaW4gUGh5cy4gTGV0dC4gQjwvZGVzY3JpcHRpb24+CiAgPC9kZXNjcmlwdGlvbnM+CjwvcmVzb3VyY2U+",
+  "url": "https://arxiv.org/abs/hep-ph/0107082",
+  "contentUrl": null,
+  "metadataVersion": 0,
+  "schemaVersion": "http://datacite.org/schema/kernel-4",
+  "source": "mds",
+  "isActive": true,
+  "state": "findable",
+  "reason": null,
+  "viewCount": 0,
+  "viewsOverTime": [],
+  "downloadCount": 0,
+  "downloadsOverTime": [],
+  "referenceCount": 0,
+  "citationCount": 0,
+  "citationsOverTime": [],
+  "partCount": 0,
+  "partOfCount": 0,
+  "versionCount": 0,
+  "versionOfCount": 0,
+  "created": "2022-03-19T09:22:41.000Z",
+  "registered": "2022-03-19T09:22:42.000Z",
+  "published": "2001",
+  "updated": "2022-03-19T09:22:42.000Z"
+ },
+ {
+  "doi": "10.48550/arxiv.hep-ph/9507344",
+  "prefix": "10.48550",
+  "suffix": "arxiv.hep-ph/9507344",
+  "identifiers": [
+   {
+    "identifier": "hep-ph/9507344",
+    "identifierType": "arXiv"
+   }
+  ],
+  "alternateIdentifiers": [
+   {
+    "alternateIdentifierType": "arXiv",
+    "alternateIdentifier": "hep-ph/9507344"
+   }
+  ],
+  "creators": [
+   {
+    "name": "Grossman, Yuval",
+    "nameType": "Personal",
+    "givenName": "Yuval",
+    "familyName": "Grossman",
+    "affiliation": [],
+    "nameIdentifiers": []
+   }
+  ],
+  "titles": [
+   {
+    "title": "Non-Standard Neutrino Interactions and Neutrino Oscillation Experiments"
+   }
+  ],
+  "publisher": "arXiv",
+  "container": {},
+  "publicationYear": 1995,
+  "subjects": [
+   {
+    "lang": "en",
+    "subject": "High Energy Physics - Phenomenology (hep-ph)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   }
+  ],
+  "contributors": [],
+  "dates": [
+   {
+    "date": "1995-07-19T11:28:23Z",
+    "dateType": "Submitted",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2009-11-30T22:18:32Z",
+    "dateType": "Updated",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "1995-07",
+    "dateType": "Available",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "1995",
+    "dateType": "Issued"
+   }
+  ],
+  "language": null,
+  "types": {
+   "ris": "RPRT",
+   "bibtex": "article",
+   "citeproc": "article-journal",
+   "schemaOrg": "ScholarlyArticle",
+   "resourceType": "Article",
+   "resourceTypeGeneral": "Text"
+  },
+  "relatedIdentifiers": [
+   {
+    "relationType": "IsVersionOf",
+    "relatedIdentifier": "10.1016/0370-2693(95)01069-3",
+    "relatedIdentifierType": "DOI"
+   }
+  ],
+  "relatedItems": [],
+  "sizes": [],
+  "formats": [],
+  "version": "1",
+  "rightsList": [
+   {
+    "rights": "Assumed arXiv.org perpetual, non-exclusive license to distribute this article for submissions made before January 2004",
+    "rightsUri": "http://arxiv.org/licenses/assumed-1991-2003/"
+   }
+  ],
+  "descriptions": [
+   {
+    "description": "In analyzing neutrino oscillation experiments it is often assumed that while new physics contributes to neutrino masses, neutrino interactions are given by the Standard Model. We develop a formalism to study new physics effects in neutrino interactions using oscillation experiments. We argue that the notion of branching ratio is not appropriate in this case. We show that a neutrino appearance experiment with sensitivity to oscillation probability $P_{ij}^{exp}$ can detect new physics in neutrino interactions if its strength $G_N$ satisfies $(G_N/G_F)^2 \\sim P_{ij}^{exp}$. Using our formalism we show how current experiments on neutrino oscillation give bounds on the new interactions in various new physics scenarios.",
+    "descriptionType": "Abstract"
+   },
+   {
+    "description": "10 pages, no figures, revtex",
+    "descriptionType": "Other"
+   }
+  ],
+  "geoLocations": [],
+  "fundingReferences": [],
+  "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjMvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC40ODU1MC9BUlhJVi5IRVAtUEgvOTUwNzM0NDwvaWRlbnRpZmllcj4KICA8YWx0ZXJuYXRlSWRlbnRpZmllcnM+CiAgICA8YWx0ZXJuYXRlSWRlbnRpZmllciBhbHRlcm5hdGVJZGVudGlmaWVyVHlwZT0iYXJYaXYiPmhlcC1waC85NTA3MzQ0PC9hbHRlcm5hdGVJZGVudGlmaWVyPgogIDwvYWx0ZXJuYXRlSWRlbnRpZmllcnM+CiAgPGNyZWF0b3JzPgogICAgPGNyZWF0b3I+CiAgICAgIDxjcmVhdG9yTmFtZSBuYW1lVHlwZT0iUGVyc29uYWwiPkdyb3NzbWFuLCBZdXZhbDwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+WXV2YWw8L2dpdmVuTmFtZT4KICAgICAgPGZhbWlseU5hbWU+R3Jvc3NtYW48L2ZhbWlseU5hbWU+CiAgICA8L2NyZWF0b3I+CiAgPC9jcmVhdG9ycz4KICA8dGl0bGVzPgogICAgPHRpdGxlPk5vbi1TdGFuZGFyZCBOZXV0cmlubyBJbnRlcmFjdGlvbnMgYW5kIE5ldXRyaW5vIE9zY2lsbGF0aW9uIEV4cGVyaW1lbnRzPC90aXRsZT4KICA8L3RpdGxlcz4KICA8cHVibGlzaGVyPmFyWGl2PC9wdWJsaXNoZXI+CiAgPHB1YmxpY2F0aW9uWWVhcj4xOTk1PC9wdWJsaWNhdGlvblllYXI+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3QgeG1sOmxhbmc9ImVuIiBzdWJqZWN0U2NoZW1lPSJhclhpdiI+SGlnaCBFbmVyZ3kgUGh5c2ljcyAtIFBoZW5vbWVub2xvZ3kgKGhlcC1waCk8L3N1YmplY3Q+CiAgICA8c3ViamVjdCBzdWJqZWN0U2NoZW1lPSJGaWVsZHMgb2YgU2NpZW5jZSBhbmQgVGVjaG5vbG9neSAoRk9TKSI+Rk9TOiBQaHlzaWNhbCBzY2llbmNlczwvc3ViamVjdD4KICA8L3N1YmplY3RzPgogIDxkYXRlcz4KICAgIDxkYXRlIGRhdGVUeXBlPSJTdWJtaXR0ZWQiIGRhdGVJbmZvcm1hdGlvbj0idjEiPjE5OTUtMDctMTlUMTE6Mjg6MjNaPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlVwZGF0ZWQiIGRhdGVJbmZvcm1hdGlvbj0idjEiPjIwMDktMTEtMzBUMjI6MTg6MzJaPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IkF2YWlsYWJsZSIgZGF0ZUluZm9ybWF0aW9uPSJ2MSI+MTk5NS0wNzwvZGF0ZT4KICA8L2RhdGVzPgogIDxyZXNvdXJjZVR5cGUgcmVzb3VyY2VUeXBlR2VuZXJhbD0iVGV4dCI+QXJ0aWNsZTwvcmVzb3VyY2VUeXBlPgogIDxyZWxhdGVkSWRlbnRpZmllcnM+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJET0kiIHJlbGF0aW9uVHlwZT0iSXNWZXJzaW9uT2YiPjEwLjEwMTYvMDM3MC0yNjkzKDk1KTAxMDY5LTM8L3JlbGF0ZWRJZGVudGlmaWVyPgogIDwvcmVsYXRlZElkZW50aWZpZXJzPgogIDx2ZXJzaW9uPjE8L3ZlcnNpb24+CiAgPHJpZ2h0c0xpc3Q+CiAgICA8cmlnaHRzIHJpZ2h0c1VSST0iaHR0cDovL2FyeGl2Lm9yZy9saWNlbnNlcy9hc3N1bWVkLTE5OTEtMjAwMy8iPkFzc3VtZWQgYXJYaXYub3JnIHBlcnBldHVhbCwgbm9uLWV4Y2x1c2l2ZSBsaWNlbnNlIHRvIGRpc3RyaWJ1dGUgdGhpcyBhcnRpY2xlIGZvciBzdWJtaXNzaW9ucyBtYWRlIGJlZm9yZSBKYW51YXJ5IDIwMDQ8L3JpZ2h0cz4KICA8L3JpZ2h0c0xpc3Q+CiAgPGRlc2NyaXB0aW9ucz4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9IkFic3RyYWN0Ij5JbiBhbmFseXppbmcgbmV1dHJpbm8gb3NjaWxsYXRpb24gZXhwZXJpbWVudHMgaXQgaXMgb2Z0ZW4gYXNzdW1lZCB0aGF0IHdoaWxlIG5ldyBwaHlzaWNzIGNvbnRyaWJ1dGVzIHRvIG5ldXRyaW5vIG1hc3NlcywgbmV1dHJpbm8gaW50ZXJhY3Rpb25zIGFyZSBnaXZlbiBieSB0aGUgU3RhbmRhcmQgTW9kZWwuIFdlIGRldmVsb3AgYSBmb3JtYWxpc20gdG8gc3R1ZHkgbmV3IHBoeXNpY3MgZWZmZWN0cyBpbiBuZXV0cmlubyBpbnRlcmFjdGlvbnMgdXNpbmcgb3NjaWxsYXRpb24gZXhwZXJpbWVudHMuIFdlIGFyZ3VlIHRoYXQgdGhlIG5vdGlvbiBvZiBicmFuY2hpbmcgcmF0aW8gaXMgbm90IGFwcHJvcHJpYXRlIGluIHRoaXMgY2FzZS4gV2Ugc2hvdyB0aGF0IGEgbmV1dHJpbm8gYXBwZWFyYW5jZSBleHBlcmltZW50IHdpdGggc2Vuc2l0aXZpdHkgdG8gb3NjaWxsYXRpb24gcHJvYmFiaWxpdHkgJFBfe2lqfV57ZXhwfSQgY2FuIGRldGVjdCBuZXcgcGh5c2ljcyBpbiBuZXV0cmlubyBpbnRlcmFjdGlvbnMgaWYgaXRzIHN0cmVuZ3RoICRHX04kIHNhdGlzZmllcyAkKEdfTi9HX0YpXjIgXHNpbSBQX3tpan1ee2V4cH0kLiBVc2luZyBvdXIgZm9ybWFsaXNtIHdlIHNob3cgaG93IGN1cnJlbnQgZXhwZXJpbWVudHMgb24gbmV1dHJpbm8gb3NjaWxsYXRpb24gZ2l2ZSBib3VuZHMgb24gdGhlIG5ldyBpbnRlcmFjdGlvbnMgaW4gdmFyaW91cyBuZXcgcGh5c2ljcyBzY2VuYXJpb3MuPC9kZXNjcmlwdGlvbj4KICAgIDxkZXNjcmlwdGlvbiBkZXNjcmlwdGlvblR5cGU9Ik90aGVyIj4xMCBwYWdlcywgbm8gZmlndXJlcywgcmV2dGV4PC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KPC9yZXNvdXJjZT4=",
+  "url": "https://arxiv.org/abs/hep-ph/9507344",
+  "contentUrl": null,
+  "metadataVersion": 0,
+  "schemaVersion": "http://datacite.org/schema/kernel-4",
+  "source": "mds",
+  "isActive": true,
+  "state": "findable",
+  "reason": null,
+  "viewCount": 0,
+  "viewsOverTime": [],
+  "downloadCount": 0,
+  "downloadsOverTime": [],
+  "referenceCount": 0,
+  "citationCount": 0,
+  "citationsOverTime": [],
+  "partCount": 0,
+  "partOfCount": 0,
+  "versionCount": 0,
+  "versionOfCount": 0,
+  "created": "2022-03-20T09:03:28.000Z",
+  "registered": "2022-03-20T09:03:29.000Z",
+  "published": "1995",
+  "updated": "2022-03-20T09:03:29.000Z"
+ },
+ {
+  "doi": "10.48550/arxiv.1506.02647",
+  "prefix": "10.48550",
+  "suffix": "arxiv.1506.02647",
+  "identifiers": [
+   {
+    "identifier": "1506.02647",
+    "identifierType": "arXiv"
+   }
+  ],
+  "alternateIdentifiers": [
+   {
+    "alternateIdentifierType": "arXiv",
+    "alternateIdentifier": "1506.02647"
+   }
+  ],
+  "creators": [
+   {
+    "name": "Chakraborty, Sumanta",
+    "nameType": "Personal",
+    "givenName": "Sumanta",
+    "familyName": "Chakraborty",
+    "affiliation": [],
+    "nameIdentifiers": []
+   }
+  ],
+  "titles": [
+   {
+    "title": "Aspects of Neutrino Oscillation in Alternative Gravity Theories"
+   }
+  ],
+  "publisher": "arXiv",
+  "container": {},
+  "publicationYear": 2015,
+  "subjects": [
+   {
+    "lang": "en",
+    "subject": "General Relativity and Quantum Cosmology (gr-qc)",
+    "subjectScheme": "arXiv"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   },
+   {
+    "subject": "FOS: Physical sciences",
+    "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+    "subjectScheme": "Fields of Science and Technology (FOS)"
+   }
+  ],
+  "contributors": [],
+  "dates": [
+   {
+    "date": "2015-06-08T03:49:01Z",
+    "dateType": "Submitted",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2015-10-14T13:31:52Z",
+    "dateType": "Updated",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2015-10-15T11:10:37Z",
+    "dateType": "Submitted",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2015-10-16T00:08:55Z",
+    "dateType": "Updated",
+    "dateInformation": "v2"
+   },
+   {
+    "date": "2015-06",
+    "dateType": "Available",
+    "dateInformation": "v1"
+   },
+   {
+    "date": "2015",
+    "dateType": "Issued"
+   }
+  ],
+  "language": null,
+  "types": {
+   "ris": "RPRT",
+   "bibtex": "article",
+   "citeproc": "article-journal",
+   "schemaOrg": "ScholarlyArticle",
+   "resourceType": "Article",
+   "resourceTypeGeneral": "Text"
+  },
+  "relatedIdentifiers": [
+   {
+    "relationType": "IsVersionOf",
+    "relatedIdentifier": "10.1088/1475-7516/2015/10/019",
+    "relatedIdentifierType": "DOI"
+   }
+  ],
+  "relatedItems": [],
+  "sizes": [],
+  "formats": [],
+  "version": "2",
+  "rightsList": [
+   {
+    "rights": "arXiv.org perpetual, non-exclusive license",
+    "rightsUri": "http://arxiv.org/licenses/nonexclusive-distrib/1.0/"
+   }
+  ],
+  "descriptions": [
+   {
+    "description": "Neutrino spin and flavour oscillation in curved spacetime have been studied for the most general static spherically symmetric configuration. Using the symmetry properties we have derived spin oscillation frequency for neutrino moving along a geodesic or in a circular orbit. Starting from the expression of neutrino spin oscillation frequency we have shown that even in this general context, in high energy limit the spin oscillation frequency for neutrino moving along circular orbit vanishes. This finally lends itself to non-zero probability of neutrino helicity flip. While for neutrino flavour oscillation we have derived general results for oscillation phase, which subsequently have been applied to different gravity theories. These include dilaton field coupled to Maxwell field tensor, generalization of Schwarzschild solution by introduction of quadratic curvature terms of all possible form to the Einstein-Hilbert action and finally regular black hole solutions. In all these cases using the solar neutrino oscillation data we can put bounds on the parameters of these gravity theories. While for spin oscillation probability, we have considered two cases, Gauss-Bonnet term added to the Einstein-Hilbert action and the f(R) gravity theory. In both these cases we could impose bounds on the parameters which are consistent with previous considerations. Implications are also discussed.",
+    "descriptionType": "Abstract"
+   },
+   {
+    "description": "v2, 36 Pages, 8 figures",
+    "descriptionType": "Other"
+   }
+  ],
+  "geoLocations": [],
+  "fundingReferences": [],
+  "xml": "PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPHJlc291cmNlIHhtbG5zPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCIgeG1sbnM6eHNpPSJodHRwOi8vd3d3LnczLm9yZy8yMDAxL1hNTFNjaGVtYS1pbnN0YW5jZSIgeHNpOnNjaGVtYUxvY2F0aW9uPSJodHRwOi8vZGF0YWNpdGUub3JnL3NjaGVtYS9rZXJuZWwtNCBodHRwOi8vc2NoZW1hLmRhdGFjaXRlLm9yZy9tZXRhL2tlcm5lbC00LjMvbWV0YWRhdGEueHNkIj4KICA8aWRlbnRpZmllciBpZGVudGlmaWVyVHlwZT0iRE9JIj4xMC40ODU1MC9BUlhJVi4xNTA2LjAyNjQ3PC9pZGVudGlmaWVyPgogIDxhbHRlcm5hdGVJZGVudGlmaWVycz4KICAgIDxhbHRlcm5hdGVJZGVudGlmaWVyIGFsdGVybmF0ZUlkZW50aWZpZXJUeXBlPSJhclhpdiI+MTUwNi4wMjY0NzwvYWx0ZXJuYXRlSWRlbnRpZmllcj4KICA8L2FsdGVybmF0ZUlkZW50aWZpZXJzPgogIDxjcmVhdG9ycz4KICAgIDxjcmVhdG9yPgogICAgICA8Y3JlYXRvck5hbWUgbmFtZVR5cGU9IlBlcnNvbmFsIj5DaGFrcmFib3J0eSwgU3VtYW50YTwvY3JlYXRvck5hbWU+CiAgICAgIDxnaXZlbk5hbWU+U3VtYW50YTwvZ2l2ZW5OYW1lPgogICAgICA8ZmFtaWx5TmFtZT5DaGFrcmFib3J0eTwvZmFtaWx5TmFtZT4KICAgIDwvY3JlYXRvcj4KICA8L2NyZWF0b3JzPgogIDx0aXRsZXM+CiAgICA8dGl0bGU+QXNwZWN0cyBvZiBOZXV0cmlubyBPc2NpbGxhdGlvbiBpbiBBbHRlcm5hdGl2ZSBHcmF2aXR5IFRoZW9yaWVzPC90aXRsZT4KICA8L3RpdGxlcz4KICA8cHVibGlzaGVyPmFyWGl2PC9wdWJsaXNoZXI+CiAgPHB1YmxpY2F0aW9uWWVhcj4yMDE1PC9wdWJsaWNhdGlvblllYXI+CiAgPHN1YmplY3RzPgogICAgPHN1YmplY3QgeG1sOmxhbmc9ImVuIiBzdWJqZWN0U2NoZW1lPSJhclhpdiI+R2VuZXJhbCBSZWxhdGl2aXR5IGFuZCBRdWFudHVtIENvc21vbG9neSAoZ3ItcWMpPC9zdWJqZWN0PgogICAgPHN1YmplY3Qgc3ViamVjdFNjaGVtZT0iRmllbGRzIG9mIFNjaWVuY2UgYW5kIFRlY2hub2xvZ3kgKEZPUykiPkZPUzogUGh5c2ljYWwgc2NpZW5jZXM8L3N1YmplY3Q+CiAgPC9zdWJqZWN0cz4KICA8ZGF0ZXM+CiAgICA8ZGF0ZSBkYXRlVHlwZT0iU3VibWl0dGVkIiBkYXRlSW5mb3JtYXRpb249InYxIj4yMDE1LTA2LTA4VDAzOjQ5OjAxWjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJVcGRhdGVkIiBkYXRlSW5mb3JtYXRpb249InYxIj4yMDE1LTEwLTE0VDEzOjMxOjUyWjwvZGF0ZT4KICAgIDxkYXRlIGRhdGVUeXBlPSJTdWJtaXR0ZWQiIGRhdGVJbmZvcm1hdGlvbj0idjIiPjIwMTUtMTAtMTVUMTE6MTA6MzdaPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IlVwZGF0ZWQiIGRhdGVJbmZvcm1hdGlvbj0idjIiPjIwMTUtMTAtMTZUMDA6MDg6NTVaPC9kYXRlPgogICAgPGRhdGUgZGF0ZVR5cGU9IkF2YWlsYWJsZSIgZGF0ZUluZm9ybWF0aW9uPSJ2MSI+MjAxNS0wNjwvZGF0ZT4KICA8L2RhdGVzPgogIDxyZXNvdXJjZVR5cGUgcmVzb3VyY2VUeXBlR2VuZXJhbD0iVGV4dCI+QXJ0aWNsZTwvcmVzb3VyY2VUeXBlPgogIDxyZWxhdGVkSWRlbnRpZmllcnM+CiAgICA8cmVsYXRlZElkZW50aWZpZXIgcmVsYXRlZElkZW50aWZpZXJUeXBlPSJET0kiIHJlbGF0aW9uVHlwZT0iSXNWZXJzaW9uT2YiPjEwLjEwODgvMTQ3NS03NTE2LzIwMTUvMTAvMDE5PC9yZWxhdGVkSWRlbnRpZmllcj4KICA8L3JlbGF0ZWRJZGVudGlmaWVycz4KICA8dmVyc2lvbj4yPC92ZXJzaW9uPgogIDxyaWdodHNMaXN0PgogICAgPHJpZ2h0cyByaWdodHNVUkk9Imh0dHA6Ly9hcnhpdi5vcmcvbGljZW5zZXMvbm9uZXhjbHVzaXZlLWRpc3RyaWIvMS4wLyI+YXJYaXYub3JnIHBlcnBldHVhbCwgbm9uLWV4Y2x1c2l2ZSBsaWNlbnNlPC9yaWdodHM+CiAgPC9yaWdodHNMaXN0PgogIDxkZXNjcmlwdGlvbnM+CiAgICA8ZGVzY3JpcHRpb24gZGVzY3JpcHRpb25UeXBlPSJBYnN0cmFjdCI+TmV1dHJpbm8gc3BpbiBhbmQgZmxhdm91ciBvc2NpbGxhdGlvbiBpbiBjdXJ2ZWQgc3BhY2V0aW1lIGhhdmUgYmVlbiBzdHVkaWVkIGZvciB0aGUgbW9zdCBnZW5lcmFsIHN0YXRpYyBzcGhlcmljYWxseSBzeW1tZXRyaWMgY29uZmlndXJhdGlvbi4gVXNpbmcgdGhlIHN5bW1ldHJ5IHByb3BlcnRpZXMgd2UgaGF2ZSBkZXJpdmVkIHNwaW4gb3NjaWxsYXRpb24gZnJlcXVlbmN5IGZvciBuZXV0cmlubyBtb3ZpbmcgYWxvbmcgYSBnZW9kZXNpYyBvciBpbiBhIGNpcmN1bGFyIG9yYml0LiBTdGFydGluZyBmcm9tIHRoZSBleHByZXNzaW9uIG9mIG5ldXRyaW5vIHNwaW4gb3NjaWxsYXRpb24gZnJlcXVlbmN5IHdlIGhhdmUgc2hvd24gdGhhdCBldmVuIGluIHRoaXMgZ2VuZXJhbCBjb250ZXh0LCBpbiBoaWdoIGVuZXJneSBsaW1pdCB0aGUgc3BpbiBvc2NpbGxhdGlvbiBmcmVxdWVuY3kgZm9yIG5ldXRyaW5vIG1vdmluZyBhbG9uZyBjaXJjdWxhciBvcmJpdCB2YW5pc2hlcy4gVGhpcyBmaW5hbGx5IGxlbmRzIGl0c2VsZiB0byBub24temVybyBwcm9iYWJpbGl0eSBvZiBuZXV0cmlubyBoZWxpY2l0eSBmbGlwLiBXaGlsZSBmb3IgbmV1dHJpbm8gZmxhdm91ciBvc2NpbGxhdGlvbiB3ZSBoYXZlIGRlcml2ZWQgZ2VuZXJhbCByZXN1bHRzIGZvciBvc2NpbGxhdGlvbiBwaGFzZSwgd2hpY2ggc3Vic2VxdWVudGx5IGhhdmUgYmVlbiBhcHBsaWVkIHRvIGRpZmZlcmVudCBncmF2aXR5IHRoZW9yaWVzLiBUaGVzZSBpbmNsdWRlIGRpbGF0b24gZmllbGQgY291cGxlZCB0byBNYXh3ZWxsIGZpZWxkIHRlbnNvciwgZ2VuZXJhbGl6YXRpb24gb2YgU2Nod2FyenNjaGlsZCBzb2x1dGlvbiBieSBpbnRyb2R1Y3Rpb24gb2YgcXVhZHJhdGljIGN1cnZhdHVyZSB0ZXJtcyBvZiBhbGwgcG9zc2libGUgZm9ybSB0byB0aGUgRWluc3RlaW4tSGlsYmVydCBhY3Rpb24gYW5kIGZpbmFsbHkgcmVndWxhciBibGFjayBob2xlIHNvbHV0aW9ucy4gSW4gYWxsIHRoZXNlIGNhc2VzIHVzaW5nIHRoZSBzb2xhciBuZXV0cmlubyBvc2NpbGxhdGlvbiBkYXRhIHdlIGNhbiBwdXQgYm91bmRzIG9uIHRoZSBwYXJhbWV0ZXJzIG9mIHRoZXNlIGdyYXZpdHkgdGhlb3JpZXMuIFdoaWxlIGZvciBzcGluIG9zY2lsbGF0aW9uIHByb2JhYmlsaXR5LCB3ZSBoYXZlIGNvbnNpZGVyZWQgdHdvIGNhc2VzLCBHYXVzcy1Cb25uZXQgdGVybSBhZGRlZCB0byB0aGUgRWluc3RlaW4tSGlsYmVydCBhY3Rpb24gYW5kIHRoZSBmKFIpIGdyYXZpdHkgdGhlb3J5LiBJbiBib3RoIHRoZXNlIGNhc2VzIHdlIGNvdWxkIGltcG9zZSBib3VuZHMgb24gdGhlIHBhcmFtZXRlcnMgd2hpY2ggYXJlIGNvbnNpc3RlbnQgd2l0aCBwcmV2aW91cyBjb25zaWRlcmF0aW9ucy4gSW1wbGljYXRpb25zIGFyZSBhbHNvIGRpc2N1c3NlZC48L2Rlc2NyaXB0aW9uPgogICAgPGRlc2NyaXB0aW9uIGRlc2NyaXB0aW9uVHlwZT0iT3RoZXIiPnYyLCAzNiBQYWdlcywgOCBmaWd1cmVzPC9kZXNjcmlwdGlvbj4KICA8L2Rlc2NyaXB0aW9ucz4KPC9yZXNvdXJjZT4=",
+  "url": "https://arxiv.org/abs/1506.02647",
+  "contentUrl": null,
+  "metadataVersion": 0,
+  "schemaVersion": "http://datacite.org/schema/kernel-4",
+  "source": "mds",
+  "isActive": true,
+  "state": "findable",
+  "reason": null,
+  "viewCount": 0,
+  "viewsOverTime": [],
+  "downloadCount": 0,
+  "downloadsOverTime": [],
+  "referenceCount": 0,
+  "citationCount": 0,
+  "citationsOverTime": [],
+  "partCount": 0,
+  "partOfCount": 0,
+  "versionCount": 0,
+  "versionOfCount": 0,
+  "created": "2022-03-07T21:47:52.000Z",
+  "registered": "2022-03-07T21:47:53.000Z",
+  "published": "2015",
+  "updated": "2022-03-07T21:47:53.000Z"
+ }
+]

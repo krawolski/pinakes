@@ -20,6 +20,35 @@ async def test_acceptance_query_returns_works_with_dois():
     assert sum(1 for work in works if work["doi"]) >= 5
 
 
+async def _search(arguments: dict) -> dict:
+    async with Client(build_server(build_gateway())) as client:
+        result = await client.call_tool("lit_search", arguments)
+    print(result.content[0].text)
+    return result.structured_content
+
+
+def assert_deduplicated(envelope: dict) -> None:
+    dois = [w["doi"] for w in envelope["data"] if w["doi"]]
+    assert len(dois) == len(set(dois)), "duplicate DOI in merged list"
+
+
+async def test_general_query_merges_several_providers_into_one_list():
+    envelope = await _search({"query": "high-entropy perovskite oxides", "limit": 15})
+    assert_deduplicated(envelope)
+    assert len(envelope["providers_answered"]) >= 2
+    print("answered:", envelope["providers_answered"], "fallbacks:", envelope["fallbacks_used"])
+
+
+async def test_physics_query_routes_to_specialists_and_reports_degraded_ones():
+    envelope = await _search({"query": "observation of a new particle Higgs boson ATLAS",
+                              "limit": 10, "discipline": "physics_hep"})
+    assert_deduplicated(envelope)
+    assert "inspire" in envelope["providers_answered"]
+    tried = {a["provider"]: a["outcome"] for a in envelope["attempts"]}
+    print("attempts:", tried)
+    assert set(envelope["fallbacks_used"]) == {p for p, o in tried.items() if o not in ("ok", "empty")}
+
+
 async def test_verify_real_and_fabricated_references():
     async with Client(build_server(build_gateway())) as client:
         real = await client.call_tool("lit_verify_citation", {

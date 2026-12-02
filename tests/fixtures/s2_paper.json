@@ -1,0 +1,69 @@
+{
+ "paperId": "3ec05e83b301d22fbca5f69c9a29215d7527c8cd",
+ "externalIds": {
+  "PubMedCentral": "4598836",
+  "MAG": "2261135145",
+  "DOI": "10.1038/ncomms9485",
+  "CorpusId": 5212226,
+  "PubMed": "26415623"
+ },
+ "title": "Entropy-stabilized oxides",
+ "venue": "Nature Communications",
+ "year": 2015,
+ "referenceCount": 47,
+ "citationCount": 3203,
+ "isOpenAccess": true,
+ "openAccessPdf": {
+  "url": "https://www.nature.com/articles/ncomms9485.pdf",
+  "status": "GOLD",
+  "license": "CCBY",
+  "disclaimer": "Notice: Paper or abstract available at https://pmc.ncbi.nlm.nih.gov/articles/PMC4598836, which is subject to the license by the author or copyright owner provided with this content. Please go to the source to verify the license and copyright information for your use."
+ },
+ "publicationTypes": [
+  "JournalArticle"
+ ],
+ "publicationDate": "2015-09-29",
+ "journal": {
+  "name": "Nature Communications",
+  "volume": "6"
+ },
+ "authors": [
+  {
+   "authorId": "40001110",
+   "name": "Christina M. Rost"
+  },
+  {
+   "authorId": "4571959",
+   "name": "E. Sachet"
+  },
+  {
+   "authorId": "32689261",
+   "name": "T. Borman"
+  },
+  {
+   "authorId": "5774350",
+   "name": "Ali Moballegh"
+  },
+  {
+   "authorId": "5694770",
+   "name": "E. Dickey"
+  },
+  {
+   "authorId": "2128313908",
+   "name": "D. Hou"
+  },
+  {
+   "authorId": "38366150",
+   "name": "Jacob L. Jones"
+  },
+  {
+   "authorId": "3445901",
+   "name": "S. Curtarolo"
+  },
+  {
+   "authorId": "144757919",
+   "name": "J. Maria"
+  }
+ ],
+ "abstract": "Configurational disorder can be compositionally engineered into mixed oxide by populating a single sublattice with many distinct cations. The formulations promote novel and entropy-stabilized forms of crystalline matter where metal cations are incorporated in new ways. Here, through rigorous experiments, a simple thermodynamic model, and a five-component oxide formulation, we demonstrate beyond reasonable doubt that entropy predominates the thermodynamic landscape, and drives a reversible solid-state transformation between a multiphase and single-phase state. In the latter, cation distributions are proven to be random and homogeneous. The findings validate the hypothesis that deliberate configurational disorder provides an orthogonal strategy to imagine and discover new phases of crystalline matter and untapped opportunities for property engineering. The composition of oxide compounds controls many of their properties and electronic phases. Here, the authors show that entropy and configurational disorder can stabilize new phases of oxides, potentially enabling a better engineering of their properties."
+}
