@@ -3,13 +3,13 @@
 from __future__ import annotations
 
 from contextlib import suppress
-from itertools import zip_longest
 
 from pinakes.cache.store import ResponseCache
 from pinakes.core.dedup import merge_works
 from pinakes.core.envelope import Envelope
 from pinakes.core.matching import Verdict, best_match
 from pinakes.core.normalize import normalize_doi
+from pinakes.core.ranking import fuse
 from pinakes.core.work import Work
 from pinakes.providers.requests import ReferenceQuery, SearchQuery, WorkLookup
 from pinakes.router.capabilities import Capability, Discipline
@@ -19,13 +19,6 @@ from pinakes.services.envelopes import clean_works, envelope_from
 from pinakes.services.schemas import ProviderStatus, VerifyResult
 
 THIN_RESULT_THRESHOLD = 3
-
-
-def interleave(batches: list[list[Work]]) -> list[Work]:
-    """Round-robin over provider batches so one provider cannot fill the whole page.
-    Batches arrive in provider priority order, so ties still favour the higher priority."""
-    rows = zip_longest(*batches)
-    return [work for row in rows for work in row if work is not None]
 
 
 class Gateway:
@@ -39,7 +32,7 @@ class Gateway:
 
     async def search(self, query: SearchQuery, discipline: Discipline) -> Envelope:
         routed = await self.router.fan_out(RoutedCall(Capability.SEARCH_TEXT, query, discipline))
-        works = clean_works(merge_works(interleave([batch for _, batch in routed.answers])))
+        works = clean_works(fuse([batch for _, batch in routed.answers]))
         works = works[: query.limit]
         envelope = envelope_from(routed, works)
         if len(works) < THIN_RESULT_THRESHOLD:

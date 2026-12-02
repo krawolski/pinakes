@@ -4,12 +4,16 @@ Every rate limit, key requirement, endpoint, license and terms clause the gatewa
 
 Read on 2026-12-02 by the project's research agents and checked by the lead session. Pages behind bot checks (NCBI Bookshelf, europepmc.org, dblp) were not bypassed.
 
-## Status of providers enabled by default (Phase 1)
+## Status of providers enabled by default (Phase 2)
 
 | Provider | Enabled | Open questions |
 |---|---|---|
 | OpenAlex | yes | ToS vs help-page license conflict (below); the 2026-02-13 key date is not on any official page |
 | Crossref | yes | no separate API terms page exists; the access-and-authentication page is the operative etiquette. Retraction Watch data license UNVERIFIED (not used before Phase 4) |
+| Semantic Scholar | yes | keyless calls share one pool and often get 429; attribution "Semantic Scholar" required; data CC BY-NC / ODC-BY (non-commercial use only) |
+| INSPIRE-HEP | yes | abstracts dropped unless their source is arXiv or CERN |
+| arXiv | yes | API answered 403 to this machine on 2026-12-02; router fails over |
+| DOAJ | yes | none for search; get-by-DOI syntax unverified, so not offered |
 
 All other providers are documented below and stay off until they have an adapter and every field needed to run them safely is verified.
 

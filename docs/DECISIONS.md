@@ -53,3 +53,19 @@ Starting assumption was "key required since 2026-02-13". Official pages read tod
 - Disciplines: general first, then physics and the hard and applied sciences. Phase 2 order follows: arXiv, Semantic Scholar, DOAJ, INSPIRE-HEP, then Europe PMC.
 - Audience for now: non-commercial, shown to colleagues only. GitHub repo is private; a project page lives at pawelkrawczyk.ch/pinakes/ with `noindex` until a public release is decided.
 - OpenAlex: the owner accepts using it on this basis. Each user calls OpenAlex from their own machine with their own key or IP budget, and the cache stays local, so the gateway does not republish the database. The ToS conflict stays open in `providers.md` for any later public release.
+
+## 2026-12-02: Phase 2 sources and routing
+- On: OpenAlex, Crossref, Semantic Scholar (general); INSPIRE-HEP (physics_hep, physics, astrophysics); arXiv (physics, physics_hep, astrophysics, mathematics, computer_science); DOAJ (general, priority 60). Owner's fields: general first, then physics and the hard and applied sciences.
+- Not added: Europe PMC, PubMed (rate limits UNVERIFIED, docs behind bot checks), CORE (terms ask tools like this one to contact CORE), Unpaywall (data license unverified, 2020 terms ban automated use "except as expressly permitted"). Revisit with their docs read by hand.
+- Discipline enum: general, physics, physics_hep, astrophysics, mathematics, computer_science, engineering, biomedical. Fan-out takes the first 4 eligible: general queries reach OpenAlex, Crossref, Semantic Scholar, DOAJ; physics queries reach INSPIRE, arXiv, OpenAlex, Crossref.
+- New `max_concurrency` per provider (arXiv 1 connection, Crossref public pool 1), enforced with a semaphore; tested.
+- 403 is its own outcome, `forbidden`, not `auth_missing`: a keyless provider that refuses a client is not missing a key.
+
+## 2026-12-02: arXiv API refuses this machine
+`export.arxiv.org/api/query` answered 403 to every request from this IP on 2026-12-02 (also with a User-Agent that names the project and links its page), while arxiv.org/abs/ answered 200. Not bypassed. The adapter is built to the documented Atom format and tested on a hand-written sample (labelled as such in the test); in production the router records `forbidden` and moves on. Possible cause: the owner's hep-review fetcher queried arXiv the night before; unconfirmed.
+
+## 2026-12-02: versions, merge and ranking
+- Merge is a union-find over identity keys (DOI, the journal DOI an arXiv entry names, arXiv id including 10.48550/arXiv.* DOIs, title + year + first author), then a pass that links a preprint-only group to a published group when title similarity >= 0.9, same first-author surname, years at most 2 apart. Published fields win over preprint fields; both versions are listed in `versions`.
+- OpenAlex folds an arXiv preprint into its published work (querying the 10.48550 DOIs returns the journal records), so it cannot supply standalone preprints. The preprint side of the test set comes from DataCite, where arXiv registers its DOIs.
+- Result on 20 real pairs (ground truth: INSPIRE records listing both an arXiv id and a journal DOI; published side Crossref, preprint side DataCite): 20/20 linked with the journal-DOI hint, and 20/20 with metadata only, 0 wrong links. Caveat: high-energy physics titles rarely change between arXiv and journal; other fields will score lower, and Phase 5 measures that.
+- Ranking: reciprocal rank fusion, K = 60 (Cormack, Clarke and Buettcher, SIGIR 2009), each provider counted once per work. Replaces round-robin interleaving. Known limit seen live: INSPIRE's free-text search ranks theses above the ATLAS discovery paper for a long query; OpenAlex still brings the paper in.

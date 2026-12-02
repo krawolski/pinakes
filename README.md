@@ -4,18 +4,20 @@
 
 Pinakes is an MCP server that gives Claude (or any MCP client) one stable set of tools for finding **real** literature across free scholarly databases. When one database fails or runs out of quota, it switches to another one by itself and tells you it did. Every record says where it came from.
 
-Status: early (Phase 1 of 7), private, shared with colleagues for feedback. Pages: https://pawelkrawczyk.ch/pinakes/
+Status: early (Phase 2 of 7 done), private, shared with colleagues for feedback. Pages: https://pawelkrawczyk.ch/pinakes/
 
 ## What it does today
 
 | Tool | What you get |
 |---|---|
-| `lit_search` | One deduplicated list from several databases at once (DOI first, then title + year + first author), each record tagged with its source |
-| `lit_get_paper` | One work by DOI, DOI URL, `openalex:W...` or `pmid:...` |
+| `lit_search` | One deduplicated list from several databases at once, ranked by reciprocal rank fusion. A preprint and its journal version become one record (published fields first) listing both versions. Optional `discipline` (e.g. `physics`, `physics_hep`) asks specialist databases first |
+| `lit_get_paper` | One work by DOI, DOI URL, `openalex:W...`, `pmid:...`, `arxiv:...` or `inspire:...` |
 | `lit_verify_citation` | Does this reference exist? `FOUND`, `PARTIAL` (a real record is close, but year, author or title disagree) or `NOT_FOUND`, with confidence and field-by-field evidence |
 | `lit_status` | Which databases are on, missing keys, circuit-breaker state, budget left today |
 
-Sources on now: **OpenAlex** and **Crossref**. Next (Phase 2): arXiv, Semantic Scholar, DOAJ, INSPIRE-HEP, then Europe PMC and others once their terms are verified. Every limit and term is documented with its official source in [`docs/providers.md`](docs/providers.md).
+Sources on now: **OpenAlex**, **Crossref**, **Semantic Scholar**, **INSPIRE-HEP**, **arXiv** and **DOAJ**. Europe PMC, PubMed, CORE and Unpaywall stay off until their limits and terms are verified. Every limit and term is documented with its official source in [`docs/providers.md`](docs/providers.md). Data from Semantic Scholar is credited to Semantic Scholar and licensed for non-commercial use.
+
+Linking check on 20 real preprint/journal pairs from high-energy physics: 20/20 linked, 0 wrong (details and caveats in [`docs/DECISIONS.md`](docs/DECISIONS.md)).
 
 What makes it different (see [`docs/prior-art.md`](docs/prior-art.md) for what others already do): a capability router that moves to a *different* provider on 429s, outages, timeouts or a low daily budget, with circuit breakers and a hard cap of 4 calls per request, so a session never dies on one exhausted quota and never loops.
 
@@ -50,6 +52,7 @@ Remote (Streamable HTTP, stateless JSON): `pinakes --http --port 8765`. Not host
 | Variable | Needed? | What it does |
 |---|---|---|
 | `OPENALEX_API_KEY` | recommended | Free key from https://openalex.org/signup. Without it OpenAlex gives 0.10 USD/day per IP (about 100 keyword searches), with it 1 USD/day. Use your own key; sharing or rotating keys is against OpenAlex's terms |
+| `S2_API_KEY` | optional | Semantic Scholar key (request form: https://www.semanticscholar.org/product/api#api-key-form). Without it calls share one pool with every keyless user and often get 429; Pinakes then uses the other sources and says so. The key is personal and may not be shared |
 | `PINAKES_CONTACT_EMAIL` | recommended | Your e-mail, sent only to Crossref as `mailto` to join its polite pool (3 instead of 1 query per second). Never logged, never cached |
 | `PINAKES_CACHE_DIR` | no | Where the SQLite cache and query log live (default `~/.cache/pinakes`) |
 | `PINAKES_ENABLE` / `PINAKES_DISABLE` | no | Comma lists of provider names. Providers whose terms are not verified stay off regardless |

@@ -34,9 +34,80 @@ providers:
     auth: email_optional      # mailto joins the polite pool (3 req/s queries instead of 1)
     email_env: PINAKES_CONTACT_EMAIL
     requests_per_second: 1    # public pool, queries; DOI lookups allow 5
+    max_concurrency: 1        # public pool allows one concurrent request
     requests_per_day: null
     safety_margin_fraction: 0.05
     cache_ttl_hours: 24
     license: 'Metadata: "almost none ... is subject to copyright"; some abstracts may be'
     terms_url: https://www.crossref.org/documentation/retrieve-metadata/rest-api/access-and-authentication/
     docs_url: https://www.crossref.org/documentation/retrieve-metadata/rest-api/
+
+  - name: inspire
+    adapter: pinakes.providers.rest.inspire.InspireProvider
+    enabled: true
+    verified: true
+    verified_on: "2026-12-02"
+    base_url: https://inspirehep.net/api
+    capabilities: [search_text, get_work, verify_reference]
+    disciplines: [physics_hep, physics, astrophysics]
+    priority: 15
+    auth: none
+    requests_per_second: 3    # 15 requests per IP per 5 s window
+    requests_per_day: null
+    cache_ttl_hours: 24
+    license: CC0 with caveats; abstracts reusable only from arXiv or CERN (others dropped)
+    terms_url: https://help.inspirehep.net/knowledge-base/terms-of-use/
+    docs_url: https://github.com/inspirehep/rest-api-doc
+
+  - name: semantic_scholar
+    adapter: pinakes.providers.rest.semantic_scholar.SemanticScholarProvider
+    enabled: true
+    verified: true
+    verified_on: "2026-12-02"
+    base_url: https://api.semanticscholar.org/graph/v1
+    capabilities: [search_text, get_work, verify_reference]
+    disciplines: [general]
+    priority: 30
+    auth: key_optional        # keyless shares one pool with all users; a key gives 1 RPS of its own
+    key_env: S2_API_KEY
+    requests_per_second: 1
+    requests_per_day: null
+    cache_ttl_hours: 24
+    license: per dataset (CC BY-NC / ODC-BY); attribution "Semantic Scholar" required
+    terms_url: https://www.semanticscholar.org/product/api/license
+    docs_url: https://api.semanticscholar.org/api-docs/
+
+  - name: arxiv
+    adapter: pinakes.providers.rest.arxiv.ArxivProvider
+    enabled: true
+    verified: true
+    verified_on: "2026-12-02"
+    base_url: https://export.arxiv.org/api/query
+    capabilities: [search_text, get_work, verify_reference]
+    disciplines: [physics, physics_hep, astrophysics, mathematics, computer_science]
+    priority: 40
+    auth: none
+    requests_per_second: 0.333   # one request every three seconds
+    max_concurrency: 1           # a single connection at a time
+    requests_per_day: null
+    cache_ttl_hours: 24
+    license: metadata CC0; e-prints are linked, never stored or served
+    terms_url: https://info.arxiv.org/help/api/tou.html
+    docs_url: https://info.arxiv.org/help/api/user-manual.html
+
+  - name: doaj
+    adapter: pinakes.providers.rest.doaj.DoajProvider
+    enabled: true
+    verified: true
+    verified_on: "2026-12-02"
+    base_url: https://doaj.org/api
+    capabilities: [search_text, verify_reference]
+    disciplines: [general]
+    priority: 60
+    auth: none
+    requests_per_second: 2
+    requests_per_day: null
+    cache_ttl_hours: 24
+    license: metadata CC0
+    terms_url: https://doaj.org/terms/
+    docs_url: https://doaj.org/api/docs
