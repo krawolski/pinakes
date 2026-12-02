@@ -21,6 +21,7 @@ from pinakes.router.errors import FailureKind, ProviderError
 
 REQUEST_TIMEOUT_S = 20.0
 MAX_POLITE_WAIT_S = 5.0
+UNLIMITED_CONNECTIONS = 64
 SECRET_PARAM_NAMES = frozenset({"api_key", "apikey", "key", "mailto", "email"})
 
 
@@ -31,6 +32,7 @@ class Provider:
         self.client = client
         self.budget = BudgetTracker(BudgetLimits(
             spec.requests_per_second, spec.requests_per_day, spec.safety_margin_fraction))
+        self.connections = asyncio.Semaphore(spec.max_concurrency or UNLIMITED_CONNECTIONS)
 
     @property
     def name(self) -> str:
@@ -70,8 +72,15 @@ class Provider:
         return payload
 
     async def get_text(self, url: str, params: dict[str, Any] | None = None) -> str | None:
+        cache_key = self._cache_key(url, params)
+        if self.cache and (hit := self.cache.get(cache_key)) is not None:
+            return hit
         response = await self._send(url, params, None)
-        return None if response is None else response.text
+        if response is None:
+            return None
+        if self.cache:
+            self.cache.put(cache_key, response.text, self.spec.cache_ttl_hours * 3600)
+        return response.text
 
     async def _fetch(self, url: str, params: dict[str, Any] | None,
                      headers: dict[str, str] | None) -> Any | None:
@@ -85,11 +94,12 @@ class Provider:
 
     async def _send(self, url: str, params: dict[str, Any] | None,
                     headers: dict[str, str] | None) -> httpx.Response | None:
-        await self._respect_rate()
         all_headers = {"User-Agent": USER_AGENT, **(headers or {})}
         try:
-            response = await self.client.get(url, params=params, headers=all_headers,
-                                             timeout=REQUEST_TIMEOUT_S)
+            async with self.connections:
+                await self._respect_rate()
+                response = await self.client.get(url, params=params, headers=all_headers,
+                                                 timeout=REQUEST_TIMEOUT_S)
         except httpx.TimeoutException as error:
             raise ProviderError(FailureKind.TIMEOUT, f"no answer in {REQUEST_TIMEOUT_S}s") from error
         except httpx.TransportError as error:
@@ -117,8 +127,10 @@ def raise_for_status(response: httpx.Response) -> httpx.Response | None:
     if status == httpx.codes.TOO_MANY_REQUESTS:
         raise ProviderError(FailureKind.RATE_LIMITED, "HTTP 429",
                             parse_retry_after(response.headers.get("Retry-After")))
-    if status in (httpx.codes.UNAUTHORIZED, httpx.codes.FORBIDDEN):
-        raise ProviderError(FailureKind.AUTH_MISSING, f"HTTP {status}")
+    if status == httpx.codes.UNAUTHORIZED:
+        raise ProviderError(FailureKind.AUTH_MISSING, "HTTP 401")
+    if status == httpx.codes.FORBIDDEN:
+        raise ProviderError(FailureKind.FORBIDDEN, "HTTP 403: the provider refuses this client or IP")
     if status >= httpx.codes.INTERNAL_SERVER_ERROR:
         raise ProviderError(FailureKind.UNAVAILABLE, f"HTTP {status}")
     if status >= httpx.codes.BAD_REQUEST:

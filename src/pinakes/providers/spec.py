@@ -26,6 +26,7 @@ class ProviderSpec(BaseModel):
     base_url: str
     requests_per_second: float | None = None
     requests_per_day: int | None = None
+    max_concurrency: int | None = Field(None, description="parallel connections allowed (arXiv: 1)")
     safety_margin_fraction: float = 0.05
     cache_ttl_hours: float = 24
     license: str | None = None
