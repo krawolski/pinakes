@@ -49,6 +49,9 @@ select = ["E", "F", "I", "B", "UP", "SIM", "PLR0913"]
 # MCP tool parameters are the tool's input schema; flat arguments are easier for models.
 "src/pinakes/server.py" = ["PLR0913"]
 "src/pinakes/tools_analysis.py" = ["PLR0913"]
+# Markdown table rows and the fabricated-reference data are long strings by nature.
+"eval/**" = ["E501"]
+"eval/scripts/**" = ["E501", "PLR0913"]
 
 [tool.ruff.lint.pylint]
 max-args = 4

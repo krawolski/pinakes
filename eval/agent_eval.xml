@@ -1,0 +1,42 @@
+<evaluation>
+   <qa_pair>
+      <question>In 2012 two LHC collaborations reported, in back-to-back articles in the same letters journal, the observation of a new boson with a mass near 125 GeV. What is the arXiv identifier of the preprint of the article from the collaboration whose detector is built around a compact solenoid magnet? Give the bare identifier, without an "arXiv:" prefix and without a version suffix.</question>
+      <answer>1207.7235</answer>
+   </qa_pair>
+   <qa_pair>
+      <question>The first direct detection of gravitational waves, a signal from two merging black holes recorded in September 2015, was announced in a peer-reviewed journal article in early 2016. On what date was that journal article published? Answer as YYYY-MM-DD.</question>
+      <answer>2016-02-11</answer>
+   </qa_pair>
+   <qa_pair>
+      <question>A materials scientist wants to cite the 2009 paper, published by a chemistry society journal, that first used methylammonium lead halide nanocrystals to sensitize mesoporous titanium dioxide in photoelectrochemical cells. What is the surname of its first author? Answer with the surname only.</question>
+      <answer>Kojima</answer>
+   </qa_pair>
+   <qa_pair>
+      <question>A 2020 Nature article claimed superconductivity at room temperature in a compound of carbon, sulfur and hydrogen held at high pressure, and was later withdrawn. What is the DOI of the retraction notice? Give it in lowercase, without a https://doi.org/ prefix.</question>
+      <answer>10.1038/s41586-022-05294-9</answer>
+   </qa_pair>
+   <qa_pair>
+      <question>A 1998 Lancet case series of twelve children linked bowel inflammation with a regressive developmental disorder and later fuelled fears about the measles, mumps and rubella vaccine. The journal eventually retracted it. In which year was the retraction notice published? Answer with the four-digit year.</question>
+      <answer>2010</answer>
+   </qa_pair>
+   <qa_pair>
+      <question>A UK platform trial showed that a cheap corticosteroid lowered 28-day mortality in patients hospitalized with COVID-19 who needed respiratory support; its first full report appeared in the journal of the Massachusetts Medical Society. What is the surname of that article's first author? Answer with the surname only.</question>
+      <answer>Horby</answer>
+   </qa_pair>
+   <qa_pair>
+      <question>The CVPR 2016 paper that introduced residual learning for training very deep image classifiers cites a 2015 paper that normalizes each layer's inputs over mini-batches to reduce internal covariate shift. Using the reference list of the residual learning paper, what is the surname of the first author of that normalization paper? Answer with the surname only.</question>
+      <answer>Ioffe</answer>
+   </qa_pair>
+   <qa_pair>
+      <question>What is the arXiv identifier of the 2017 paper that proposed a sequence transduction architecture based only on attention mechanisms, without any recurrence or convolution? Give the bare identifier, without an "arXiv:" prefix and without a version suffix.</question>
+      <answer>1706.03762</answer>
+   </qa_pair>
+   <qa_pair>
+      <question>A 2014 paper first demonstrated, on a photonic quantum processor, the hybrid quantum-classical algorithm that later became known as the variational quantum eigensolver. Is the journal in which that paper was published listed in the Directory of Open Access Journals (DOAJ)? Answer True or False.</question>
+      <answer>True</answer>
+   </qa_pair>
+   <qa_pair>
+      <question>A manuscript under review cites: "Hirsch JE (2005) An index to quantify an individual's scientific research output. Nature 436." The venue in that reference is wrong. What is the DOI of the article actually meant? Give it in lowercase, without a https://doi.org/ prefix.</question>
+      <answer>10.1073/pnas.0507655102</answer>
+   </qa_pair>
+</evaluation>

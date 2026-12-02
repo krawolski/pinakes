@@ -1,0 +1,87 @@
+# Coverage gold set for the Pinakes eval.
+# Built 2026-12-02: 5 queries across high-energy physics (2), materials science (2,
+# tagged physics and general) and computer science (1). Landmark papers were chosen from
+# memory by a language model, then every DOI was fetched live from
+# https://api.crossref.org/works/<doi> and kept only when it resolved and the Crossref
+# title matched the expected title (similarity >= 0.85). Titles below are the
+# Crossref titles. Candidates that failed were dropped, not replaced.
+# Script: eval/scripts/verify_coverage_gold.py
+queries:
+- id: hep-higgs
+  discipline: physics_hep
+  query: Higgs boson discovery and the Higgs mechanism
+  relevant:
+  - doi: 10.1016/j.physletb.2012.08.020
+    title: Observation of a new particle in the search for the Standard Model Higgs boson with the ATLAS detector at the LHC
+  - doi: 10.1016/j.physletb.2012.08.021
+    title: Observation of a new boson at a mass of 125 GeV with the CMS experiment at the LHC
+  - doi: 10.1103/physrevlett.13.508
+    title: Broken Symmetries and the Masses of Gauge Bosons
+  - doi: 10.1103/physrevlett.13.321
+    title: Broken Symmetry and the Mass of Gauge Vector Mesons
+  - doi: 10.1103/physrevlett.13.585
+    title: Global Conservation Laws and Massless Particles
+  - doi: 10.1016/0031-9163(64)91136-9
+    title: Broken symmetries, massless particles and gauge fields
+- id: hep-neutrino-oscillation
+  discipline: physics_hep
+  query: experimental evidence for neutrino oscillations
+  relevant:
+  - doi: 10.1103/physrevlett.81.1562
+    title: Evidence for Oscillation of Atmospheric Neutrinos
+  - doi: 10.1103/physrevlett.89.011301
+    title: Direct Evidence for Neutrino Flavor Transformation from Neutral-Current Interactions in the Sudbury Neutrino Observatory
+  - doi: 10.1103/physrevlett.90.021802
+    title: 'First Results from KamLAND: Evidence for Reactor Antineutrino Disappearance'
+  - doi: 10.1103/physrevlett.108.171803
+    title: Observation of Electron-Antineutrino Disappearance at Daya Bay
+  - doi: 10.1143/ptp.28.870
+    title: Remarks on the Unified Model of Elementary Particles
+- id: mat-graphene
+  discipline: physics
+  query: graphene electronic properties two-dimensional carbon
+  relevant:
+  - doi: 10.1126/science.1102896
+    title: Electric Field Effect in Atomically Thin Carbon Films
+  - doi: 10.1038/nature04233
+    title: Two-dimensional gas of massless Dirac fermions in graphene
+  - doi: 10.1038/nature04235
+    title: Experimental observation of the quantum Hall effect and Berry's phase in graphene
+  - doi: 10.1038/nmat1849
+    title: The rise of graphene
+  - doi: 10.1103/revmodphys.81.109
+    title: The electronic properties of graphene
+  - doi: 10.1126/science.1157996
+    title: Measurement of the Elastic Properties and Intrinsic Strength of Monolayer Graphene
+- id: mat-perovskite-pv
+  discipline: general
+  query: organometal halide perovskite solar cells efficiency
+  relevant:
+  - doi: 10.1021/ja809598r
+    title: Organometal Halide Perovskites as Visible-Light Sensitizers for Photovoltaic Cells
+  - doi: 10.1126/science.1228604
+    title: Efficient Hybrid Solar Cells Based on Meso-Superstructured Organometal Halide Perovskites
+  - doi: 10.1038/srep00591
+    title: Lead Iodide Perovskite Sensitized All-Solid-State Submicron Thin Film Mesoscopic Solar Cell with Efficiency Exceeding 9%
+  - doi: 10.1038/nature12340
+    title: Sequential deposition as a route to high-performance perovskite-sensitized solar cells
+  - doi: 10.1038/nature12509
+    title: Efficient planar heterojunction perovskite solar cells by vapour deposition
+  - doi: 10.1126/science.1243982
+    title: Electron-Hole Diffusion Lengths Exceeding 1 Micrometer in an Organometal Trihalide Perovskite Absorber
+- id: cs-deep-learning
+  discipline: computer_science
+  query: deep learning with convolutional and recurrent neural networks
+  relevant:
+  - doi: 10.1038/nature14539
+    title: Deep learning
+  - doi: 10.1162/neco.1997.9.8.1735
+    title: Long Short-Term Memory
+  - doi: 10.1145/3065386
+    title: ImageNet classification with deep convolutional neural networks
+  - doi: 10.1109/cvpr.2016.90
+    title: Deep Residual Learning for Image Recognition
+  - doi: 10.1038/323533a0
+    title: Learning representations by back-propagating errors
+  - doi: 10.1109/5.726791
+    title: Gradient-based learning applied to document recognition
