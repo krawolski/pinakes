@@ -4,7 +4,7 @@
 
 Pinakes is an MCP server that gives Claude (or any MCP client) one stable set of tools for finding **real** literature across free scholarly databases. When one database fails or runs out of quota, it switches to another one by itself and tells you it did. Every record says where it came from.
 
-Status: early (Phase 2 of 7 done), private, shared with colleagues for feedback. Pages: https://pawelkrawczyk.ch/pinakes/
+Status: early (Phase 3 of 7 done), private, shared with colleagues for feedback. Pages: https://pawelkrawczyk.ch/pinakes/
 
 ## What it does today
 
@@ -20,6 +20,16 @@ Sources on now: **OpenAlex**, **Crossref**, **Semantic Scholar**, **INSPIRE-HEP*
 Linking check on 20 real preprint/journal pairs from high-energy physics: 20/20 linked, 0 wrong (details and caveats in [`docs/DECISIONS.md`](docs/DECISIONS.md)).
 
 What makes it different (see [`docs/prior-art.md`](docs/prior-art.md) for what others already do): a capability router that moves to a *different* provider on 429s, outages, timeouts or a low daily budget, with circuit breakers and a hard cap of 4 calls per request, so a session never dies on one exhausted quota and never loops.
+
+## Other MCP servers behind the same tools
+
+Pinakes can also call other scholarly MCP servers as upstreams, behind the same capabilities and the same failover. They are untrusted code, so (details in [SECURITY.md](SECURITY.md)):
+
+- `pinakes discover` proposes candidates from the official MCP Registry into `providers.candidates.yaml`, with license, activity and a risk note. It installs, runs and enables nothing.
+- An upstream runs only after you add an allowlist entry to `providers.yaml`: who approved it, when, and an exact version pin, plus a small mapping file that says which tool serves which capability and which result fields to read.
+- It gets no secrets except its own key, every call has a timeout, and its text goes through the same injection filter as everything else. If it crashes, hangs or changes its tools, the router moves on.
+
+No upstream is allowlisted today.
 
 ## Install
 
