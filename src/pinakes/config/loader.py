@@ -15,13 +15,13 @@ from pathlib import Path
 import httpx
 import yaml
 
-from literature_mcp.cache.store import ResponseCache
-from literature_mcp.providers.base import Provider
-from literature_mcp.providers.spec import ProviderSpec
+from pinakes.cache.store import ResponseCache
+from pinakes.providers.base import Provider
+from pinakes.providers.spec import ProviderSpec
 
-CONFIG_ENV = "LIT_MCP_PROVIDERS_FILE"
-ENABLE_ENV = "LIT_MCP_ENABLE"  # comma list, turns verified-but-off providers on
-DISABLE_ENV = "LIT_MCP_DISABLE"
+CONFIG_ENV = "PINAKES_PROVIDERS_FILE"
+ENABLE_ENV = "PINAKES_ENABLE"  # comma list, turns verified-but-off providers on
+DISABLE_ENV = "PINAKES_DISABLE"
 log = logging.getLogger(__name__)
 
 
@@ -29,7 +29,7 @@ def read_specs(path: Path | None = None) -> list[ProviderSpec]:
     if path is None and os.environ.get(CONFIG_ENV):
         path = Path(os.environ[CONFIG_ENV])
     if path is None:
-        text = resources.files("literature_mcp.config").joinpath("providers.yaml").read_text("utf-8")
+        text = resources.files("pinakes.config").joinpath("providers.yaml").read_text("utf-8")
     else:
         text = path.read_text(encoding="utf-8")
     raw = yaml.safe_load(text)

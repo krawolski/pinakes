@@ -9,12 +9,12 @@ import httpx
 import pytest
 import respx
 
-from literature_mcp.cache.store import ResponseCache
-from literature_mcp.providers.requests import ReferenceQuery, SearchQuery, WorkLookup
-from literature_mcp.providers.rest.crossref import CrossrefProvider
-from literature_mcp.providers.rest.openalex import OpenAlexProvider, openalex_path
-from literature_mcp.router.capabilities import Capability
-from literature_mcp.router.errors import FailureKind, ProviderError
+from pinakes.cache.store import ResponseCache
+from pinakes.providers.requests import ReferenceQuery, SearchQuery, WorkLookup
+from pinakes.providers.rest.crossref import CrossrefProvider
+from pinakes.providers.rest.openalex import OpenAlexProvider, openalex_path
+from pinakes.router.capabilities import Capability
+from pinakes.router.errors import FailureKind, ProviderError
 from tests.fakes import make_spec
 
 FIXTURES = Path(__file__).parent / "fixtures"
@@ -36,7 +36,7 @@ def openalex(cache: ResponseCache | None = None) -> OpenAlexProvider:
 
 def crossref() -> CrossrefProvider:
     spec = make_spec("crossref", base_url=CROSSREF_URL, capabilities=CAPABILITIES,
-                     email_env="LIT_MCP_CONTACT_EMAIL", auth="email_optional")
+                     email_env="PINAKES_CONTACT_EMAIL", auth="email_optional")
     return CrossrefProvider(spec, None, httpx.AsyncClient())
 
 
@@ -71,10 +71,10 @@ async def test_crossref_work_and_bibliographic_match():
 @respx.mock
 async def test_crossref_sends_mailto_only_when_configured(monkeypatch):
     route = respx.get(f"{CROSSREF_URL}/works").respond(json=fixture("crossref_search.json"))
-    monkeypatch.setenv("LIT_MCP_CONTACT_EMAIL", "someone@example.org")
+    monkeypatch.setenv("PINAKES_CONTACT_EMAIL", "someone@example.org")
     await crossref().search_text(SearchQuery("oxides"))
     assert route.calls.last.request.url.params["mailto"] == "someone@example.org"
-    monkeypatch.delenv("LIT_MCP_CONTACT_EMAIL")
+    monkeypatch.delenv("PINAKES_CONTACT_EMAIL")
     await crossref().search_text(SearchQuery("oxides"))
     assert "mailto" not in route.calls.last.request.url.params
 

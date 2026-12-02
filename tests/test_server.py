@@ -4,13 +4,13 @@ from __future__ import annotations
 
 from mcp import Client
 
-from literature_mcp.cache.store import ResponseCache
-from literature_mcp.core.work import Author
-from literature_mcp.router.capabilities import Capability
-from literature_mcp.router.errors import FailureKind, ProviderError
-from literature_mcp.router.router import CapabilityRouter
-from literature_mcp.server import build_server
-from literature_mcp.services.gateway import Gateway
+from pinakes.cache.store import ResponseCache
+from pinakes.core.work import Author
+from pinakes.router.capabilities import Capability
+from pinakes.router.errors import FailureKind, ProviderError
+from pinakes.router.router import CapabilityRouter
+from pinakes.server import build_server
+from pinakes.services.gateway import Gateway
 from tests.fakes import ScriptedProvider, make_work
 
 TOOLS = {"lit_search", "lit_get_paper", "lit_verify_citation", "lit_status"}

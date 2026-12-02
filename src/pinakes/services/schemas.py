@@ -4,9 +4,9 @@ from __future__ import annotations
 
 from pydantic import BaseModel, Field
 
-from literature_mcp.core.envelope import Envelope
-from literature_mcp.core.matching import Verdict
-from literature_mcp.core.work import Work
+from pinakes.core.envelope import Envelope
+from pinakes.core.matching import Verdict
+from pinakes.core.work import Work
 
 
 class VerifyResult(BaseModel):

@@ -6,7 +6,7 @@ from typing import Literal
 
 from pydantic import BaseModel, Field
 
-from literature_mcp.router.capabilities import Capability, Discipline
+from pinakes.router.capabilities import Capability, Discipline
 
 AuthKind = Literal["none", "key", "key_optional", "email", "email_optional"]
 

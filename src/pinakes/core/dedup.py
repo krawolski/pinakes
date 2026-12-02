@@ -8,8 +8,8 @@ reported.
 
 from __future__ import annotations
 
-from literature_mcp.core.normalize import normalize_doi, normalize_surname, normalize_title
-from literature_mcp.core.work import Work
+from pinakes.core.normalize import normalize_doi, normalize_surname, normalize_title
+from pinakes.core.work import Work
 
 SCALAR_FIELDS = (
     "doi", "title", "year", "publication_date", "venue", "work_type", "abstract",

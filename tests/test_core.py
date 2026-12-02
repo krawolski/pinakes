@@ -2,12 +2,12 @@
 
 from __future__ import annotations
 
-from literature_mcp.core.dedup import merge_works
-from literature_mcp.core.matching import Verdict, best_match, title_similarity
-from literature_mcp.core.normalize import normalize_doi, normalize_title
-from literature_mcp.core.sanitize import sanitize_text
-from literature_mcp.core.work import Author
-from literature_mcp.providers.requests import ReferenceQuery
+from pinakes.core.dedup import merge_works
+from pinakes.core.matching import Verdict, best_match, title_similarity
+from pinakes.core.normalize import normalize_doi, normalize_title
+from pinakes.core.sanitize import sanitize_text
+from pinakes.core.work import Author
+from pinakes.providers.requests import ReferenceQuery
 from tests.fakes import make_work
 
 ROST = "Entropy-stabilized oxides"

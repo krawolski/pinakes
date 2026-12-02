@@ -6,10 +6,10 @@ from typing import Any
 
 import httpx
 
-from literature_mcp.core.normalize import normalize_doi, strip_markup
-from literature_mcp.core.work import Author, SourceRef, Work, YearCount
-from literature_mcp.providers.base import Provider
-from literature_mcp.providers.requests import ReferenceQuery, SearchQuery, WorkLookup
+from pinakes.core.normalize import normalize_doi, strip_markup
+from pinakes.core.work import Author, SourceRef, Work, YearCount
+from pinakes.providers.base import Provider
+from pinakes.providers.requests import ReferenceQuery, SearchQuery, WorkLookup
 
 API_KEY_PARAM = "api_key"
 MAX_PER_PAGE = 50

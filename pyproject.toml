@@ -1,5 +1,5 @@
 [project]
-name = "literature-mcp"
+name = "pinakes-mcp"
 version = "0.1.0"
 description = "One MCP server in front of free scholarly data sources, with provider failover, so references are real and quotas never end a session."
 readme = "README.md"
@@ -13,7 +13,7 @@ dependencies = [
 ]
 
 [project.scripts]
-lit-mcp = "literature_mcp.cli:main"
+pinakes = "pinakes.cli:main"
 
 [dependency-groups]
 dev = [
@@ -28,7 +28,7 @@ requires = ["hatchling"]
 build-backend = "hatchling.build"
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/literature_mcp"]
+packages = ["src/pinakes"]
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
@@ -46,7 +46,7 @@ select = ["E", "F", "I", "B", "UP", "SIM", "PLR0913"]
 
 [tool.ruff.lint.per-file-ignores]
 # MCP tool parameters are the tool's input schema; flat arguments are easier for models.
-"src/literature_mcp/server.py" = ["PLR0913"]
+"src/pinakes/server.py" = ["PLR0913"]
 
 [tool.ruff.lint.pylint]
 max-args = 4

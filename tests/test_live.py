@@ -5,8 +5,8 @@ from __future__ import annotations
 import pytest
 from mcp import Client
 
-from literature_mcp.cli import build_gateway
-from literature_mcp.server import build_server
+from pinakes.cli import build_gateway
+from pinakes.server import build_server
 
 pytestmark = pytest.mark.live
 ACCEPTANCE_QUERY = "electric vehicle battery usage in developing countries"

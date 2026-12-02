@@ -16,9 +16,9 @@ from dataclasses import dataclass
 from difflib import SequenceMatcher
 from enum import StrEnum
 
-from literature_mcp.core.normalize import normalize_doi, normalize_surname, normalize_title
-from literature_mcp.core.work import Work
-from literature_mcp.providers.requests import ReferenceQuery
+from pinakes.core.normalize import normalize_doi, normalize_surname, normalize_title
+from pinakes.core.work import Work
+from pinakes.providers.requests import ReferenceQuery
 
 FOUND_TITLE_SIMILARITY = 0.9
 PARTIAL_TITLE_SIMILARITY = 0.75

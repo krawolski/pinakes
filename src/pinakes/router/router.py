@@ -16,11 +16,11 @@ from collections.abc import Callable
 from dataclasses import dataclass, field
 from typing import Any
 
-from literature_mcp.core.envelope import Attempt
-from literature_mcp.providers.base import Provider
-from literature_mcp.router.breaker import CircuitBreaker
-from literature_mcp.router.capabilities import Capability, Discipline
-from literature_mcp.router.errors import AllProvidersFailedError, FailureKind, ProviderError
+from pinakes.core.envelope import Attempt
+from pinakes.providers.base import Provider
+from pinakes.router.breaker import CircuitBreaker
+from pinakes.router.capabilities import Capability, Discipline
+from pinakes.router.errors import AllProvidersFailedError, FailureKind, ProviderError
 
 MAX_CALLS_PER_TOOL_CALL = 4
 log = logging.getLogger(__name__)

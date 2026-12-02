@@ -13,10 +13,10 @@ import time
 from pathlib import Path
 from typing import Any
 
-from literature_mcp.core.work import utc_now_iso
+from pinakes.core.work import utc_now_iso
 
-CACHE_DIR_ENV = "LIT_MCP_CACHE_DIR"
-DEFAULT_CACHE_DIR = Path.home() / ".cache" / "literature-mcp"
+CACHE_DIR_ENV = "PINAKES_CACHE_DIR"
+DEFAULT_CACHE_DIR = Path.home() / ".cache" / "pinakes"
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS responses (key TEXT PRIMARY KEY, value TEXT, expires_at REAL);

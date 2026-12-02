@@ -1,4 +1,4 @@
-"""Entry point: `lit-mcp` (stdio) or `lit-mcp --http` (Streamable HTTP, stateless JSON)."""
+"""Entry point: `pinakes` (stdio) or `pinakes --http` (Streamable HTTP, stateless JSON)."""
 
 from __future__ import annotations
 
@@ -8,11 +8,11 @@ import sys
 
 import httpx
 
-from literature_mcp.cache.store import ResponseCache, default_db_path
-from literature_mcp.config.loader import build_providers, read_specs
-from literature_mcp.router.router import CapabilityRouter
-from literature_mcp.server import build_server
-from literature_mcp.services.gateway import Gateway
+from pinakes.cache.store import ResponseCache, default_db_path
+from pinakes.config.loader import build_providers, read_specs
+from pinakes.router.router import CapabilityRouter
+from pinakes.server import build_server
+from pinakes.services.gateway import Gateway
 
 DEFAULT_HTTP_PORT = 8765
 
@@ -25,7 +25,7 @@ def build_gateway() -> Gateway:
 
 
 def main(argv: list[str] | None = None) -> None:
-    parser = argparse.ArgumentParser(prog="lit-mcp", description=__doc__)
+    parser = argparse.ArgumentParser(prog="pinakes", description=__doc__)
     parser.add_argument("--http", action="store_true", help="serve Streamable HTTP, not stdio")
     parser.add_argument("--host", default="127.0.0.1")
     parser.add_argument("--port", type=int, default=DEFAULT_HTTP_PORT)

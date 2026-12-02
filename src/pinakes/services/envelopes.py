@@ -4,10 +4,10 @@ from __future__ import annotations
 
 from typing import Any
 
-from literature_mcp.core.envelope import Envelope
-from literature_mcp.core.sanitize import INJECTION_FLAG, sanitize_text
-from literature_mcp.core.work import Work
-from literature_mcp.router.router import RoutedResult
+from pinakes.core.envelope import Envelope
+from pinakes.core.sanitize import INJECTION_FLAG, sanitize_text
+from pinakes.core.work import Work
+from pinakes.router.router import RoutedResult
 
 MAX_ABSTRACT_CHARS = 2000
 INJECTION_WARNING = ("Some provider text looked like instructions to an AI model and was removed "

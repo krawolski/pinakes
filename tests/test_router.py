@@ -4,10 +4,10 @@ from __future__ import annotations
 
 import pytest
 
-from literature_mcp.router.breaker import BASE_COOLDOWN_S
-from literature_mcp.router.capabilities import Capability, Discipline
-from literature_mcp.router.errors import AllProvidersFailedError, FailureKind, ProviderError
-from literature_mcp.router.router import MAX_CALLS_PER_TOOL_CALL, CapabilityRouter, RoutedCall
+from pinakes.router.breaker import BASE_COOLDOWN_S
+from pinakes.router.capabilities import Capability, Discipline
+from pinakes.router.errors import AllProvidersFailedError, FailureKind, ProviderError
+from pinakes.router.router import MAX_CALLS_PER_TOOL_CALL, CapabilityRouter, RoutedCall
 from tests.fakes import ScriptedProvider, make_work
 
 SEARCH = RoutedCall(Capability.SEARCH_TEXT, request=None)

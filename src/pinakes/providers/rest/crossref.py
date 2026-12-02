@@ -9,10 +9,10 @@ from __future__ import annotations
 from typing import Any
 from urllib.parse import quote
 
-from literature_mcp.core.normalize import normalize_doi, strip_markup
-from literature_mcp.core.work import Author, SourceRef, Work
-from literature_mcp.providers.base import Provider
-from literature_mcp.providers.requests import ReferenceQuery, SearchQuery, WorkLookup
+from pinakes.core.normalize import normalize_doi, strip_markup
+from pinakes.core.work import Author, SourceRef, Work
+from pinakes.providers.base import Provider
+from pinakes.providers.requests import ReferenceQuery, SearchQuery, WorkLookup
 
 MAX_ROWS = 50
 MAX_QUERY_CHARS = 500

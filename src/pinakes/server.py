@@ -8,14 +8,14 @@ from mcp.server import MCPServer
 from mcp.types import CallToolResult, TextContent, ToolAnnotations
 from pydantic import Field
 
-from literature_mcp import __version__
-from literature_mcp.core.envelope import Envelope
-from literature_mcp.providers.requests import ReferenceQuery, SearchQuery, WorkLookup
-from literature_mcp.router.capabilities import Discipline
-from literature_mcp.router.errors import AllProvidersFailedError
-from literature_mcp.services.gateway import Gateway
-from literature_mcp.services.markdown import render
-from literature_mcp.services.schemas import (
+from pinakes import __version__
+from pinakes.core.envelope import Envelope
+from pinakes.providers.requests import ReferenceQuery, SearchQuery, WorkLookup
+from pinakes.router.capabilities import Discipline
+from pinakes.router.errors import AllProvidersFailedError
+from pinakes.services.gateway import Gateway
+from pinakes.services.markdown import render
+from pinakes.services.schemas import (
     PaperEnvelope,
     SearchEnvelope,
     StatusEnvelope,
@@ -49,7 +49,7 @@ def failure_result(message: str) -> CallToolResult:
 
 
 def build_server(gateway: Gateway) -> MCPServer:
-    server = MCPServer("literature-mcp", version=__version__, instructions=INSTRUCTIONS)
+    server = MCPServer("pinakes", version=__version__, instructions=INSTRUCTIONS)
 
     @server.tool(annotations=READ_ONLY_OPEN_WORLD)
     async def lit_search(

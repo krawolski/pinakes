@@ -7,10 +7,10 @@ from typing import Any
 
 import httpx
 
-from literature_mcp.core.work import SourceRef, Work
-from literature_mcp.providers.base import Provider
-from literature_mcp.providers.spec import ProviderSpec
-from literature_mcp.router.capabilities import Capability, Discipline
+from pinakes.core.work import SourceRef, Work
+from pinakes.providers.base import Provider
+from pinakes.providers.spec import ProviderSpec
+from pinakes.router.capabilities import Capability, Discipline
 
 
 def make_spec(name: str, **overrides: Any) -> ProviderSpec:

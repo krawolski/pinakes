@@ -1,5 +1,79 @@
-# literature-mcp
+# Pinakes
 
-One free, open-source MCP server in front of free scholarly data sources. It gives an LLM one stable set of `lit_*` tools for finding real literature, switches to another provider when one runs out of quota or fails, and never invents a reference.
+*Callimachus' Pinakes catalogued the Library of Alexandria: the first bibliography. This one catalogues the open scholarly web, and never invents a scroll.*
 
-Status: private, pre-release. Install and usage instructions come in Phase 6.
+Pinakes is an MCP server that gives Claude (or any MCP client) one stable set of tools for finding **real** literature across free scholarly databases. When one database fails or runs out of quota, it switches to another one by itself and tells you it did. Every record says where it came from.
+
+Status: early (Phase 1 of 7), private, shared with colleagues for feedback. Pages: https://pawelkrawczyk.ch/pinakes/
+
+## What it does today
+
+| Tool | What you get |
+|---|---|
+| `lit_search` | One deduplicated list from several databases at once (DOI first, then title + year + first author), each record tagged with its source |
+| `lit_get_paper` | One work by DOI, DOI URL, `openalex:W...` or `pmid:...` |
+| `lit_verify_citation` | Does this reference exist? `FOUND`, `PARTIAL` (a real record is close, but year, author or title disagree) or `NOT_FOUND`, with confidence and field-by-field evidence |
+| `lit_status` | Which databases are on, missing keys, circuit-breaker state, budget left today |
+
+Sources on now: **OpenAlex** and **Crossref**. Next (Phase 2): arXiv, Semantic Scholar, DOAJ, INSPIRE-HEP, then Europe PMC and others once their terms are verified. Every limit and term is documented with its official source in [`docs/providers.md`](docs/providers.md).
+
+What makes it different (see [`docs/prior-art.md`](docs/prior-art.md) for what others already do): a capability router that moves to a *different* provider on 429s, outages, timeouts or a low daily budget, with circuit breakers and a hard cap of 4 calls per request, so a session never dies on one exhausted quota and never loops.
+
+## Install
+
+You need [uv](https://docs.astral.sh/uv/). The repo is private for now, so you need read access to it and Git credentials for GitHub.
+
+**Claude Code**
+
+```bash
+claude mcp add pinakes -e PINAKES_CONTACT_EMAIL=you@example.org -- uvx --from git+https://github.com/krawolski/pinakes pinakes
+```
+
+**Claude Desktop** (`claude_desktop_config.json`)
+
+```json
+{
+  "mcpServers": {
+    "pinakes": {
+      "command": "uvx",
+      "args": ["--from", "git+https://github.com/krawolski/pinakes", "pinakes"],
+      "env": { "PINAKES_CONTACT_EMAIL": "you@example.org", "OPENALEX_API_KEY": "" }
+    }
+  }
+}
+```
+
+Remote (Streamable HTTP, stateless JSON): `pinakes --http --port 8765`. Not hosted anywhere yet.
+
+## Settings
+
+| Variable | Needed? | What it does |
+|---|---|---|
+| `OPENALEX_API_KEY` | recommended | Free key from https://openalex.org/signup. Without it OpenAlex gives 0.10 USD/day per IP (about 100 keyword searches), with it 1 USD/day. Use your own key; sharing or rotating keys is against OpenAlex's terms |
+| `PINAKES_CONTACT_EMAIL` | recommended | Your e-mail, sent only to Crossref as `mailto` to join its polite pool (3 instead of 1 query per second). Never logged, never cached |
+| `PINAKES_CACHE_DIR` | no | Where the SQLite cache and query log live (default `~/.cache/pinakes`) |
+| `PINAKES_ENABLE` / `PINAKES_DISABLE` | no | Comma lists of provider names. Providers whose terms are not verified stay off regardless |
+
+## Honest limits
+
+- Open metadata only. No paywall bypass, no Google Scholar, no shadow libraries.
+- Coverage is what OpenAlex and Crossref hold; search ranking across providers is basic until Phase 2.
+- `NOT_FOUND` means none of the providers that answered knows the work. If some were down, the result says so.
+- Provider text (titles, abstracts) is treated as data. Text that looks like instructions to an AI is removed and the record is flagged.
+
+## Develop
+
+```bash
+uv sync
+uv run pytest            # offline: unit, router simulations, recorded provider responses
+uv run pytest -m live -s # a few real calls, by hand only
+uv run ruff check src tests scripts
+```
+
+Design decisions with dates: [`docs/DECISIONS.md`](docs/DECISIONS.md).
+
+## License and credit
+
+Code: MIT, see [LICENSE](LICENSE). Data stays under each provider's terms (OpenAlex: CC0 per its help pages; see `docs/providers.md` for the caveats). Cite with [CITATION.cff](CITATION.cff).
+
+Author: Paweł Krawczyk, JustAutomate.

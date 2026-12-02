@@ -46,3 +46,10 @@ Each tool publishes its own envelope schema (`services/schemas.py`), which clear
 
 ## 2026-12-02: OpenAlex key is recommended, not required
 Starting assumption was "key required since 2026-02-13". Official pages read today say otherwise: basic keyless queries work with a 0.10 USD/day budget per IP (search costs 10 credits = 0.001 USD per call, so roughly 100 keyword searches a day), a free key gives 1 USD/day. The keyless budget is shared per IP with any other script on the same machine. The date 2026-02-13 is on no official page read. `auth: key_optional`; `lit_status` shows the budget reported in `X-RateLimit-*` headers.
+
+## 2026-12-02: name, scope and audience (owner's answers to the Phase 0 questions)
+- Name: **Pinakes**, after Callimachus' catalogue of the Library of Alexandria, the first bibliography. Repo `pinakes`, Python package `pinakes`, PyPI distribution name `pinakes-mcp` (plain `pinakes` is taken on PyPI), CLI `pinakes`. Tool names keep the descriptive `lit_` prefix because models choose tools by name.
+- Contact for polite pools: the owner, Paweł Krawczyk (JustAutomate), through `PINAKES_CONTACT_EMAIL` in his own client config; never in the repo.
+- Disciplines: general first, then physics and the hard and applied sciences. Phase 2 order follows: arXiv, Semantic Scholar, DOAJ, INSPIRE-HEP, then Europe PMC.
+- Audience for now: non-commercial, shown to colleagues only. GitHub repo is private; a project page lives at pawelkrawczyk.ch/pinakes/ with `noindex` until a public release is decided.
+- OpenAlex: the owner accepts using it on this basis. Each user calls OpenAlex from their own machine with their own key or IP budget, and the cache stays local, so the gateway does not republish the database. The ToS conflict stays open in `providers.md` for any later public release.

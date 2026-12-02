@@ -5,18 +5,18 @@ from __future__ import annotations
 from contextlib import suppress
 from itertools import zip_longest
 
-from literature_mcp.cache.store import ResponseCache
-from literature_mcp.core.dedup import merge_works
-from literature_mcp.core.envelope import Envelope
-from literature_mcp.core.matching import Verdict, best_match
-from literature_mcp.core.normalize import normalize_doi
-from literature_mcp.core.work import Work
-from literature_mcp.providers.requests import ReferenceQuery, SearchQuery, WorkLookup
-from literature_mcp.router.capabilities import Capability, Discipline
-from literature_mcp.router.errors import AllProvidersFailedError
-from literature_mcp.router.router import CapabilityRouter, RoutedCall, RoutedResult
-from literature_mcp.services.envelopes import clean_works, envelope_from
-from literature_mcp.services.schemas import ProviderStatus, VerifyResult
+from pinakes.cache.store import ResponseCache
+from pinakes.core.dedup import merge_works
+from pinakes.core.envelope import Envelope
+from pinakes.core.matching import Verdict, best_match
+from pinakes.core.normalize import normalize_doi
+from pinakes.core.work import Work
+from pinakes.providers.requests import ReferenceQuery, SearchQuery, WorkLookup
+from pinakes.router.capabilities import Capability, Discipline
+from pinakes.router.errors import AllProvidersFailedError
+from pinakes.router.router import CapabilityRouter, RoutedCall, RoutedResult
+from pinakes.services.envelopes import clean_works, envelope_from
+from pinakes.services.schemas import ProviderStatus, VerifyResult
 
 THIN_RESULT_THRESHOLD = 3
 

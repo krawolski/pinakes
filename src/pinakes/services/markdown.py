@@ -4,8 +4,8 @@ from __future__ import annotations
 
 from typing import Any
 
-from literature_mcp.core.envelope import Envelope
-from literature_mcp.core.work import Work
+from pinakes.core.envelope import Envelope
+from pinakes.core.work import Work
 
 MAX_AUTHORS_SHOWN = 3
 

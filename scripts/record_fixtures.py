@@ -13,8 +13,8 @@ from pathlib import Path
 
 import httpx
 
-from literature_mcp import USER_AGENT
-from literature_mcp.providers.rest.openalex import SELECT_FIELDS
+from pinakes import USER_AGENT
+from pinakes.providers.rest.openalex import SELECT_FIELDS
 
 FIXTURES = Path(__file__).resolve().parent.parent / "tests" / "fixtures"
 PAUSE_S = 1.0
@@ -34,7 +34,7 @@ CALLS = {
 
 def main() -> None:
     FIXTURES.mkdir(parents=True, exist_ok=True)
-    key, email = os.environ.get("OPENALEX_API_KEY"), os.environ.get("LIT_MCP_CONTACT_EMAIL")
+    key, email = os.environ.get("OPENALEX_API_KEY"), os.environ.get("PINAKES_CONTACT_EMAIL")
     with httpx.Client(headers={"User-Agent": USER_AGENT}, timeout=30) as client:
         for name, (url, params) in CALLS.items():
             extra = {}

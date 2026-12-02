@@ -13,11 +13,11 @@ from typing import Any
 
 import httpx
 
-from literature_mcp import USER_AGENT
-from literature_mcp.cache.store import ResponseCache
-from literature_mcp.providers.spec import ProviderSpec
-from literature_mcp.router.budget import BudgetLimits, BudgetTracker
-from literature_mcp.router.errors import FailureKind, ProviderError
+from pinakes import USER_AGENT
+from pinakes.cache.store import ResponseCache
+from pinakes.providers.spec import ProviderSpec
+from pinakes.router.budget import BudgetLimits, BudgetTracker
+from pinakes.router.errors import FailureKind, ProviderError
 
 REQUEST_TIMEOUT_S = 20.0
 MAX_POLITE_WAIT_S = 5.0
