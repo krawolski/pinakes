@@ -11,6 +11,7 @@ A public endpoint spends its owner's provider budgets, so it is never anonymous 
 from __future__ import annotations
 
 import os
+import re
 from dataclasses import dataclass
 
 from mcp.server.transport_security import TransportSecuritySettings
@@ -31,8 +32,13 @@ class HttpOptions:
     security: TransportSecuritySettings | None
 
 
+def path_token(raw_secret: str) -> str:
+    """URL-safe form of the secret: hosts that generate it (e.g. Render) may use base64 '/', '+', '='."""
+    return re.sub(r"[^A-Za-z0-9_-]", "", raw_secret)
+
+
 def http_options(host: str, port: int | None) -> HttpOptions:
-    secret = os.environ.get(PATH_SECRET_ENV, "")
+    secret = path_token(os.environ.get(PATH_SECRET_ENV, ""))
     if host not in LOCAL_HOSTS and len(secret) < MIN_SECRET_CHARS:
         raise SystemExit(f"Refusing to serve on {host} without {PATH_SECRET_ENV} "
                          f"({MIN_SECRET_CHARS}+ random characters).")

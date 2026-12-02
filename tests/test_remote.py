@@ -33,6 +33,11 @@ def test_public_bind_without_secret_refuses_to_start(monkeypatch):
         http_options("0.0.0.0", 8000)
 
 
+def test_generated_base64_secret_becomes_a_url_safe_path(monkeypatch):
+    monkeypatch.setenv(PATH_SECRET_ENV, "ab/cd+ef=" + "Z" * 40)
+    assert http_options("0.0.0.0", 8000).path == "/mcp/abcdef" + "Z" * 40
+
+
 def test_secret_becomes_the_endpoint_path(monkeypatch):
     monkeypatch.setenv(PATH_SECRET_ENV, SECRET)
     monkeypatch.setenv("PINAKES_PUBLIC_HOST", "pinakes.example.app")
