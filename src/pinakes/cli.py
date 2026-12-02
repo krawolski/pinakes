@@ -12,11 +12,10 @@ import httpx
 from pinakes.cache.store import ResponseCache, default_db_path
 from pinakes.config.loader import build_providers, read_specs
 from pinakes.discover.candidates import discover
+from pinakes.remote import http_options
 from pinakes.router.router import CapabilityRouter
 from pinakes.server import build_server
 from pinakes.services.gateway import Gateway
-
-DEFAULT_HTTP_PORT = 8765
 
 
 def build_gateway() -> Gateway:
@@ -38,7 +37,7 @@ def main(argv: list[str] | None = None) -> None:
                         help="serve the MCP server (default) or propose upstream MCP servers")
     parser.add_argument("--http", action="store_true", help="serve Streamable HTTP, not stdio")
     parser.add_argument("--host", default="127.0.0.1")
-    parser.add_argument("--port", type=int, default=DEFAULT_HTTP_PORT)
+    parser.add_argument("--port", type=int, default=None, help="default: $PORT, else 8765")
     parser.add_argument("--out", type=Path, default=Path("providers.candidates.yaml"),
                         help="discover: where to write the candidates file")
     args = parser.parse_args(argv)
@@ -48,8 +47,9 @@ def main(argv: list[str] | None = None) -> None:
     logging.basicConfig(stream=sys.stderr, level=logging.INFO)  # stdout belongs to stdio MCP
     server = build_server(build_gateway())
     if args.http:
-        server.run("streamable-http", host=args.host, port=args.port,
-                   json_response=True, stateless_http=True)
+        options = http_options(args.host, args.port)
+        server.run("streamable-http", host=options.host, port=options.port, streamable_http_path=options.path,
+                   json_response=True, stateless_http=True, transport_security=options.security)
     else:
         server.run("stdio")
 
