@@ -10,6 +10,7 @@ class FailureKind(StrEnum):
     UNAVAILABLE = "unavailable"
     TIMEOUT = "timeout"
     AUTH_MISSING = "auth_missing"
+    FORBIDDEN = "forbidden"  # 403: refused or blocked, not a missing key
     BAD_RESPONSE = "bad_response"
 
 

@@ -12,7 +12,8 @@ class Attempt(BaseModel):
 
     provider: str
     outcome: str = Field(description="ok | empty | rate_limited | unavailable | timeout | "
-                         "auth_missing | bad_response | skipped_breaker_open | skipped_budget")
+                         "auth_missing | forbidden | bad_response | skipped_breaker_open | "
+                         "skipped_budget")
     detail: str | None = None
     elapsed_ms: int | None = None
 

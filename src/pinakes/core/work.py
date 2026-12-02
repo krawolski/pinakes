@@ -6,6 +6,7 @@ Missing data stays None. Nothing here is ever guessed or filled in.
 from __future__ import annotations
 
 from datetime import UTC, datetime
+from typing import Literal
 
 from pydantic import BaseModel, Field
 
@@ -32,6 +33,17 @@ class YearCount(BaseModel):
     cited_by_count: int
 
 
+class Version(BaseModel):
+    """One version of a work as some provider reports it, e.g. the arXiv preprint."""
+
+    kind: Literal["preprint", "published", "unknown"]
+    provider: str
+    doi: str | None = None
+    arxiv_id: str | None = None
+    year: int | None = None
+    url: str | None = None
+
+
 class Work(BaseModel):
     doi: str | None = None
     title: str | None = None
@@ -49,6 +61,8 @@ class Work(BaseModel):
     is_preprint: bool | None = None
     ids: dict[str, str] = Field(default_factory=dict)
     counts_by_year: list[YearCount] = Field(default_factory=list)
+    versions: list[Version] = Field(
+        default_factory=list, description="filled when a preprint and its published version were linked")
     provenance: list[SourceRef] = Field(default_factory=list)
     confidence: float | None = Field(
         default=None, description="0..1, how sure the gateway is this record is complete and right"

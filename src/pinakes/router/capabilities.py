@@ -20,7 +20,10 @@ class Capability(StrEnum):
 
 class Discipline(StrEnum):
     GENERAL = "general"
-    BIOMEDICAL = "biomedical"
+    PHYSICS = "physics"
     PHYSICS_HEP = "physics_hep"
     ASTROPHYSICS = "astrophysics"
+    MATHEMATICS = "mathematics"
     COMPUTER_SCIENCE = "computer_science"
+    ENGINEERING = "engineering"
+    BIOMEDICAL = "biomedical"
