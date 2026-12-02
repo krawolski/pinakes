@@ -1,0 +1,52 @@
+[project]
+name = "literature-mcp"
+version = "0.1.0"
+description = "One MCP server in front of free scholarly data sources, with provider failover, so references are real and quotas never end a session."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = [
+    "mcp>=2.3,<3",
+    "httpx>=0.27",
+    "pydantic>=2.7",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+lit-mcp = "literature_mcp.cli:main"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "pytest-asyncio>=0.24",
+    "respx>=0.21",
+    "ruff>=0.6",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/literature_mcp"]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "function"
+testpaths = ["tests"]
+markers = ["live: hits real provider APIs; run by hand, never in CI"]
+addopts = "-m 'not live'"
+
+[tool.ruff]
+line-length = 110
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "PLR0913"]
+
+[tool.ruff.lint.per-file-ignores]
+# MCP tool parameters are the tool's input schema; flat arguments are easier for models.
+"src/literature_mcp/server.py" = ["PLR0913"]
+
+[tool.ruff.lint.pylint]
+max-args = 4
