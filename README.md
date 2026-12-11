@@ -10,10 +10,10 @@ Status: early (Phase 4 of 7 done), private, shared with colleagues for feedback.
 
 | Tool | What you get |
 |---|---|
-| `lit_search` | One deduplicated list from several databases at once, ranked by reciprocal rank fusion. A preprint and its journal version become one record (published fields first) listing both versions. Optional `discipline` (e.g. `physics`, `physics_hep`) asks specialist databases first |
+| `lit_search` | One deduplicated list from several databases at once, ranked by reciprocal rank fusion. A preprint and its journal version become one record (published fields first) listing both versions. Optional `discipline` (e.g. `physics`, `physics_hep`) asks specialist databases first. Referee reports, supplementary files and front matter are hidden by default; `exclude_types` changes that (`[]` shows everything) |
 | `lit_get_paper` | One work by DOI, DOI URL, `openalex:W...`, `pmid:...`, `arxiv:...` or `inspire:...` |
 | `lit_verify_citation` | Does this reference exist? `FOUND`, `PARTIAL` (a real record is close, but year, author or title disagree) or `NOT_FOUND`, with confidence and field-by-field evidence |
-| `lit_status` | Which databases are on, missing keys, circuit-breaker state, budget left today |
+| `lit_status` | Which databases are on, whether each API key is set (never the key itself), circuit-breaker state, budget left today |
 | `lit_trending` | Works on a topic ranked by citation velocity: citations in the last 2 complete years / age |
 | `lit_citations` | References of a work or works citing it, depth 1 or 2, with the citing sentence where known |
 | `lit_related` | Similar works (OpenAlex related works, Semantic Scholar recommendations) |

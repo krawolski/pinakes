@@ -5,6 +5,9 @@ from __future__ import annotations
 from dataclasses import dataclass
 
 DEFAULT_LIMIT = 10
+# Records that are not citable papers: referee reports and editor decisions (Crossref, OpenAlex),
+# supplementary files filed as their own record, front matter.
+DEFAULT_EXCLUDED_TYPES = ("peer-review", "component", "supplementary-materials", "paratext")
 
 
 @dataclass(frozen=True)
@@ -13,6 +16,7 @@ class SearchQuery:
     limit: int = DEFAULT_LIMIT
     year_from: int | None = None
     year_to: int | None = None
+    exclude_types: tuple[str, ...] = DEFAULT_EXCLUDED_TYPES
 
 
 @dataclass(frozen=True)

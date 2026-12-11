@@ -22,6 +22,7 @@ class ProviderStatus(BaseModel):
     enabled: bool
     verified: bool
     missing_credentials: str | None
+    api_key: str = Field(description="'set', 'not set' or 'not used'; the key itself is never shown")
     capabilities: list[str]
     breaker: str
     retry_in_s: int

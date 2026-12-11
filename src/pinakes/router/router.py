@@ -156,6 +156,7 @@ class CapabilityRouter:
                 "enabled": provider.spec.enabled,
                 "verified": provider.spec.verified,
                 "missing_credentials": provider.missing_credentials(),
+                "api_key": provider.key_state(),
                 "capabilities": [c.value for c in provider.spec.capabilities],
                 "breaker": breaker.state,
                 "retry_in_s": round(breaker.seconds_until_retry()),

@@ -10,7 +10,12 @@ from pydantic import Field
 
 from pinakes import __version__
 from pinakes.core.envelope import Envelope
-from pinakes.providers.requests import ReferenceQuery, SearchQuery, WorkLookup
+from pinakes.providers.requests import (
+    DEFAULT_EXCLUDED_TYPES,
+    ReferenceQuery,
+    SearchQuery,
+    WorkLookup,
+)
 from pinakes.router.capabilities import Discipline
 from pinakes.router.errors import AllProvidersFailedError
 from pinakes.services.gateway import Gateway
@@ -60,12 +65,17 @@ def build_server(gateway: Gateway) -> MCPServer:
         year_to: int | None = None,
         discipline: Annotated[Discipline, Field(
             description="Routes to specialist providers first")] = Discipline.GENERAL,
+        exclude_types: Annotated[list[str] | None, Field(description=(
+            "Work types to hide. Default hides peer-review, component, supplementary-materials, "
+            "paratext (referee reports, supplementary files, front matter). "
+            "Pass [] to see every record."))] = None,
     ) -> SearchResult:
         """Search several open scholarly providers at once; results are deduplicated by DOI,
         then by title + year + first author, and each record says which provider supplied it."""
+        excluded = DEFAULT_EXCLUDED_TYPES if exclude_types is None else tuple(exclude_types)
         try:
-            envelope = await gateway.search(SearchQuery(query, limit, year_from, year_to),
-                                            discipline)
+            envelope = await gateway.search(
+                SearchQuery(query, limit, year_from, year_to, excluded), discipline)
         except AllProvidersFailedError as error:
             return failure_result(str(error))
         return to_result(envelope, f"lit_search: {query}")

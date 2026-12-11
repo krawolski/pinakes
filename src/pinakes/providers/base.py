@@ -46,6 +46,12 @@ class Provider:
     def contact_email(self) -> str | None:
         return os.environ.get(self.spec.email_env) if self.spec.email_env else None
 
+    def key_state(self) -> str:
+        """'set', 'not set' or 'not used'. Never the key itself."""
+        if not self.spec.key_env:
+            return "not used"
+        return "set" if self.api_key else "not set"
+
     def missing_credentials(self) -> str | None:
         """Name of the missing env var when the provider cannot run without it."""
         if self.spec.auth == "key" and not self.api_key:
